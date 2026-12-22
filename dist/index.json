@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T13:18:37.006Z",
+  "generated": "2026-12-22T13:24:11.171Z",
   "count": 438,
   "specCount": 438,
   "services": [
@@ -16,7 +16,7 @@
       "ops": 8,
       "hash": "bf824585d744cd2a3f280c9ee436c885ce666a6867d53ad85cbddf167c8b2969",
       "spec": true,
-      "domain": "api.0x.org"
+      "domain": "0x.org"
     },
     {
       "id": "1inch",
@@ -31,7 +31,7 @@
       "ops": 7,
       "hash": "d595e8b4b31fc937dea45a0a0dcabaee84b50042b4769db6fa560626114d3b97",
       "spec": true,
-      "domain": "api.1inch.exchange"
+      "domain": "1inch.exchange"
     },
     {
       "id": "ably",
@@ -46,7 +46,7 @@
       "ops": 8,
       "hash": "42a518d7cf7e26d4385563efd04ae7cde7a642177ac6fd4ff724d169dd7903df",
       "spec": true,
-      "domain": "rest.ably.io"
+      "domain": "ably.io"
     },
     {
       "id": "abstractapi",
@@ -61,7 +61,7 @@
       "ops": 3,
       "hash": "662fa1130e34700e1f144fd12df19ba4cfed62e2829ca88f185ff9b2f7edb0d5",
       "spec": true,
-      "domain": "exchange-rates.abstractapi.com"
+      "domain": "abstractapi.com"
     },
     {
       "id": "actionnetwork",
@@ -92,7 +92,7 @@
       "ops": 8,
       "hash": "b5dd29604a0900fdd0dc15190c7826f4f522bc7a8f08caa8494328a6aa27abf9",
       "spec": true,
-      "domain": "storage.googleapis.com"
+      "domain": ""
     },
     {
       "id": "acuityscheduling",
@@ -122,7 +122,7 @@
       "ops": 6,
       "hash": "e918f7bb47d4f7b81f4e991d6cb2deafd076893befab06ebe22659441ca0586a",
       "spec": true,
-      "domain": "api.adalo.com"
+      "domain": "adalo.com"
     },
     {
       "id": "affinity",
@@ -137,7 +137,7 @@
       "ops": 14,
       "hash": "c2000823284ae8fc58b65e769dce37bd467a17d7684b9e55784c8c51c043414f",
       "spec": true,
-      "domain": "api.affinity.co"
+      "domain": "affinity.co"
     },
     {
       "id": "agilecrm",
@@ -169,7 +169,7 @@
       "ops": 17,
       "hash": "f7eeeba94b726afc2b995ce722d1a8da5f47bf88afa93be07290fa92865a513a",
       "spec": true,
-      "domain": "api.airtable.com"
+      "domain": "airtable.com"
     },
     {
       "id": "airtop",
@@ -185,7 +185,7 @@
       "ops": 25,
       "hash": "88a79647c16247dcb8e2d23811555abdb9933535bbbe38a111afdb93dd735b89",
       "spec": true,
-      "domain": "api.airtop.ai"
+      "domain": "airtop.ai"
     },
     {
       "id": "alchemy",
@@ -200,7 +200,7 @@
       "ops": 3,
       "hash": "02810b58962d963446c3a63dd1cb3dc541c6204195215c0ab21eaae3127fd224",
       "spec": true,
-      "domain": "api.g.alchemy.com"
+      "domain": "alchemy.com"
     },
     {
       "id": "algolia",
@@ -231,7 +231,7 @@
       "ops": 8,
       "hash": "1956501efb94bd14630e968eee82062dc290186f28a960e22f3a9a12cae59895",
       "spec": true,
-      "domain": "paper-api.alpaca.markets"
+      "domain": "alpaca.markets"
     },
     {
       "id": "amberdata",
@@ -246,7 +246,7 @@
       "ops": 8,
       "hash": "779edc1ebcdc7d66aa285c5893e9a22cfd3d04d5e30131a72a249ca005edd477",
       "spec": true,
-      "domain": "api.amberdata.com"
+      "domain": "amberdata.com"
     },
     {
       "id": "amplitude",
@@ -276,7 +276,7 @@
       "ops": 8,
       "hash": "52a759392a0092bb5c7431cd52b41fa10e904aaf2a9bf8b9aa56817708246698",
       "spec": true,
-      "domain": "rpc.ankr.com"
+      "domain": "ankr.com"
     },
     {
       "id": "anthropic",
@@ -291,7 +291,7 @@
       "ops": 5,
       "hash": "a6b561b1fc8b43d271a851523e63ba3ec00305ef3d4de6df2b7df62770a4a328",
       "spec": true,
-      "domain": "api.anthropic.com"
+      "domain": "anthropic.com"
     },
     {
       "id": "apify",
@@ -306,7 +306,7 @@
       "ops": 8,
       "hash": "76a6baabcfaa6a6cdaa1deae03f2256bcf7a2523cb8fee5640219a70f0cd8fb3",
       "spec": true,
-      "domain": "api.apify.com"
+      "domain": "apify.com"
     },
     {
       "id": "apitemplate",
@@ -321,7 +321,7 @@
       "ops": 10,
       "hash": "0878bdbe1e40995aa9f4ece738238fb2bedb97806a7f2738bf3c7f5f0bc50b2e",
       "spec": true,
-      "domain": "rest.apitemplate.io"
+      "domain": "apitemplate.io"
     },
     {
       "id": "appwrite",
@@ -353,7 +353,7 @@
       "ops": 23,
       "hash": "4e7ccef8fc48f76c8211d873ea98cdbea8a1baece7bac742ee53f0597e8f056b",
       "spec": true,
-      "domain": "api.asaas.com"
+      "domain": "asaas.com"
     },
     {
       "id": "asana",
@@ -369,7 +369,7 @@
       "ops": 5,
       "hash": "176864e1f4b02b4ce1b9fa7e3625a6b0a494f30e0c44b6b67d944666a2cd2967",
       "spec": true,
-      "domain": "app.asana.com"
+      "domain": "asana.com"
     },
     {
       "id": "assemblyai",
@@ -384,7 +384,7 @@
       "ops": 8,
       "hash": "90089271ba7c82082df23d11aa022e6286940fa8813d0f691b81e70e6c492f9a",
       "spec": true,
-      "domain": "api.assemblyai.com"
+      "domain": "assemblyai.com"
     },
     {
       "id": "attio",
@@ -399,7 +399,7 @@
       "ops": 8,
       "hash": "9269f374b9a85d7354206fc9bb1ba61264a0a7a311344b882b25f1c15e9da0c1",
       "spec": true,
-      "domain": "api.attio.com"
+      "domain": "attio.com"
     },
     {
       "id": "autopilot",
@@ -415,7 +415,7 @@
       "ops": 15,
       "hash": "5eb79fc1be73a3bd316760d20794ba8f9a92dd53b0b14b9009d7f607a99d60c4",
       "spec": true,
-      "domain": "api2.autopilothq.com"
+      "domain": "autopilothq.com"
     },
     {
       "id": "aws-acm",
@@ -494,7 +494,7 @@
       "ops": 12,
       "hash": "3c4a74272d428234a37626ef91706e8a928956d69457c099dabc2267eeee455a",
       "spec": true,
-      "domain": "iam.amazonaws.com"
+      "domain": "amazonaws.com"
     },
     {
       "id": "aws-lambda",
@@ -621,7 +621,7 @@
       "ops": 8,
       "hash": "534831080c15e4871758c68dd637257b4a73c19f2a2150926198dc9c60b4a6e6",
       "spec": true,
-      "domain": "companysubdomain.bamboohr.com"
+      "domain": "bamboohr.com"
     },
     {
       "id": "bandwidth",
@@ -636,7 +636,7 @@
       "ops": 6,
       "hash": "696a931ed851f0f0c43ad75a26e45e8afa4153a13e184c26ee4d3e46add8473b",
       "spec": true,
-      "domain": "messaging.bandwidth.com"
+      "domain": "bandwidth.com"
     },
     {
       "id": "bannerbear",
@@ -652,7 +652,7 @@
       "ops": 22,
       "hash": "cb2db575c0a036c9c72e39feb9f65dbf0587466e8d07328af0a0ec86363b6060",
       "spec": true,
-      "domain": "api.bannerbear.com"
+      "domain": "bannerbear.com"
     },
     {
       "id": "basecamp",
@@ -712,7 +712,7 @@
       "ops": 8,
       "hash": "e3e8643d73db08bb00a55702007ed33b7f6aa7b43340bd57265646b4279fc126",
       "spec": true,
-      "domain": "uptime.betterstack.com"
+      "domain": "betterstack.com"
     },
     {
       "id": "bigcommerce",
@@ -742,7 +742,7 @@
       "ops": 8,
       "hash": "6658ac9b5a0812d39b19cdf635a9d1f282e919da739d04bb4697b4074fee6eda",
       "spec": true,
-      "domain": "api.binance.com"
+      "domain": "binance.com"
     },
     {
       "id": "birdeye",
@@ -757,7 +757,7 @@
       "ops": 8,
       "hash": "781e1293ef99b35162d94bff1be47498729a465dcb486fce52147a518f5804e7",
       "spec": true,
-      "domain": "public-api.birdeye.so"
+      "domain": "birdeye.so"
     },
     {
       "id": "bitbucket",
@@ -772,7 +772,7 @@
       "ops": 8,
       "hash": "e49f0e8528a910ce6579e43f35897d35eb97391d6b909a5e473a8981d4a3fdca",
       "spec": true,
-      "domain": "api.bitbucket.org"
+      "domain": "bitbucket.org"
     },
     {
       "id": "bitflyer",
@@ -787,7 +787,7 @@
       "ops": 8,
       "hash": "c18add3adc19ed5b79065e8cf830c469099bd2293918317f6d7792606a0d9c44",
       "spec": true,
-      "domain": "api.bitflyer.com"
+      "domain": "bitflyer.com"
     },
     {
       "id": "bitget",
@@ -802,7 +802,7 @@
       "ops": 8,
       "hash": "fea140c9bca9108716ef2f9ba8295e875d39bd52c4ccf95c634f4ad4030c354f",
       "spec": true,
-      "domain": "api.bitget.com"
+      "domain": "bitget.com"
     },
     {
       "id": "bitly",
@@ -818,7 +818,7 @@
       "ops": 15,
       "hash": "ddbcd5e123ec00b3a9ceabd54caaace5932194cbc06ad1fa268dc306751d4794",
       "spec": true,
-      "domain": "api-ssl.bitly.com"
+      "domain": "bitly.com"
     },
     {
       "id": "bitmex",
@@ -879,7 +879,7 @@
       "ops": 15,
       "hash": "6431217d41ade1528ff1e6cdb778fc77cd1e6925f7878b18077f68686ade758d",
       "spec": true,
-      "domain": "api.bitwarden.com"
+      "domain": "bitwarden.com"
     },
     {
       "id": "blockchair",
@@ -941,7 +941,7 @@
       "ops": 3,
       "hash": "6c8d214b0e1870c76da8bc38793189680e9a44a807ddfc8b9d593dfaf7d01bf9",
       "spec": true,
-      "domain": "api.box.com"
+      "domain": "box.com"
     },
     {
       "id": "brandfetch",
@@ -956,7 +956,7 @@
       "ops": 14,
       "hash": "8a86b548510199ba0ac5448ee3e3c0a38e92ba0fd8414497d698c9c39b8c8cfd",
       "spec": true,
-      "domain": "api.brandfetch.io"
+      "domain": "brandfetch.io"
     },
     {
       "id": "brevo",
@@ -971,7 +971,7 @@
       "ops": 8,
       "hash": "f5e905c5c7bfc3dbf08c94b6437a72b4ca8d95cc1cf823c52b4a1c317543ac4f",
       "spec": true,
-      "domain": "api.brevo.com"
+      "domain": "brevo.com"
     },
     {
       "id": "brightdata",
@@ -986,7 +986,7 @@
       "ops": 16,
       "hash": "b1d5ee76c9039b8738aaa267ce988b393ba8c10bf94b6e248a5abc02b1b52a94",
       "spec": true,
-      "domain": "api.brightdata.com"
+      "domain": "brightdata.com"
     },
     {
       "id": "bubble",
@@ -1017,7 +1017,7 @@
       "ops": 8,
       "hash": "aac8e1abd97ca49259ae4ee53ca44f9e937be72f68e9789bff9f9c1eb5f440f7",
       "spec": true,
-      "domain": "api.bufferapp.com"
+      "domain": "bufferapp.com"
     },
     {
       "id": "bugsnag",
@@ -1032,7 +1032,7 @@
       "ops": 8,
       "hash": "00fa90ce9278e08de3d834c13aca2a32475b107faad4fedfdfccdc5f7b87a6d4",
       "spec": true,
-      "domain": "virtserver.swaggerhub.com"
+      "domain": "swaggerhub.com"
     },
     {
       "id": "bybit",
@@ -1047,7 +1047,7 @@
       "ops": 8,
       "hash": "5ab1b8a24c98ee8043f393e51780bef9f190025d48d34842d0c5148ceb3e646d",
       "spec": true,
-      "domain": "api.bybit.com"
+      "domain": "bybit.com"
     },
     {
       "id": "calcom",
@@ -1078,7 +1078,7 @@
       "ops": 2,
       "hash": "e3bfad7647c3fc1df9ea7d39538e7e8f6f13daf193a70eb8a0e6a2a27cceb9eb",
       "spec": true,
-      "domain": "api.calendly.com"
+      "domain": "calendly.com"
     },
     {
       "id": "chainbase",
@@ -1093,7 +1093,7 @@
       "ops": 6,
       "hash": "a87a64b19be40c2c0a8061766f40c015559a78b28975eca07ad0c05a0dfd5c34",
       "spec": true,
-      "domain": "api.chainbase.online"
+      "domain": "chainbase.online"
     },
     {
       "id": "chargebee",
@@ -1108,7 +1108,7 @@
       "ops": 8,
       "hash": "92e3ca3a92fb6c741ee6f8d20f8b8da778e448ad3f954bbdc12b0a556ef80fed",
       "spec": true,
-      "domain": "demo.chargebee.com"
+      "domain": "chargebee.com"
     },
     {
       "id": "chargify",
@@ -1138,7 +1138,7 @@
       "ops": 18,
       "hash": "45f221dd4c6d9bebade06149185857256c1b89196d02735c3e3324fb93970317",
       "spec": true,
-      "domain": "app.chatwoot.com"
+      "domain": "chatwoot.com"
     },
     {
       "id": "circleci",
@@ -1168,7 +1168,7 @@
       "ops": 19,
       "hash": "b11a046b82df7f26558bb9f2f96e35bcb2019de565a508a2f7afdbd8b7d02e6f",
       "spec": true,
-      "domain": "api.cisco.com"
+      "domain": "cisco.com"
     },
     {
       "id": "clearbit",
@@ -1183,7 +1183,7 @@
       "ops": 1,
       "hash": "71531937af7243f21ccf72cc1256693d0905285b8d26afba9fdfafdd66647311",
       "spec": true,
-      "domain": "logo.clearbit.com"
+      "domain": "clearbit.com"
     },
     {
       "id": "clicksend",
@@ -1198,7 +1198,7 @@
       "ops": 8,
       "hash": "15f604859c327a8c296bf1d61bf43f33f3da3c92f478c65a48d0125955f59453",
       "spec": true,
-      "domain": "rest.clicksend.com"
+      "domain": "clicksend.com"
     },
     {
       "id": "clickup",
@@ -1214,7 +1214,7 @@
       "ops": 3,
       "hash": "db14e62a6a59d3d2f9a9af22c8d6d61c927aefec2dba9794a9f09d635e16bd1a",
       "spec": true,
-      "domain": "api.clickup.com"
+      "domain": "clickup.com"
     },
     {
       "id": "clockify",
@@ -1229,7 +1229,7 @@
       "ops": 8,
       "hash": "102fbe3558050a4ac241ba3d781df8da06cc3447333f525368d848794639ec0a",
       "spec": true,
-      "domain": "api.clockify.me"
+      "domain": "clockify.me"
     },
     {
       "id": "close",
@@ -1244,7 +1244,7 @@
       "ops": 2,
       "hash": "d6673a5ced6a85c77e9bdc036a82fb003226cef4ac5de4ce231be17e54b0f838",
       "spec": true,
-      "domain": "api.close.com"
+      "domain": "close.com"
     },
     {
       "id": "cloudflare",
@@ -1259,7 +1259,7 @@
       "ops": 8,
       "hash": "12683d1da411fc48caa3d29963ce5cbbcca8151470144d27d8071bc71e55b82f",
       "spec": true,
-      "domain": "api.cloudflare.com"
+      "domain": "cloudflare.com"
     },
     {
       "id": "cloudinary",
@@ -1290,7 +1290,7 @@
       "ops": 18,
       "hash": "306f44f079776faef63046b86a164d2b25bc252b8c471c42daa0113a63e0f331",
       "spec": true,
-      "domain": "api.scaleway.com"
+      "domain": "scaleway.com"
     },
     {
       "id": "coda",
@@ -1320,7 +1320,7 @@
       "ops": 8,
       "hash": "88e0dd1e033d7fd89baf006653ad0d8e51d9034889490ee260506f48d1718d4a",
       "spec": true,
-      "domain": "api.cohere.com"
+      "domain": "cohere.com"
     },
     {
       "id": "coinapi",
@@ -1335,7 +1335,7 @@
       "ops": 8,
       "hash": "503c8a71ee9272c961e5e948d3ee9053bf0c8e1c0cfb72a6c61c1559ff951ae8",
       "spec": true,
-      "domain": "rest.coinapi.io"
+      "domain": "coinapi.io"
     },
     {
       "id": "coinbase",
@@ -1350,7 +1350,7 @@
       "ops": 8,
       "hash": "7c697cddd382ff710bf2354788590f9cf23026a19c7560e1525d68b26343e610",
       "spec": true,
-      "domain": "api.exchange.coinbase.com"
+      "domain": "coinbase.com"
     },
     {
       "id": "coinbasecommerce",
@@ -1365,7 +1365,7 @@
       "ops": 8,
       "hash": "2cc306919744efb6c699fe4ba360c18d2c1ca0b2dd4e4cc38b92788ca29ef9b2",
       "spec": true,
-      "domain": "api.cdp.coinbase.com"
+      "domain": "coinbase.com"
     },
     {
       "id": "coinbaseexchange",
@@ -1380,7 +1380,7 @@
       "ops": 8,
       "hash": "21ee8766df480f46b65365b18923362ed52d81058ea4e64753c4fb4c59c7eaeb",
       "spec": true,
-      "domain": "api.exchange.coinbase.com"
+      "domain": "coinbase.com"
     },
     {
       "id": "coincheck",
@@ -1410,7 +1410,7 @@
       "ops": 8,
       "hash": "f64a472cf9830421d2f30c5001ef8af7764dfe4cad45bdc5e2179aa69d00cce3",
       "spec": true,
-      "domain": "api.coingecko.com"
+      "domain": "coingecko.com"
     },
     {
       "id": "coinmarketcap",
@@ -1425,7 +1425,7 @@
       "ops": 8,
       "hash": "ea1a15748bd5884f941df1020f9abd8aba79b295a248022cf4d76c22fd733879",
       "spec": true,
-      "domain": "pro-api.coinmarketcap.com"
+      "domain": "coinmarketcap.com"
     },
     {
       "id": "coinpaprika",
@@ -1440,7 +1440,7 @@
       "ops": 5,
       "hash": "fa768fa0ee740bf5111db72b59c6eacd1e2db1e469d2d01a9cfad02905dd9e74",
       "spec": true,
-      "domain": "api.coinpaprika.com"
+      "domain": "coinpaprika.com"
     },
     {
       "id": "commercetools",
@@ -1455,7 +1455,7 @@
       "ops": 8,
       "hash": "20ae43a6d5263e747ecfa5b1cdddbb76a0181e9408d58d2584e86f2a5fca76ce",
       "spec": true,
-      "domain": "api.us-central1.gcp.commercetools.com"
+      "domain": "commercetools.com"
     },
     {
       "id": "contentful",
@@ -1470,7 +1470,7 @@
       "ops": 14,
       "hash": "a59dc1efc7edefe4eeda4493c085aaeae4ebbd329e4dde8d0cce6753acb3ec1f",
       "spec": true,
-      "domain": "api.contentful.com"
+      "domain": "contentful.com"
     },
     {
       "id": "convertkit",
@@ -1485,7 +1485,7 @@
       "ops": 20,
       "hash": "07d7dd9e77c6cdb445b6e2b398d675f20d143b03cb1d8304412dd4440656022f",
       "spec": true,
-      "domain": "api.kit.com"
+      "domain": "kit.com"
     },
     {
       "id": "copper",
@@ -1501,7 +1501,7 @@
       "ops": 27,
       "hash": "8a6ac5c071999e006381914a757e7fc498ab01afdbe7fc544edc6efe90bd3ef1",
       "spec": true,
-      "domain": "api.copper.com"
+      "domain": "copper.com"
     },
     {
       "id": "courier",
@@ -1516,7 +1516,7 @@
       "ops": 8,
       "hash": "3080071717fa2c222cebd296377239126658b6e67d22c143a0f4b23f5d5e85ed",
       "spec": true,
-      "domain": "api.courier.com"
+      "domain": "courier.com"
     },
     {
       "id": "covalent",
@@ -1531,7 +1531,7 @@
       "ops": 8,
       "hash": "286ecfcb41c1749302532cc4efa00664c4e3739d45093ac79dd7b30d9e2fe23a",
       "spec": true,
-      "domain": "api.covalenthq.com"
+      "domain": "covalenthq.com"
     },
     {
       "id": "cowswap",
@@ -1546,7 +1546,7 @@
       "ops": 8,
       "hash": "f14630a22f62a5051a67a3334b2f62cc3b3191b89c2e5756e5f9848f64b94c78",
       "spec": true,
-      "domain": "api.cow.fi"
+      "domain": "cow.fi"
     },
     {
       "id": "crisp",
@@ -1562,7 +1562,7 @@
       "ops": 23,
       "hash": "f008b9be8ebe35fbc2b4e3639538b80daebbbebacdfa2b7f1cfdd3150d5699bd",
       "spec": true,
-      "domain": "api.crisp.chat"
+      "domain": "crisp.chat"
     },
     {
       "id": "cryptocompare",
@@ -1577,7 +1577,7 @@
       "ops": 3,
       "hash": "f79cf280278aa40cf25e3599153a4139e85f58823b5cfa3d26f6c794f935118b",
       "spec": true,
-      "domain": "min-api.cryptocompare.com"
+      "domain": "cryptocompare.com"
     },
     {
       "id": "currencyapi",
@@ -1592,7 +1592,7 @@
       "ops": 4,
       "hash": "0db94b11133cebd293749dba6a164446d4f7b891888e6d97a93d4afee2bbf095",
       "spec": true,
-      "domain": "api.currencyapi.com"
+      "domain": "currencyapi.com"
     },
     {
       "id": "customerio",
@@ -1607,7 +1607,7 @@
       "ops": 8,
       "hash": "1e1bb3dc2cc5c29311e70ce793034bc18646d4fb8d631032689d67d24e3ccb8a",
       "spec": true,
-      "domain": "api.customer.io"
+      "domain": "customer.io"
     },
     {
       "id": "databricks",
@@ -1638,7 +1638,7 @@
       "ops": 8,
       "hash": "272e1bb9f8a3d84d550e76778470677a926a38382a0ce56052e3179f92dbc5f9",
       "spec": true,
-      "domain": "api.datadoghq.com"
+      "domain": "datadoghq.com"
     },
     {
       "id": "deepgram",
@@ -1653,7 +1653,7 @@
       "ops": 6,
       "hash": "a13d0ddfd754804e0149e6ff4de5eaa166ed61e728b63d612cc242e50d0bfaa4",
       "spec": true,
-      "domain": "agent.deepgram.com"
+      "domain": "deepgram.com"
     },
     {
       "id": "deepl",
@@ -1668,7 +1668,7 @@
       "ops": 8,
       "hash": "e0be25d2e600b25528d7f568837a5c67fb4806a45b128eebf9f7abb689482a14",
       "spec": true,
-      "domain": "api.deepl.com"
+      "domain": "deepl.com"
     },
     {
       "id": "defillama",
@@ -1683,7 +1683,7 @@
       "ops": 8,
       "hash": "8169332ffe43423dd72594df76e5ab8f5d5842c24da3c38fa87fa1d2c21a60c1",
       "spec": true,
-      "domain": "api.llama.fi"
+      "domain": "llama.fi"
     },
     {
       "id": "demio",
@@ -1698,7 +1698,7 @@
       "ops": 15,
       "hash": "9e48517c05a1871884eec690d2fc81ff0e9b7dfa9c92cc65d9d04e3472d1371d",
       "spec": true,
-      "domain": "my.demio.com"
+      "domain": "demio.com"
     },
     {
       "id": "deribit",
@@ -1729,7 +1729,7 @@
       "ops": 15,
       "hash": "83bb68d6b4da121c2656d9e0373e2e45bdf0ef1fb6c9843b46d3782312c367de",
       "spec": true,
-      "domain": "api-eu.dhl.com"
+      "domain": "dhl.com"
     },
     {
       "id": "digitalocean",
@@ -1744,7 +1744,7 @@
       "ops": 8,
       "hash": "7d3079f3f0e3ab2f8329f72284d24f9da5dbdc9848aee7e5b771acc60eb79359",
       "spec": true,
-      "domain": "api.digitalocean.com"
+      "domain": "digitalocean.com"
     },
     {
       "id": "dingtalk",
@@ -1759,7 +1759,7 @@
       "ops": 20,
       "hash": "2a0a8e78354a8fa1f4ed3f2415e3325f9427ddc1dcb532aac0600f3f88420d59",
       "spec": true,
-      "domain": "api.dingtalk.com"
+      "domain": "dingtalk.com"
     },
     {
       "id": "directus",
@@ -1806,7 +1806,7 @@
       "ops": 20,
       "hash": "027358d02b44b907611ebf33cfe5292ad467f77c9b7ec1397e39fab4c18cebcc",
       "spec": true,
-      "domain": "discourse.example.com"
+      "domain": "example.com"
     },
     {
       "id": "disqus",
@@ -1837,7 +1837,7 @@
       "ops": 7,
       "hash": "02dc91847690ece68488e246222b214e52e8462f37ab560f0655269ec09a709d",
       "spec": true,
-      "domain": "hub.docker.com"
+      "domain": "docker.com"
     },
     {
       "id": "documenso",
@@ -1852,7 +1852,7 @@
       "ops": 22,
       "hash": "73e018b4145d192b1eb03f5d409cc2a6c212940e3d1b6e4dcc373e0c1edb443f",
       "spec": true,
-      "domain": "app.documenso.com"
+      "domain": "documenso.com"
     },
     {
       "id": "docusign",
@@ -1882,7 +1882,7 @@
       "ops": 8,
       "hash": "d61eedf8fed0fa71ebd5c71f8a13a602daa4dd801fbe0c3ecf914eea5d5543ff",
       "spec": true,
-      "domain": "api.doppler.com"
+      "domain": "doppler.com"
     },
     {
       "id": "drift",
@@ -1913,7 +1913,7 @@
       "ops": 24,
       "hash": "6c8caa2e3b0873d40a5aa83893fc7866a64b803366c4cd2eaf889a65b232fe97",
       "spec": true,
-      "domain": "api.dropboxapi.com"
+      "domain": "dropboxapi.com"
     },
     {
       "id": "dropcontact",
@@ -1928,7 +1928,7 @@
       "ops": 6,
       "hash": "2f1a58e9bcb034f32e448692baf6f898a603d081741b1c6055b6cd9075759285",
       "spec": true,
-      "domain": "api.dropcontact.com"
+      "domain": "dropcontact.com"
     },
     {
       "id": "dune",
@@ -1943,7 +1943,7 @@
       "ops": 8,
       "hash": "051265951c0055fe1aee763ddc708e53c168906f6165a6b921dc428fd4cb4b40",
       "spec": true,
-      "domain": "api.sim.dune.com"
+      "domain": "dune.com"
     },
     {
       "id": "dydx",
@@ -1974,7 +1974,7 @@
       "ops": 18,
       "hash": "1c206880c101fc70a21bb9f5795a4927175913d73c01c5afbf82bf0176cc360a",
       "spec": true,
-      "domain": "api.egoiapp.com"
+      "domain": "egoiapp.com"
     },
     {
       "id": "elastic",
@@ -2005,7 +2005,7 @@
       "ops": 8,
       "hash": "6478044ef751aa8ca71c42df2c435e813b6199615cf9a04e14a77961b0012633",
       "spec": true,
-      "domain": "api.elasticemail.com"
+      "domain": "elasticemail.com"
     },
     {
       "id": "elevenlabs",
@@ -2036,7 +2036,7 @@
       "ops": 14,
       "hash": "e0615667c1a97adaf804f1486b619a15ce3276dd8e5c7a44f4a7f53ff89a6de0",
       "spec": true,
-      "domain": "api.emelia.io"
+      "domain": "emelia.io"
     },
     {
       "id": "erpnext",
@@ -2067,7 +2067,7 @@
       "ops": 8,
       "hash": "35cf1b1b87a17d1266f3bc7f852dbbf4cdc2a76db6a88cf9eba1e58657099098",
       "spec": true,
-      "domain": "api.etherscan.io"
+      "domain": "etherscan.io"
     },
     {
       "id": "etsy",
@@ -2082,7 +2082,7 @@
       "ops": 8,
       "hash": "c4238f931766c92e632f96192dc93f16690e3a09db0649949c68ca6048dde8c7",
       "spec": true,
-      "domain": "openapi.etsy.com"
+      "domain": "etsy.com"
     },
     {
       "id": "eventbrite",
@@ -2129,7 +2129,7 @@
       "ops": 7,
       "hash": "72c36a7289f73b4af13824eb9f5989d061ee36f6d6d08d8b8114e22111ce718c",
       "spec": true,
-      "domain": "v6.exchangerate-api.com"
+      "domain": "exchangerate-api.com"
     },
     {
       "id": "facebook",
@@ -2145,7 +2145,7 @@
       "ops": 16,
       "hash": "29823941e2525718f321edaded3342a9b63e5de6eb33c86d71f28d6d330e65ff",
       "spec": true,
-      "domain": "graph.facebook.com"
+      "domain": "facebook.com"
     },
     {
       "id": "facebook-leadads",
@@ -2160,7 +2160,7 @@
       "ops": 14,
       "hash": "e6efe18ceba5c30971160400a56f5570dee8954ff5a3d88738e25c95ea59502b",
       "spec": true,
-      "domain": "graph.facebook.com"
+      "domain": "facebook.com"
     },
     {
       "id": "feishu",
@@ -2175,7 +2175,7 @@
       "ops": 22,
       "hash": "48118b9cb73c9a34a9f1d4efbd921f93b4628a200f52c1c487edd5ac0c18b07d",
       "spec": true,
-      "domain": "open.feishu.cn"
+      "domain": "feishu.cn"
     },
     {
       "id": "figma",
@@ -2190,7 +2190,7 @@
       "ops": 8,
       "hash": "45cd712d3300eca19f89da820f3ccc4cd8262b697de03cdd3480def4cccf28dc",
       "spec": true,
-      "domain": "api.figma.com"
+      "domain": "figma.com"
     },
     {
       "id": "finnhub",
@@ -2220,7 +2220,7 @@
       "ops": 8,
       "hash": "07ddaa32e86c79f20a2ced070149f2e9ae504e487a12e099a7210ff57ee4b953",
       "spec": true,
-      "domain": "api.firecrawl.dev"
+      "domain": "firecrawl.dev"
     },
     {
       "id": "flutterwave",
@@ -2235,7 +2235,7 @@
       "ops": 8,
       "hash": "b3b71fdd16fb2b76c37b89db760d7af9b5938dbd3d7a5338be5c01261796d901",
       "spec": true,
-      "domain": "api.flutterwave.com"
+      "domain": "flutterwave.com"
     },
     {
       "id": "formio",
@@ -2251,7 +2251,7 @@
       "ops": 19,
       "hash": "2f9198ca11d0ccdcd2e11eaed8bd122203817384c268186f929b94b4917ddf0b",
       "spec": true,
-      "domain": "api.form.io"
+      "domain": "form.io"
     },
     {
       "id": "formstack",
@@ -2282,7 +2282,7 @@
       "ops": 8,
       "hash": "321b1d516b20d3369905ded5951db30477ae1f841d06c577053144356e72465c",
       "spec": true,
-      "domain": "api.fourthwall.com"
+      "domain": "fourthwall.com"
     },
     {
       "id": "freshbooks",
@@ -2297,7 +2297,7 @@
       "ops": 8,
       "hash": "e454f9b009d8d31224b96c36b6211c9ecc42f5074f4f22a824a974cb37744822",
       "spec": true,
-      "domain": "api.freshbooks.com"
+      "domain": "freshbooks.com"
     },
     {
       "id": "freshdesk",
@@ -2360,7 +2360,7 @@
       "ops": 28,
       "hash": "1c9425b19d65a3958c124914b511b4cb58064bdad7f9bcb1a7a651735fb04c64",
       "spec": true,
-      "domain": "api2.frontapp.com"
+      "domain": "frontapp.com"
     },
     {
       "id": "getresponse",
@@ -2376,7 +2376,7 @@
       "ops": 22,
       "hash": "9cd66a6708598f632f5deeac9fd64e02cba3de21fa67444a3d535c2e39048acf",
       "spec": true,
-      "domain": "api.getresponse.com"
+      "domain": "getresponse.com"
     },
     {
       "id": "getstream",
@@ -2391,7 +2391,7 @@
       "ops": 8,
       "hash": "af543d8c05789874dfe67b3b95d52ea1623e59341b9c9b2613a1a52d5f81bb03",
       "spec": true,
-      "domain": "chat.stream-io-api.com"
+      "domain": "stream-io-api.com"
     },
     {
       "id": "ghost",
@@ -2422,7 +2422,7 @@
       "ops": 8,
       "hash": "1ca7ac4ddc2cac199a50332ce5f351de5032829fff852b985ff530230543221b",
       "spec": true,
-      "domain": "api.giphy.com"
+      "domain": "giphy.com"
     },
     {
       "id": "github",
@@ -2440,7 +2440,7 @@
       "ops": 2,
       "hash": "a8fe0cbffe53fcb02c8910c235a8e54b9727b6cb1a704644be7aab4735702256",
       "spec": true,
-      "domain": "api.github.com"
+      "domain": "github.com"
     },
     {
       "id": "gitlab",
@@ -2471,7 +2471,7 @@
       "ops": 8,
       "hash": "1d6b688befc31424aeef3ab000c04fb224f7a4f37a6b8c25fdd60caa2b5f1297",
       "spec": true,
-      "domain": "organization.gladly.com"
+      "domain": "gladly.com"
     },
     {
       "id": "gmx",
@@ -2486,7 +2486,7 @@
       "ops": 8,
       "hash": "350a76ca767ef77c5d35815de0c6877800927771e4921eb591095f55ae16c38b",
       "spec": true,
-      "domain": "arbitrum.gmxapi.io"
+      "domain": "gmxapi.io"
     },
     {
       "id": "gnews",
@@ -2516,7 +2516,7 @@
       "ops": 8,
       "hash": "4a8444f38be02a6975f40ea66783d46e6c645315dd30409ba4c7006a3c7d7d7e",
       "spec": true,
-      "domain": "bankaccountdata.gocardless.com"
+      "domain": "gocardless.com"
     },
     {
       "id": "gohighlevel",
@@ -2531,7 +2531,7 @@
       "ops": 8,
       "hash": "d8cf75d34d338a5d5b5586f4baefa1ca8fd25567deb553bc225ee2586b6675a7",
       "spec": true,
-      "domain": "services.leadconnectorhq.com"
+      "domain": "leadconnectorhq.com"
     },
     {
       "id": "gong",
@@ -2547,7 +2547,7 @@
       "ops": 7,
       "hash": "b97f8d91591f4dbfd691d9506c2119eb5b31df891fc67162a61108b7ebb11121",
       "spec": true,
-      "domain": "api.gong.io"
+      "domain": "gong.io"
     },
     {
       "id": "google-admin",
@@ -2562,7 +2562,7 @@
       "ops": 18,
       "hash": "99a8db96dab1a97b3aa6f92fae475d7f4ba16cdf078223d0dbd56630feee516b",
       "spec": true,
-      "domain": "admin.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-ads",
@@ -2578,7 +2578,7 @@
       "ops": 16,
       "hash": "a83651c7ad212d0c9cca2d5c560df173ab36aa8b40151013bdf53eecea201dbf",
       "spec": true,
-      "domain": "googleads.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-analytics",
@@ -2594,7 +2594,7 @@
       "ops": 15,
       "hash": "47154d17688f74cdc94f96c1bcb8c91fcc1cbb7a4b1115ebb50f9bab2b504330",
       "spec": true,
-      "domain": "analyticsdata.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-bigquery",
@@ -2609,7 +2609,7 @@
       "ops": 15,
       "hash": "bc99cd672296a45fdb5bd7aa4453642bc29027441becfa2234eb0f819170636e",
       "spec": true,
-      "domain": "bigquery.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-books",
@@ -2625,7 +2625,7 @@
       "ops": 15,
       "hash": "4a31ae8c5a276d3d7c57127d6a046a823c9afdaf2ebcaf1233aea6e1061d75a7",
       "spec": true,
-      "domain": "books.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-business-profile",
@@ -2641,7 +2641,7 @@
       "ops": 19,
       "hash": "6b8a43584639f80e572bd834fef7a483e592a6ea3ab6de6fc5345997222f89e0",
       "spec": true,
-      "domain": "mybusinessaccountmanagement.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-calendar",
@@ -2673,7 +2673,7 @@
       "ops": 19,
       "hash": "c58320fe9de6563a516be8058dcee47cd801e2af92b5e92f73fc2edf5c8806c5",
       "spec": true,
-      "domain": "chat.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-cloud-storage",
@@ -2688,7 +2688,7 @@
       "ops": 18,
       "hash": "5557a61920ed25d29cc2b282ff3f7c46e0941fc8d68eefa2d26dd8c977a9f082",
       "spec": true,
-      "domain": "storage.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-contacts",
@@ -2703,7 +2703,7 @@
       "ops": 14,
       "hash": "8a68805c9a50b6a78dfdb2164369e5bc0d5c4180c0d056657de692178e30693e",
       "spec": true,
-      "domain": "people.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-docs",
@@ -2719,7 +2719,7 @@
       "ops": 3,
       "hash": "0ea2000358f2eca971ccd7d8948a95111a3b01cebdc94495369f7311c0c15b09",
       "spec": true,
-      "domain": "docs.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-drive",
@@ -2750,7 +2750,7 @@
       "ops": 15,
       "hash": "91ef9bc3fe72f5bd1feb082169a2ec9c3f4c0c7fe2808c2fcb07968cd73a2032",
       "spec": true,
-      "domain": "firebase.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-gmail",
@@ -2766,7 +2766,7 @@
       "ops": 3,
       "hash": "94de5fa84c151f54196620bac76cc35aa2b61df50ece44727d541671daf886f8",
       "spec": true,
-      "domain": "gmail.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-natural-language",
@@ -2781,7 +2781,7 @@
       "ops": 4,
       "hash": "29a918c56b6eb3e1d305e6cfe322696854d5d4a77579116dc29eeb04cbff52be",
       "spec": true,
-      "domain": "language.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-perspective",
@@ -2796,7 +2796,7 @@
       "ops": 2,
       "hash": "bee284a383ef4ea1ae3b4634f508c57caedb545e14adc88094aea2e50f84268a",
       "spec": true,
-      "domain": "commentanalyzer.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-sheets",
@@ -2814,7 +2814,7 @@
       "ops": 3,
       "hash": "5f4ad9092a6ee153f9144ee634fb553f03d7013917a790a7a4fe1536d4b75f2b",
       "spec": true,
-      "domain": "sheets.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-slides",
@@ -2830,7 +2830,7 @@
       "ops": 5,
       "hash": "ee483660e57e9bd2ebda6d1040e8cd9eacec5392c9a1e6cba6996e3ad45e4b2c",
       "spec": true,
-      "domain": "slides.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-tasks",
@@ -2846,7 +2846,7 @@
       "ops": 12,
       "hash": "f2d1661c2538e3ffc92c87cee6967ce8322adaaf40a6f0a51b9520dff9da0469",
       "spec": true,
-      "domain": "tasks.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-translate",
@@ -2861,7 +2861,7 @@
       "ops": 11,
       "hash": "b716fb65ef8b624b38ec9aa0b261eff16f0cab0be327f2a950b66ebe9e104e6a",
       "spec": true,
-      "domain": "translation.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "google-youtube",
@@ -2876,7 +2876,7 @@
       "ops": 28,
       "hash": "aedb82c4183993f214b37e97cd572711158e6f16758e754cff782e7f7b17c8ca",
       "spec": true,
-      "domain": "youtube.googleapis.com"
+      "domain": "googleapis.com"
     },
     {
       "id": "gorgias",
@@ -2891,7 +2891,7 @@
       "ops": 8,
       "hash": "8d662e5c983e8f16ef1dfd858f03bba916ddb38490b85d94cf1fa73c16e59bb6",
       "spec": true,
-      "domain": "your-domain.gorgias.com"
+      "domain": "gorgias.com"
     },
     {
       "id": "gotify",
@@ -2922,7 +2922,7 @@
       "ops": 15,
       "hash": "44d191be2c281eb5936b112ea75e0c319d3cb46b229607a3c4398173805ee59c",
       "spec": true,
-      "domain": "api.getgo.com"
+      "domain": "getgo.com"
     },
     {
       "id": "grafana",
@@ -2969,7 +2969,7 @@
       "ops": 8,
       "hash": "c382492d45074b4065ffdb0fe9da5ada41a20755d6ee207494159f302f5a1142",
       "spec": true,
-      "domain": "api.groq.com"
+      "domain": "groq.com"
     },
     {
       "id": "gumroad",
@@ -2984,7 +2984,7 @@
       "ops": 8,
       "hash": "07e1b56e0b10f1fc8ba9616db8af06cf6e7fc075eb07b6ce6cc1fbf7d49d17c4",
       "spec": true,
-      "domain": "api.gumroad.com"
+      "domain": "gumroad.com"
     },
     {
       "id": "hackernews",
@@ -2999,7 +2999,7 @@
       "ops": 10,
       "hash": "8100459ae046c4b09597ad07c14190a5b71696914343ba8835c3a90676763757",
       "spec": true,
-      "domain": "hacker-news.firebaseio.com"
+      "domain": "firebaseio.com"
     },
     {
       "id": "harvest",
@@ -3014,7 +3014,7 @@
       "ops": 21,
       "hash": "a54ec9d79f7765020cec128a43628cecae982dd5fde48014a63512893198a93d",
       "spec": true,
-      "domain": "api.harvestapp.com"
+      "domain": "harvestapp.com"
     },
     {
       "id": "height",
@@ -3029,7 +3029,7 @@
       "ops": 8,
       "hash": "36a5d45788185d713ee660a14ad8561cf403c382cbaf49bdf1d311fbeecc3db2",
       "spec": true,
-      "domain": "api.height.app"
+      "domain": "height.app"
     },
     {
       "id": "helius",
@@ -3044,7 +3044,7 @@
       "ops": 8,
       "hash": "b841ddf9def2862d93dac97d36deb6391b50f91865ba1b29b784d67ba42402af",
       "spec": true,
-      "domain": "devnet.helius-rpc.com"
+      "domain": "helius-rpc.com"
     },
     {
       "id": "helpscout",
@@ -3059,7 +3059,7 @@
       "ops": 8,
       "hash": "54fae5395e0e502a91189d49fb27faa0529f4323cba81fbb593ea2bc3f22a2ab",
       "spec": true,
-      "domain": "api.helpscout.net"
+      "domain": "helpscout.net"
     },
     {
       "id": "homeassistant",
@@ -3091,7 +3091,7 @@
       "ops": 8,
       "hash": "cb43de7c06c4003d87d1a7a06624f05508fe12253e072141c7040eef421352ac",
       "spec": true,
-      "domain": "api.honeycomb.io"
+      "domain": "honeycomb.io"
     },
     {
       "id": "httpbin",
@@ -3122,7 +3122,7 @@
       "ops": 4,
       "hash": "c3a15f4e51f65966ac86c989ed76d85ec425a7521d9eecb5a9d875ab43f7c2b6",
       "spec": true,
-      "domain": "api.hubapi.com"
+      "domain": "hubapi.com"
     },
     {
       "id": "huggingface",
@@ -3152,7 +3152,7 @@
       "ops": 4,
       "hash": "14af3d34a694f9b70ac0c905898eb94f2b5a147f506c0750b1e02517f4039224",
       "spec": true,
-      "domain": "api.hunter.io"
+      "domain": "hunter.io"
     },
     {
       "id": "hyperliquid",
@@ -3167,7 +3167,7 @@
       "ops": 2,
       "hash": "fab8c7f762aacca5e4a29a9b352d9870331ec3873f96607ff271df4ae2450a9d",
       "spec": true,
-      "domain": "api.hyperliquid.xyz"
+      "domain": "hyperliquid.xyz"
     },
     {
       "id": "imagekit",
@@ -3183,7 +3183,7 @@
       "ops": 20,
       "hash": "eb71d4509395a7ebe0e98c054b8d1009f43717d49daa81b10f98883fef5a3c11",
       "spec": true,
-      "domain": "api.imagekit.io"
+      "domain": "imagekit.io"
     },
     {
       "id": "insightly",
@@ -3198,7 +3198,7 @@
       "ops": 2,
       "hash": "ed0a972e90b7489ceda5fc7bb5da8cbef0a88e052b50dec0dd1a15768378033e",
       "spec": true,
-      "domain": "api.insightly.com"
+      "domain": "insightly.com"
     },
     {
       "id": "instantly",
@@ -3213,7 +3213,7 @@
       "ops": 7,
       "hash": "99a2e597af20352d7701403576c18d309522f133fc8c928a2bfcb5726eca257c",
       "spec": true,
-      "domain": "api.instantly.ai"
+      "domain": "instantly.ai"
     },
     {
       "id": "intercom",
@@ -3229,7 +3229,7 @@
       "ops": 3,
       "hash": "47f50ffb78e1e8158a8b8aa327249c6ce21cbfa8724095f8415b4212b3ae630e",
       "spec": true,
-      "domain": "api.intercom.io"
+      "domain": "intercom.io"
     },
     {
       "id": "invoiceninja",
@@ -3275,7 +3275,7 @@
       "ops": 21,
       "hash": "143ddcc48cf2c6495d914bb80555dcf898e4c724cec048a829ec0749ad3b2f0f",
       "spec": true,
-      "domain": "api.iterable.com"
+      "domain": "iterable.com"
     },
     {
       "id": "jenkins",
@@ -3338,7 +3338,7 @@
       "ops": 17,
       "hash": "cdef9c9580640e41667c8f5fc8cd820a372d55ef9045ff7025bdada5999f8771",
       "spec": true,
-      "domain": "api.jotform.com"
+      "domain": "jotform.com"
     },
     {
       "id": "jupiter",
@@ -3353,7 +3353,7 @@
       "ops": 4,
       "hash": "00b4eae9405017fd49b860b82a5bfd5c3ec346cff2dcb15823450d8e94759c9e",
       "spec": true,
-      "domain": "api.jup.ag"
+      "domain": "jup.ag"
     },
     {
       "id": "keap",
@@ -3368,7 +3368,7 @@
       "ops": 8,
       "hash": "bb87cdf5256cdadc03ecf770ebaa166f88de1c2998b7020b6ac0a59c46f67230",
       "spec": true,
-      "domain": "api.keap.com"
+      "domain": "keap.com"
     },
     {
       "id": "klaviyo",
@@ -3383,7 +3383,7 @@
       "ops": 22,
       "hash": "150b0270d69d86589c141e56472cb264bac0e69f71e33e2210a71c7e5b890c82",
       "spec": true,
-      "domain": "a.klaviyo.com"
+      "domain": "klaviyo.com"
     },
     {
       "id": "knock",
@@ -3398,7 +3398,7 @@
       "ops": 8,
       "hash": "a32123c1e07bbc256b7b676a69b9254b73ddde6c3c2e301ac297edbd87b8f6c6",
       "spec": true,
-      "domain": "api.knock.app"
+      "domain": "knock.app"
     },
     {
       "id": "kobotoolbox",
@@ -3414,7 +3414,7 @@
       "ops": 19,
       "hash": "1cefd72a9c3ad25d8de1de3fcd04073699e4181b1cbaeee175d01cbb7aca3570",
       "spec": true,
-      "domain": "kf.kobotoolbox.org"
+      "domain": "kobotoolbox.org"
     },
     {
       "id": "kommo",
@@ -3445,7 +3445,7 @@
       "ops": 8,
       "hash": "160dc360e4a13a6a636824c49ba9eb29f03bf66ebaacbc42d2ed5857e482baed",
       "spec": true,
-      "domain": "api.kraken.com"
+      "domain": "kraken.com"
     },
     {
       "id": "krakenfutures",
@@ -3460,7 +3460,7 @@
       "ops": 8,
       "hash": "f11393b278b69eecc0e313d60d1cfedadb3afeff9924c2eaeb06d66dc5829139",
       "spec": true,
-      "domain": "futures.kraken.com"
+      "domain": "kraken.com"
     },
     {
       "id": "kucoin",
@@ -3490,7 +3490,7 @@
       "ops": 8,
       "hash": "745f32426f82d9111f11d46be27564206591231dcc5ba7297127f61b08294a9e",
       "spec": true,
-      "domain": "api.kustomerapp.com"
+      "domain": "kustomerapp.com"
     },
     {
       "id": "lark",
@@ -3506,7 +3506,7 @@
       "ops": 33,
       "hash": "0dff93c242edd89e20c24ff1a7f218980208de798cd637334ff06f7f9959de34",
       "spec": true,
-      "domain": "open.larksuite.com"
+      "domain": "larksuite.com"
     },
     {
       "id": "launchdarkly",
@@ -3521,7 +3521,7 @@
       "ops": 8,
       "hash": "a2029d99a02b420780c87d77256bc4322a24c700ab5589741c4fc19f5b5c5b14",
       "spec": true,
-      "domain": "app.launchdarkly.com"
+      "domain": "launchdarkly.com"
     },
     {
       "id": "lemlist",
@@ -3536,7 +3536,7 @@
       "ops": 8,
       "hash": "7c7b969a2462ce90bcc38ff838a61547204ceafcb073d211abdc30dcdba3e40d",
       "spec": true,
-      "domain": "api.lemlist.com"
+      "domain": "lemlist.com"
     },
     {
       "id": "lemonsqueezy",
@@ -3551,7 +3551,7 @@
       "ops": 8,
       "hash": "b0766467f67a07d26c73924d6610bc57b712e8a8f4c3ca17dfe913a1a962b940",
       "spec": true,
-      "domain": "api.lemonsqueezy.com"
+      "domain": "lemonsqueezy.com"
     },
     {
       "id": "line",
@@ -3567,7 +3567,7 @@
       "ops": 23,
       "hash": "159bea7d0cd1c73d2a0d964feaccdb043e84c44c04f9d43013868b254511e81a",
       "spec": true,
-      "domain": "api.line.me"
+      "domain": "line.me"
     },
     {
       "id": "linear",
@@ -3583,7 +3583,7 @@
       "ops": 1,
       "hash": "784c197c85188a23a59efe762cb05bb759fe6bc9ad6eebc1e7849c8ff0aacebc",
       "spec": true,
-      "domain": "api.linear.app"
+      "domain": "linear.app"
     },
     {
       "id": "linkedin",
@@ -3599,7 +3599,7 @@
       "ops": 15,
       "hash": "030fcce8e908bb728fb4cb2ad8feebc1ba93b53b1b097c33cc812e2c3750c2d4",
       "spec": true,
-      "domain": "api.linkedin.com"
+      "domain": "linkedin.com"
     },
     {
       "id": "linode",
@@ -3614,7 +3614,7 @@
       "ops": 8,
       "hash": "ead195f70a1d372be85a0f40803d3afe33829bcffe42bbf245d0b6dbc382ccad",
       "spec": true,
-      "domain": "api.linode.com"
+      "domain": "linode.com"
     },
     {
       "id": "liveagent",
@@ -3629,7 +3629,7 @@
       "ops": 8,
       "hash": "14ff98dbf988e53fe7c62cffcbf1f8724f08d90f917c5d3babad5144e6848b60",
       "spec": true,
-      "domain": "support.qualityunit.com"
+      "domain": "qualityunit.com"
     },
     {
       "id": "loops",
@@ -3644,7 +3644,7 @@
       "ops": 8,
       "hash": "c95af719612671f208ad306445cab9a1a16ac27f26ec53bc4120ca87838bc5b5",
       "spec": true,
-      "domain": "app.loops.so"
+      "domain": "loops.so"
     },
     {
       "id": "magento",
@@ -3691,7 +3691,7 @@
       "ops": 20,
       "hash": "ced8f859446ccfbbe94c196e7ed9e1a2394788985740a3663a60fc23ff0d0797",
       "spec": true,
-      "domain": "connect.mailerlite.com"
+      "domain": "mailerlite.com"
     },
     {
       "id": "mailersend",
@@ -3706,7 +3706,7 @@
       "ops": 28,
       "hash": "31187b1e638914dd31246996b0cfbedf8dd19f9d198e5ab746ea8e4c4af6b29f",
       "spec": true,
-      "domain": "api.mailersend.com"
+      "domain": "mailersend.com"
     },
     {
       "id": "mailgun",
@@ -3721,7 +3721,7 @@
       "ops": 8,
       "hash": "0dc20cd6d86072c57b1f3e0c33abe563951b4a2007c2c90e40549877bc924363",
       "spec": true,
-      "domain": "api.mailgun.net"
+      "domain": "mailgun.net"
     },
     {
       "id": "mailjet",
@@ -3736,7 +3736,7 @@
       "ops": 8,
       "hash": "408931ec7a700d92d3a6651c997f9a27520f917de7d47e23e1839c2dc1908df9",
       "spec": true,
-      "domain": "api.mailjet.com"
+      "domain": "mailjet.com"
     },
     {
       "id": "mandrill",
@@ -3768,7 +3768,7 @@
       "ops": 12,
       "hash": "709a7f1707be3530984a63d8174ea828e90ee64d0c9e3ce2975bd1add93b5d29",
       "spec": true,
-      "domain": "api.marketstack.com"
+      "domain": "marketstack.com"
     },
     {
       "id": "mastodon",
@@ -3798,7 +3798,7 @@
       "ops": 8,
       "hash": "0de6e57717119b2f574a20f3129d683f05fff692a2148065e29c4f237c7454aa",
       "spec": true,
-      "domain": "matomo.hook0.com"
+      "domain": "hook0.com"
     },
     {
       "id": "matrix",
@@ -3861,7 +3861,7 @@
       "ops": 8,
       "hash": "c35bb565081f0ccdaba313dd6372c452af51910f9f9a0be9fc1c23f9bfc8fc93",
       "spec": true,
-      "domain": "medium2.p.rapidapi.com"
+      "domain": "rapidapi.com"
     },
     {
       "id": "medusa",
@@ -3908,7 +3908,7 @@
       "ops": 15,
       "hash": "91f731629042a6b0fed94283f4ef24fc5f45402f4d05603157da0575611ca355",
       "spec": true,
-      "domain": "api.mem0.ai"
+      "domain": "mem0.ai"
     },
     {
       "id": "messagebird",
@@ -3923,7 +3923,7 @@
       "ops": 4,
       "hash": "57b45d2a587660ced3cef2a71af431edf1ef828c1f3caa9a682f2869a08383a3",
       "spec": true,
-      "domain": "rest.messagebird.com"
+      "domain": "messagebird.com"
     },
     {
       "id": "messari",
@@ -3938,7 +3938,7 @@
       "ops": 8,
       "hash": "81abbd2873a112876a674451529caf7eb4791012372974aa4d0c6e0436982ff5",
       "spec": true,
-      "domain": "api.messari.io"
+      "domain": "messari.io"
     },
     {
       "id": "metabase",
@@ -4002,7 +4002,7 @@
       "ops": 24,
       "hash": "5f540ddc0f8eb183f7c37b5a7f309286c2e5144f176fb94cd8ab5527307bfd3b",
       "spec": true,
-      "domain": "graph.microsoft.com"
+      "domain": "microsoft.com"
     },
     {
       "id": "microsoft-excel",
@@ -4018,7 +4018,7 @@
       "ops": 16,
       "hash": "c12f781b09215c79b788dbfba436059b00a03398798bfee9b5401c3f7ca72f13",
       "spec": true,
-      "domain": "graph.microsoft.com"
+      "domain": "microsoft.com"
     },
     {
       "id": "microsoft-graph-security",
@@ -4034,7 +4034,7 @@
       "ops": 17,
       "hash": "78e94580349836c867e56cd6fd9c4de2f27ce3e8c00f698a07dfcb88a8a6bf79",
       "spec": true,
-      "domain": "graph.microsoft.com"
+      "domain": "microsoft.com"
     },
     {
       "id": "microsoft-onedrive",
@@ -4050,7 +4050,7 @@
       "ops": 2,
       "hash": "9700ed0b613145788a6e83f7940d3403abf51af58fa880f58baab8af8ae6258a",
       "spec": true,
-      "domain": "graph.microsoft.com"
+      "domain": "microsoft.com"
     },
     {
       "id": "microsoft-outlook",
@@ -4066,7 +4066,7 @@
       "ops": 3,
       "hash": "7c835a49c642af8c178ca7607c003183996acd77696eca7d01c119da257d9d46",
       "spec": true,
-      "domain": "graph.microsoft.com"
+      "domain": "microsoft.com"
     },
     {
       "id": "microsoft-sharepoint",
@@ -4082,7 +4082,7 @@
       "ops": 20,
       "hash": "90e4b1c2ed20536ad955bd019fcdcac73f7b93e91a744ce42ffaad8f3eb30681",
       "spec": true,
-      "domain": "graph.microsoft.com"
+      "domain": "microsoft.com"
     },
     {
       "id": "microsoft-storage",
@@ -4114,7 +4114,7 @@
       "ops": 23,
       "hash": "15d71a0e0726a766da58bb9f098f9613fb2259da5bef99ab7decc3104409ed55",
       "spec": true,
-      "domain": "graph.microsoft.com"
+      "domain": "microsoft.com"
     },
     {
       "id": "microsoft-todo",
@@ -4130,7 +4130,7 @@
       "ops": 16,
       "hash": "82f1cb38f0dc4f0452aa7d63cf83a87fc06f0f42ce30a633fa94743c2e8088f5",
       "spec": true,
-      "domain": "graph.microsoft.com"
+      "domain": "microsoft.com"
     },
     {
       "id": "mindee",
@@ -4145,7 +4145,7 @@
       "ops": 14,
       "hash": "5b1fa3c595ab5aa1c2f006ce87be056e4406acb7d1cf45b50580ded25f4f9a8a",
       "spec": true,
-      "domain": "api-v2.mindee.net"
+      "domain": "mindee.net"
     },
     {
       "id": "miro",
@@ -4160,7 +4160,7 @@
       "ops": 8,
       "hash": "08e43aceeb960dcc7fa8add47c8c949a30d81e555976ba1c71771ac99444be0a",
       "spec": true,
-      "domain": "api.miro.com"
+      "domain": "miro.com"
     },
     {
       "id": "misp",
@@ -4191,7 +4191,7 @@
       "ops": 8,
       "hash": "b9109c63e013ad7b684926ef226e1501757184aeac148a746e97e0569f85944b",
       "spec": true,
-      "domain": "api.mistral.ai"
+      "domain": "mistral.ai"
     },
     {
       "id": "mixpanel",
@@ -4206,7 +4206,7 @@
       "ops": 8,
       "hash": "61f5de88194280b7de4aedb32526e453a9be4425ce29767907c3624366717b50",
       "spec": true,
-      "domain": "api.mixpanel.com"
+      "domain": "mixpanel.com"
     },
     {
       "id": "mollie",
@@ -4221,7 +4221,7 @@
       "ops": 8,
       "hash": "859a397cbcdc40df7aac364c7d18bda16c5333e81531439891be0e4273dc0494",
       "spec": true,
-      "domain": "api.mollie.com"
+      "domain": "mollie.com"
     },
     {
       "id": "monday",
@@ -4237,7 +4237,7 @@
       "ops": 1,
       "hash": "567da44bf2b7ef42137e0085f22d1cdbf23183bd737319eae07a6602b0b79422",
       "spec": true,
-      "domain": "api.monday.com"
+      "domain": "monday.com"
     },
     {
       "id": "monicacrm",
@@ -4268,7 +4268,7 @@
       "ops": 8,
       "hash": "db3273b51132369f5e7b04c447e91eb27c5ef9d46415b02905ce1ea1479ba1d4",
       "spec": true,
-      "domain": "deep-index.moralis.io"
+      "domain": "moralis.io"
     },
     {
       "id": "msg91",
@@ -4283,7 +4283,7 @@
       "ops": 16,
       "hash": "41945d161fb72446709ffc2d1ffff6c8126a90fcffb6bdbc8acda1199919d7f3",
       "spec": true,
-      "domain": "api.msg91.com"
+      "domain": "msg91.com"
     },
     {
       "id": "nasa",
@@ -4298,7 +4298,7 @@
       "ops": 10,
       "hash": "0622c0589b9b6b2205a412481d2168565332cc1247203074c549ba00949104d8",
       "spec": true,
-      "domain": "api.nasa.gov"
+      "domain": "nasa.gov"
     },
     {
       "id": "neon",
@@ -4313,7 +4313,7 @@
       "ops": 8,
       "hash": "80d825f0a026e8b59f1675e60cd41e84b8816450ccd7e57fc3ec02394f595e7b",
       "spec": true,
-      "domain": "console.neon.tech"
+      "domain": "neon.tech"
     },
     {
       "id": "netlify",
@@ -4328,7 +4328,7 @@
       "ops": 8,
       "hash": "efe63f2f0d3ca803beb99ca66e988c2ac2bdf210e81c2f4efdf14371081a9f25",
       "spec": true,
-      "domain": "api.netlify.com"
+      "domain": "netlify.com"
     },
     {
       "id": "newrelic",
@@ -4343,7 +4343,7 @@
       "ops": 8,
       "hash": "d13d762384689628f7e30b7338833229655f82e4d3a48eaaebc80d461845b494",
       "spec": true,
-      "domain": "api.newrelic.com"
+      "domain": "newrelic.com"
     },
     {
       "id": "newsapi",
@@ -4389,7 +4389,7 @@
       "ops": 8,
       "hash": "c616930e12b3f004d65755e5c38a75198e036a9368cd0c39db70074097da22a2",
       "spec": true,
-      "domain": "api.ngrok.com"
+      "domain": "ngrok.com"
     },
     {
       "id": "nocodb",
@@ -4421,7 +4421,7 @@
       "ops": 18,
       "hash": "abd20b0bd59f40421b8b5af25c04dba075c4ff2c1d8968fc8f2485b4bbdc07cf",
       "spec": true,
-      "domain": "api.notion.com"
+      "domain": "notion.com"
     },
     {
       "id": "novu",
@@ -4436,7 +4436,7 @@
       "ops": 8,
       "hash": "59a1e390539a2c6f05ce0b03130db512807a50d1b376684ccfa632ea58e8eb52",
       "spec": true,
-      "domain": "api.novu.co"
+      "domain": "novu.co"
     },
     {
       "id": "npm",
@@ -4452,7 +4452,7 @@
       "ops": 17,
       "hash": "e957800a27858aa24c396e33b15c7276a199793c648b432c2f59d7e723fd390e",
       "spec": true,
-      "domain": "registry.npmjs.org"
+      "domain": "npmjs.org"
     },
     {
       "id": "odoo",
@@ -4529,7 +4529,7 @@
       "ops": 28,
       "hash": "de6f6d14099c467e00122139f1c55d497f7055ca9a83b1f9fe1021c1eb8eb7a0",
       "spec": true,
-      "domain": "api.openai.com"
+      "domain": "openai.com"
     },
     {
       "id": "openpix",
@@ -4544,7 +4544,7 @@
       "ops": 16,
       "hash": "1690cec81e5eea466b1b9e9ceadb01111f3f4e025f40684f952ea3874ad4ff97",
       "spec": true,
-      "domain": "api.openpix.com.br"
+      "domain": "com.br"
     },
     {
       "id": "openrouter",
@@ -4575,7 +4575,7 @@
       "ops": 3,
       "hash": "128ef45cb24f8ea942f8672c804806b032317d66b9a17d874a8b085e2cacecff",
       "spec": true,
-      "domain": "api.openweathermap.org"
+      "domain": "openweathermap.org"
     },
     {
       "id": "opsgenie",
@@ -4590,7 +4590,7 @@
       "ops": 8,
       "hash": "18bd35f8ef465d60602df8b90f87be5630f77885a769b1aa2dc2e88537c9cd67",
       "spec": true,
-      "domain": "api.opsgenie.com"
+      "domain": "opsgenie.com"
     },
     {
       "id": "orca",
@@ -4605,7 +4605,7 @@
       "ops": 8,
       "hash": "74c92f83be5337e004608451562b43f53e1eefc991e5ff74868cb9e0b7cb7105",
       "spec": true,
-      "domain": "api.orca.so"
+      "domain": "orca.so"
     },
     {
       "id": "oura",
@@ -4620,7 +4620,7 @@
       "ops": 18,
       "hash": "09271dfd13fe2e545ae3fd47bcfe29aabc0bacf8165b2c1bfef60c65d3f24ed4",
       "spec": true,
-      "domain": "api.none.com"
+      "domain": "none.com"
     },
     {
       "id": "paddle",
@@ -4635,7 +4635,7 @@
       "ops": 26,
       "hash": "d6bc156d897e18fcff908285c19ee7e307c6419e6e85a9ddd0d3a9830af34718",
       "spec": true,
-      "domain": "api.paddle.com"
+      "domain": "paddle.com"
     },
     {
       "id": "pagerduty",
@@ -4651,7 +4651,7 @@
       "ops": 24,
       "hash": "5939ef74f4e78567c7cb42e675f70c1286a06565104c426f6f9e14d70949adab",
       "spec": true,
-      "domain": "api.pagerduty.com"
+      "domain": "pagerduty.com"
     },
     {
       "id": "paraswap",
@@ -4666,7 +4666,7 @@
       "ops": 4,
       "hash": "de85bc6ea72e671247d61e78fa6cd6116d0d170dcb98aadfbd121ee9f64c4f7d",
       "spec": true,
-      "domain": "apiv5.paraswap.io"
+      "domain": "paraswap.io"
     },
     {
       "id": "paypal",
@@ -4681,7 +4681,7 @@
       "ops": 20,
       "hash": "f7b59f7f12a66f2d70b1876818489012c913290f28e91f362a6b22176e8df9f8",
       "spec": true,
-      "domain": "api.paypal.com"
+      "domain": "paypal.com"
     },
     {
       "id": "paystack",
@@ -4696,7 +4696,7 @@
       "ops": 8,
       "hash": "2523e2598e1950ed0a8db2247ab7c22ae2bfafb06b89a79a1f503dd5e9cf1696",
       "spec": true,
-      "domain": "api.paystack.co"
+      "domain": "paystack.co"
     },
     {
       "id": "perplexity",
@@ -4741,7 +4741,7 @@
       "ops": 16,
       "hash": "bb2b6502b6d5376b2cda7dcf831f7131660ffcbde242d6484b0fb644f720ea29",
       "spec": true,
-      "domain": "api.meethue.com"
+      "domain": "meethue.com"
     },
     {
       "id": "pinecone",
@@ -4772,7 +4772,7 @@
       "ops": 3,
       "hash": "5fa8fe2dace5cf68478faad64f0f619d7df7d5845a8da8177f728063b2d44d09",
       "spec": true,
-      "domain": "api.pipedrive.com"
+      "domain": "pipedrive.com"
     },
     {
       "id": "plaid",
@@ -4787,7 +4787,7 @@
       "ops": 8,
       "hash": "3c09e8535d8643a8025ebd45e6ec447447193ef42eeb0732d3db8ffb818fd91d",
       "spec": true,
-      "domain": "production.plaid.com"
+      "domain": "plaid.com"
     },
     {
       "id": "planetscale",
@@ -4802,7 +4802,7 @@
       "ops": 8,
       "hash": "252e75e73b7f32e0d6ae00b2582b3ef7a86fc076e5ebc86ed3da276d3a7c09c2",
       "spec": true,
-      "domain": "api.planetscale.com"
+      "domain": "planetscale.com"
     },
     {
       "id": "plausible",
@@ -4832,7 +4832,7 @@
       "ops": 3,
       "hash": "c4c4caf8b77b14c05ae3826c155b89b9b951f3a9c59cfe174a75b6ff600b121e",
       "spec": true,
-      "domain": "api.plivo.com"
+      "domain": "plivo.com"
     },
     {
       "id": "pocketbase",
@@ -4863,7 +4863,7 @@
       "ops": 8,
       "hash": "787199adb46b288f1c05c90f320dac7b54ea6a7fb7b4c843cbb19135b48aa6bb",
       "spec": true,
-      "domain": "api.poloniex.com"
+      "domain": "poloniex.com"
     },
     {
       "id": "polygonio",
@@ -4878,7 +4878,7 @@
       "ops": 6,
       "hash": "43325524e12300d517736a92842a9cfcb40d426234f5d2a7fb3bd8e3bf2b0bd7",
       "spec": true,
-      "domain": "api.polygon.io"
+      "domain": "polygon.io"
     },
     {
       "id": "posthog",
@@ -4908,7 +4908,7 @@
       "ops": 8,
       "hash": "db1fecad469c0cdd129766e3c05fb6b4e361513b2c9436f5733a1b92d792506a",
       "spec": true,
-      "domain": "api.postmarkapp.com"
+      "domain": "postmarkapp.com"
     },
     {
       "id": "printful",
@@ -4923,7 +4923,7 @@
       "ops": 8,
       "hash": "19064c8775cd34c6a5d7e2a8009f56f4e3d6a338eabbbaa0c2e13e2c7224d508",
       "spec": true,
-      "domain": "api.printful.com"
+      "domain": "printful.com"
     },
     {
       "id": "printify",
@@ -4938,7 +4938,7 @@
       "ops": 8,
       "hash": "a6d03ff3b21e27ef4346484395237a1a6f41b150df33c928f7a0812bf93e50f9",
       "spec": true,
-      "domain": "api.printify.com"
+      "domain": "printify.com"
     },
     {
       "id": "profitwell",
@@ -4954,7 +4954,7 @@
       "ops": 14,
       "hash": "08c910dac3cce8a2dc30d137cda065909a69ebc54a1849ecb486c29d132d50ff",
       "spec": true,
-      "domain": "api.profitwell.com"
+      "domain": "profitwell.com"
     },
     {
       "id": "pubnub",
@@ -4969,7 +4969,7 @@
       "ops": 7,
       "hash": "abb49f62fe1ae5b77b3e9803a528873f0a359c60488e482969450f059ba963d3",
       "spec": true,
-      "domain": "pubsub.pubnub.com"
+      "domain": "pubnub.com"
     },
     {
       "id": "pushbullet",
@@ -4985,7 +4985,7 @@
       "ops": 18,
       "hash": "28257602190a116075e4670e0b5ae933b4e613c469697ffb0a7bdf1cebaa3c69",
       "spec": true,
-      "domain": "api.pushbullet.com"
+      "domain": "pushbullet.com"
     },
     {
       "id": "pushcut",
@@ -5000,7 +5000,7 @@
       "ops": 10,
       "hash": "a7a7073f8e21584ad58b568d937587a22291aee133c2a27ae2876453fe92bbf3",
       "spec": true,
-      "domain": "api.pushcut.io"
+      "domain": "pushcut.io"
     },
     {
       "id": "pusher",
@@ -5030,7 +5030,7 @@
       "ops": 16,
       "hash": "6ec5d381ab398cbe83002c1800119cb9539b2e27c41a502df8229e2864f4b457",
       "spec": true,
-      "domain": "api.pushover.net"
+      "domain": "pushover.net"
     },
     {
       "id": "qdrant",
@@ -5061,7 +5061,7 @@
       "ops": 66,
       "hash": "89b1f15e2ca4c1817b043c24111ae07fbe7909d684e50945adfef9bc45ee74d9",
       "spec": true,
-      "domain": "api.quickbase.com"
+      "domain": "quickbase.com"
     },
     {
       "id": "quickbooks",
@@ -5122,7 +5122,7 @@
       "ops": 22,
       "hash": "d3916f2a384283ee2ca2b69c4fdd046e40c9538758b49bb383bd034d7ee766a2",
       "spec": true,
-      "domain": "api.raindrop.io"
+      "domain": "raindrop.io"
     },
     {
       "id": "ramp",
@@ -5137,7 +5137,7 @@
       "ops": 8,
       "hash": "1af02a87b63b8039d9755f0f05bcbe7414f179f01802f739f53357d0ba3f6b64",
       "spec": true,
-      "domain": "api.ramp.com"
+      "domain": "ramp.com"
     },
     {
       "id": "raydium",
@@ -5167,7 +5167,7 @@
       "ops": 8,
       "hash": "ceceb43a42a0997c7941b3e748f210421d7008098d8dddbe5cf80672dd7814c7",
       "spec": true,
-      "domain": "api.razorpay.com"
+      "domain": "razorpay.com"
     },
     {
       "id": "rdstation",
@@ -5183,7 +5183,7 @@
       "ops": 24,
       "hash": "d8b2aee11b9d77f39593eee8525222374cc8754f5f7fd2e80b1cfd7db13465ec",
       "spec": true,
-      "domain": "crm.rdstation.com"
+      "domain": "rdstation.com"
     },
     {
       "id": "recurly",
@@ -5198,7 +5198,7 @@
       "ops": 8,
       "hash": "dd2a02aa202fee230139f319b2372f18bdcaa2e7cfff2a9e00d5c035335ed44e",
       "spec": true,
-      "domain": "v3.recurly.com"
+      "domain": "recurly.com"
     },
     {
       "id": "reddit",
@@ -5213,7 +5213,7 @@
       "ops": 8,
       "hash": "ca9f928414117ba217d494c24993ac513429de224068fc5ec6d5036e8bd3fc27",
       "spec": true,
-      "domain": "oauth.reddit.com"
+      "domain": "reddit.com"
     },
     {
       "id": "render",
@@ -5228,7 +5228,7 @@
       "ops": 8,
       "hash": "53ae78cd89c9f5a50becb9067829f914e06dd4e816888fb281194cb496c2a777",
       "spec": true,
-      "domain": "api.render.com"
+      "domain": "render.com"
     },
     {
       "id": "replicate",
@@ -5243,7 +5243,7 @@
       "ops": 8,
       "hash": "a3e5f0fed37d5c9a7585383594c5923d78fdeaea6b005436b0449878209408ab",
       "spec": true,
-      "domain": "api.replicate.com"
+      "domain": "replicate.com"
     },
     {
       "id": "resend",
@@ -5258,7 +5258,7 @@
       "ops": 28,
       "hash": "b6e4dadd78484077117d0708a36022a02772719ae19c93c175bba24fd2068b9c",
       "spec": true,
-      "domain": "api.resend.com"
+      "domain": "resend.com"
     },
     {
       "id": "rocketchat",
@@ -5289,7 +5289,7 @@
       "ops": 8,
       "hash": "a49913b07e543fc15d94aab4773ce959726b2c7a006e5d2a3d61549b9eae55e5",
       "spec": true,
-      "domain": "api.rollbar.com"
+      "domain": "rollbar.com"
     },
     {
       "id": "rundeck",
@@ -5320,7 +5320,7 @@
       "ops": 8,
       "hash": "e01ae73bcf51415dd692f06b50855f75e7c5deaf72c10969bd83b4b11a5c517d",
       "spec": true,
-      "domain": "api.salesflare.com"
+      "domain": "salesflare.com"
     },
     {
       "id": "salesforce",
@@ -5352,7 +5352,7 @@
       "ops": 21,
       "hash": "659f0eb188b1c0983511a62aa86305abf98d4a8a63225cf023f4001afb40299d",
       "spec": true,
-      "domain": "apis.salesmate.io"
+      "domain": "salesmate.io"
     },
     {
       "id": "santiment",
@@ -5383,7 +5383,7 @@
       "ops": 8,
       "hash": "809a7630801e2f28428523f0a937469321c7f568e6460c0dd8c6215a82aacbee",
       "spec": true,
-      "domain": "api.savvycal.app"
+      "domain": "savvycal.app"
     },
     {
       "id": "scrapingbee",
@@ -5398,7 +5398,7 @@
       "ops": 3,
       "hash": "939c68c76f04d654aa67e8c2a6ab584b1a81f7a768c7b2d8bfe98cb378691bca",
       "spec": true,
-      "domain": "app.scrapingbee.com"
+      "domain": "scrapingbee.com"
     },
     {
       "id": "seatable",
@@ -5429,7 +5429,7 @@
       "ops": 18,
       "hash": "507b660c04f6b1cfed86d79b4dde53356b62dca7b32cf22c752be6557700715e",
       "spec": true,
-      "domain": "api.securityscorecard.io"
+      "domain": "securityscorecard.io"
     },
     {
       "id": "segment",
@@ -5444,7 +5444,7 @@
       "ops": 8,
       "hash": "442814e2c89e6844a12a9539f3fbb4e88ede2efbf0ce2cb98dad706402e071fd",
       "spec": true,
-      "domain": "api.segmentapis.com"
+      "domain": "segmentapis.com"
     },
     {
       "id": "semrush",
@@ -5459,7 +5459,7 @@
       "ops": 5,
       "hash": "c1a57809c9eadf930f47740f9a8ad513e2627de76cc5a94699e4097f98a5043b",
       "spec": true,
-      "domain": "api.semrush.com"
+      "domain": "semrush.com"
     },
     {
       "id": "sendbird",
@@ -5474,7 +5474,7 @@
       "ops": 8,
       "hash": "52927ee80c063f73098b56dc9ab7d80eeba3063c0af6b4b75feb35c8d1684429",
       "spec": true,
-      "domain": "api.sendbird.com"
+      "domain": "sendbird.com"
     },
     {
       "id": "sendgrid",
@@ -5490,7 +5490,7 @@
       "ops": 18,
       "hash": "465a59184bf15b0f1856c7f2419c5047ca3f56e597ec8cff0d68e0dfd5eca865",
       "spec": true,
-      "domain": "api.sendgrid.com"
+      "domain": "sendgrid.com"
     },
     {
       "id": "sendpulse",
@@ -5505,7 +5505,7 @@
       "ops": 8,
       "hash": "97cdebdef22c4b48dae3f70d37c728deaf7b20043096bff07d4b59f8170e2e06",
       "spec": true,
-      "domain": "api.sendpulse.com"
+      "domain": "sendpulse.com"
     },
     {
       "id": "sendy",
@@ -5536,7 +5536,7 @@
       "ops": 22,
       "hash": "f6cf18ff7ac172181d6f077c2f838ba6add3cbf1fcd2ab665c69ab1714be711f",
       "spec": true,
-      "domain": "us.sentry.io"
+      "domain": "sentry.io"
     },
     {
       "id": "serper",
@@ -5551,7 +5551,7 @@
       "ops": 7,
       "hash": "412bcde2f55cba3c953e4739ab977624a181b5a0bd074021d30681842c90ed30",
       "spec": true,
-      "domain": "google.serper.dev"
+      "domain": "serper.dev"
     },
     {
       "id": "servicenow",
@@ -5598,7 +5598,7 @@
       "ops": 8,
       "hash": "4e81b7b1b96d747987fef094b8c0acc582580328ae94c540557658b3db6347eb",
       "spec": true,
-      "domain": "api.app.shortcut.com"
+      "domain": "shortcut.com"
     },
     {
       "id": "signl4",
@@ -5613,7 +5613,7 @@
       "ops": 12,
       "hash": "c214e57361560a0bcf0446398a99d2c6b884ceffa33258b06f803d18f4e5eb21",
       "spec": true,
-      "domain": "connect.signl4.com"
+      "domain": "signl4.com"
     },
     {
       "id": "sinch",
@@ -5628,7 +5628,7 @@
       "ops": 8,
       "hash": "683ae46570293423af2f70c42dc5fb9ab61fa44c5424fd82b2e58c5956074625",
       "spec": true,
-      "domain": "us.sms.api.sinch.com"
+      "domain": "sinch.com"
     },
     {
       "id": "slack",
@@ -5659,7 +5659,7 @@
       "ops": 8,
       "hash": "461a746b0df42e010a271426532c4344f14323556ad1770574425db8238e9351",
       "spec": true,
-      "domain": "api.smartsheet.com"
+      "domain": "smartsheet.com"
     },
     {
       "id": "smtp2go",
@@ -5674,7 +5674,7 @@
       "ops": 8,
       "hash": "ebfb0603683aaa90a51e25a30e15319918658fb08ee479dc0de0348779dfd02d",
       "spec": true,
-      "domain": "api.smtp2go.com"
+      "domain": "smtp2go.com"
     },
     {
       "id": "snov",
@@ -5689,7 +5689,7 @@
       "ops": 8,
       "hash": "50d505abd105bbcd3fee7f2097f3dc14d372bfbf663ea297a74d6dd251e1f266",
       "spec": true,
-      "domain": "api.snov.io"
+      "domain": "snov.io"
     },
     {
       "id": "snyk",
@@ -5704,7 +5704,7 @@
       "ops": 8,
       "hash": "79a56bc5608cd7a111fbdf36ddfb2980790fce4619200c53de73c40649a7056a",
       "spec": true,
-      "domain": "api.snyk.io"
+      "domain": "snyk.io"
     },
     {
       "id": "sparkpost",
@@ -5719,7 +5719,7 @@
       "ops": 8,
       "hash": "02a5ddb442e3c9f9caed6b0383f0e16fc1168646be79f12e676a1df68948a9b5",
       "spec": true,
-      "domain": "api.sparkpost.com"
+      "domain": "sparkpost.com"
     },
     {
       "id": "splunk",
@@ -5750,7 +5750,7 @@
       "ops": 8,
       "hash": "dcf9f038375a5ebfcf433dc86a27216aedef76250189cad600ed81bf24dd3580",
       "spec": true,
-      "domain": "api.spotify.com"
+      "domain": "spotify.com"
     },
     {
       "id": "square",
@@ -5765,7 +5765,7 @@
       "ops": 21,
       "hash": "42a66f5114b56c05ce8e865a9e0e4b5687e2d5a6c29dd79367930b5425dabc41",
       "spec": true,
-      "domain": "connect.squareup.com"
+      "domain": "squareup.com"
     },
     {
       "id": "stability",
@@ -5780,7 +5780,7 @@
       "ops": 7,
       "hash": "e54a2cef085b31fd37464fe666dcb9efa7551d0f757a7847fa40acb058ed1003",
       "spec": true,
-      "domain": "api.stability.ai"
+      "domain": "stability.ai"
     },
     {
       "id": "stackby",
@@ -5811,7 +5811,7 @@
       "ops": 18,
       "hash": "5409138c04f2747bef6bc45388b65a8118df661aa00b0746fe36fb483ce052bb",
       "spec": true,
-      "domain": "mapi.storyblok.com"
+      "domain": "storyblok.com"
     },
     {
       "id": "strapi",
@@ -5859,7 +5859,7 @@
       "ops": 23,
       "hash": "274ab714b28fb8528ee5a883f7d4f62d30901ae77eab2e40db7b919bcbad9397",
       "spec": true,
-      "domain": "api.stripe.com"
+      "domain": "stripe.com"
     },
     {
       "id": "supabase",
@@ -5890,7 +5890,7 @@
       "ops": 20,
       "hash": "861949f7f418d21927d8593e9d22fe4a1195fd5596b85e5085c0bc09cdd57f0a",
       "spec": true,
-      "domain": "api.surveymonkey.com"
+      "domain": "surveymonkey.com"
     },
     {
       "id": "syncromsp",
@@ -5922,7 +5922,7 @@
       "ops": 31,
       "hash": "b0e1bf671f53ace66c9a4892fa53b8b69d7b8f183bb0a74133c74dc8b6e4d617",
       "spec": true,
-      "domain": "api.taiga.io"
+      "domain": "taiga.io"
     },
     {
       "id": "tally",
@@ -5937,7 +5937,7 @@
       "ops": 15,
       "hash": "f333ba7f88d58ad2ed031540fd30280a549c4d4d6aed40c41b9d643dc1587908",
       "spec": true,
-      "domain": "api.tally.so"
+      "domain": "tally.so"
     },
     {
       "id": "tapfiliate",
@@ -5952,7 +5952,7 @@
       "ops": 20,
       "hash": "85f5bce42b802b7eef699eb9a3631c513a3f36a7f5d2884432a13ea7e951a8a3",
       "spec": true,
-      "domain": "api.tapfiliate.com"
+      "domain": "tapfiliate.com"
     },
     {
       "id": "tatum",
@@ -5967,7 +5967,7 @@
       "ops": 8,
       "hash": "ddb7cece7abb730c77c50b63f7c5df67ed138d5c466fe4d837d2afbea38eccef",
       "spec": true,
-      "domain": "api.tatum.io"
+      "domain": "tatum.io"
     },
     {
       "id": "teamwork",
@@ -5982,7 +5982,7 @@
       "ops": 8,
       "hash": "fed2780d9c73bb9e560f53330dd7cb197db0c88dcc9ddc93a52ed43069ee79b9",
       "spec": true,
-      "domain": "raw.githubusercontent.com"
+      "domain": "githubusercontent.com"
     },
     {
       "id": "telegram",
@@ -6013,7 +6013,7 @@
       "ops": 8,
       "hash": "bc7bd41fc413d12247ffa6ea4d2f834158421b9fc43f1dfb488214e0374e3197",
       "spec": true,
-      "domain": "api.telnyx.com"
+      "domain": "telnyx.com"
     },
     {
       "id": "thehive",
@@ -6045,7 +6045,7 @@
       "ops": 23,
       "hash": "b1031f69e8ca1b0ca3975ecbd50582f62e28fadef6594aebd38b9bad89f39834",
       "spec": true,
-      "domain": "api.todoist.com"
+      "domain": "todoist.com"
     },
     {
       "id": "togetherai",
@@ -6060,7 +6060,7 @@
       "ops": 8,
       "hash": "7dc937504111d3774ffeaee97f0cbcc02687dada27aa8c8427c03cf75e281e98",
       "spec": true,
-      "domain": "api.together.ai"
+      "domain": "together.ai"
     },
     {
       "id": "toggl",
@@ -6091,7 +6091,7 @@
       "ops": 20,
       "hash": "7af58ad4a4e0599a192a199526c861e201d9d835905555d7c190163ece4d63f5",
       "spec": true,
-      "domain": "api.travis-ci.com"
+      "domain": "travis-ci.com"
     },
     {
       "id": "trello",
@@ -6122,7 +6122,7 @@
       "ops": 1,
       "hash": "09e1fe98cfbe14394daa5cff63b3e7369fe41d98c456df4a8a6b2bfe1f66c373",
       "spec": true,
-      "domain": "api.twilio.com"
+      "domain": "twilio.com"
     },
     {
       "id": "twist",
@@ -6138,7 +6138,7 @@
       "ops": 22,
       "hash": "79b0cc15b54fbc689b5d80bcd59867cfdd9c83f782ee710d026e4191da551648",
       "spec": true,
-      "domain": "api.twist.com"
+      "domain": "twist.com"
     },
     {
       "id": "twitter",
@@ -6154,7 +6154,7 @@
       "ops": 24,
       "hash": "0172080b3596ce71903177d5c57b0ec3bd629a57aef02d60c3fb2ad52bf5d764",
       "spec": true,
-      "domain": "api.x.com"
+      "domain": "x.com"
     },
     {
       "id": "typebot",
@@ -6169,7 +6169,7 @@
       "ops": 16,
       "hash": "dc60794317205e14a3ac8b13f304ae2007b09039f625dc7f9d92990d4ac1a9cd",
       "spec": true,
-      "domain": "api.typebot.io"
+      "domain": "typebot.io"
     },
     {
       "id": "typeform",
@@ -6185,7 +6185,7 @@
       "ops": 20,
       "hash": "7e34e08cfa0a274639ea5a3eb7cb075aa580cc3cf9a2c55c60f3c5b99b45ba7d",
       "spec": true,
-      "domain": "api.typeform.com"
+      "domain": "typeform.com"
     },
     {
       "id": "typesense",
@@ -6216,7 +6216,7 @@
       "ops": 3,
       "hash": "4cc005e58170ac976a2a7ae5d48bf329108cdbe8415904075ec21c19619ba392",
       "spec": true,
-      "domain": "api.uniswap.org"
+      "domain": "uniswap.org"
     },
     {
       "id": "unleashed",
@@ -6232,7 +6232,7 @@
       "ops": 22,
       "hash": "bf86351823c927bdc48a6d3d8f60d6496d7831aefa19aac226b1ffe8c8953c2d",
       "spec": true,
-      "domain": "api.unleashedsoftware.com"
+      "domain": "unleashedsoftware.com"
     },
     {
       "id": "unsplash",
@@ -6247,7 +6247,7 @@
       "ops": 8,
       "hash": "7234cfa6a0b593f159cf00f7c37aca9380eaa8f0864cb00ae9d21d2c2e127f6d",
       "spec": true,
-      "domain": "api.unsplash.com"
+      "domain": "unsplash.com"
     },
     {
       "id": "upbit",
@@ -6278,7 +6278,7 @@
       "ops": 17,
       "hash": "64f7aba15e5aa12763b8b1671c1576e66922a3bc35989ca344a556449be28716",
       "spec": true,
-      "domain": "api.uplead.com"
+      "domain": "uplead.com"
     },
     {
       "id": "upstash",
@@ -6293,7 +6293,7 @@
       "ops": 8,
       "hash": "df4904c93b1c90c265bfe7f0fee4f41e863a9d4422c25613f41819abea0e050d",
       "spec": true,
-      "domain": "api.upstash.com"
+      "domain": "upstash.com"
     },
     {
       "id": "uptimerobot",
@@ -6308,7 +6308,7 @@
       "ops": 13,
       "hash": "22cea43487308c4f7bd2d2dd429e5ecdb9d01830cf33b32b2b02cf3bf6a60a87",
       "spec": true,
-      "domain": "api.uptimerobot.com"
+      "domain": "uptimerobot.com"
     },
     {
       "id": "urlscanio",
@@ -6338,7 +6338,7 @@
       "ops": 30,
       "hash": "8c840655c510974bb97f2feb075be5abcbf8aaf07e17d11643c761dc3dbf4c5e",
       "spec": true,
-      "domain": "api.vercel.com"
+      "domain": "vercel.com"
     },
     {
       "id": "vero",
@@ -6354,7 +6354,7 @@
       "ops": 7,
       "hash": "597a67fd887a9e2fb941a9081f5252d7ce6f34c1f91b5c6264d070bcb1ad43c8",
       "spec": true,
-      "domain": "api.getvero.com"
+      "domain": "getvero.com"
     },
     {
       "id": "vimeo",
@@ -6369,7 +6369,7 @@
       "ops": 8,
       "hash": "b6c436c32a9db7b6d85a781ad4642af1f7272fb935dcdc7295250a12f71e3bd5",
       "spec": true,
-      "domain": "api.vimeo.com"
+      "domain": "vimeo.com"
     },
     {
       "id": "vonage",
@@ -6384,7 +6384,7 @@
       "ops": 5,
       "hash": "c5b07fb9b65e141becbe267b81347eacd1428985d578ecfedf8aeeb7392262f4",
       "spec": true,
-      "domain": "rest.nexmo.com"
+      "domain": "nexmo.com"
     },
     {
       "id": "voyageai",
@@ -6399,7 +6399,7 @@
       "ops": 3,
       "hash": "662be676a0b80c6314f74f58f55f85bb0704e1c45ea70df0b5e8a7dbf9a2a891",
       "spec": true,
-      "domain": "api.voyageai.com"
+      "domain": "voyageai.com"
     },
     {
       "id": "vultr",
@@ -6414,7 +6414,7 @@
       "ops": 8,
       "hash": "b2168bbe2548f1f7ba5a830f803758f54ae146f1abee3a6f041ef27de5cf79cd",
       "spec": true,
-      "domain": "api.vultr.com"
+      "domain": "vultr.com"
     },
     {
       "id": "weaviate",
@@ -6460,7 +6460,7 @@
       "ops": 23,
       "hash": "49c087b4af3bac2ee05d376d1284e676e1b17054a15a6c902e0a10878527f89e",
       "spec": true,
-      "domain": "api.webflow.com"
+      "domain": "webflow.com"
     },
     {
       "id": "wekan",
@@ -6492,7 +6492,7 @@
       "ops": 12,
       "hash": "d3017189ddc41a1cddd4b55338511a60e4fedfa4593695fe2b7d046b2aba2f4f",
       "spec": true,
-      "domain": "graph.facebook.com"
+      "domain": "facebook.com"
     },
     {
       "id": "whitebit",
@@ -6522,7 +6522,7 @@
       "ops": 8,
       "hash": "22a39122d2cb03a958111b3b3c5946b803ae1960477159d9412ef701246908b9",
       "spec": true,
-      "domain": "api.wise.com"
+      "domain": "wise.com"
     },
     {
       "id": "wolframalpha",
@@ -6630,7 +6630,7 @@
       "ops": 9,
       "hash": "999ea13813a8dfa72b57ce5b89ce593c40acadd8a038c7bfe6d1acbf8d44901c",
       "spec": true,
-      "domain": "api.xero.com"
+      "domain": "xero.com"
     },
     {
       "id": "yourls",
@@ -6661,7 +6661,7 @@
       "ops": 21,
       "hash": "0fc05466462d9b4d87cc8823e0d1c23f39d61455096fcd8e888a787b9ddd01ab",
       "spec": true,
-      "domain": "openapi.zalo.me"
+      "domain": "zalo.me"
     },
     {
       "id": "zammad",
@@ -6724,7 +6724,7 @@
       "ops": 3,
       "hash": "ff17ff73276d6288652d5798ad2e9bb28d0fd57ad0b7dfb39b88bdb145a843bd",
       "spec": true,
-      "domain": "api.zoom.us"
+      "domain": "zoom.us"
     },
     {
       "id": "zulip",

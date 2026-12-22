@@ -53,7 +53,19 @@ for (const id of readdirSync(servicesDir).sort()) {
     writeFileSync(join(distDir, `${id}.json`), raw);
     const su = doc.servers?.[0]?.url || '';
     let domain = '';
-    if (su && !su.includes('{')) { try { domain = new URL(su).hostname.replace(/^www\./, ''); } catch {} }
+    if (su && !su.includes('{')) {
+      try {
+        const host = new URL(su).hostname.replace(/^www\./, '');
+        const reg = host.split('.').slice(-2).join('.');
+        // Brandfetch keys on the brand domain, not API subdomains (api.x.com -> x.com).
+        // Generic cloud hosts (googleapis.com) would give a WRONG brand logo for
+        // non-cloud providers (e.g. ActiveCampaign seeded with storage.googleapis.com),
+        // so blank those -> letter fallback, not a mislabelled logo.
+        const GENERIC_CLOUD = ['googleapis.com', 'amazonaws.com', 'cloudfront.net', 'azure.com', 'cloud.google.com'];
+        const cloud = /^(google|aws|azure|gcp|ms-)/.test(id);
+        domain = (GENERIC_CLOUD.includes(reg) && !cloud) ? '' : reg;
+      } catch {}
+    }
     OPS[id] = opsList(doc);
     services.push({ ...doc['x-catalog'], ops: countOps(doc), hash: sha(raw), spec: true, domain });
   } else if (existsSync(metaPath)) {
