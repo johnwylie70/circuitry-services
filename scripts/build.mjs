@@ -74,7 +74,7 @@ const html = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Circuitry services catalogue</title>
+<title>CircuitFlow services catalogue</title>
 <style>
   :root { color-scheme: light dark; --fg:#18181b; --mut:#6b7280; --line:#e5e7eb; --bg:#fafafa; --card:#fff; --accent:#2563eb; }
   @media (prefers-color-scheme: dark) { :root { --fg:#e5e7eb; --mut:#9ca3af; --line:#27272a; --bg:#111113; --card:#1a1a1e; } }
@@ -104,7 +104,7 @@ const html = `<!doctype html>
 </head>
 <body>
 <header>
-  <h1>Circuitry services catalogue</h1>
+  <h1>CircuitFlow services catalogue</h1>
   <p>${index.count} services catalogued — ${index.specCount} ship full specs; the catalogue grows with every PR.
      Consume with <code>api("service-id")</code>; point
      <code>CIRCUITFLOW_SERVICES_DIR</code> at <code>dist/</code> for offline use.</p>

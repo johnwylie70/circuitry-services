@@ -1,4 +1,4 @@
-# Circuitry services catalogue
+# CircuitFlow services catalogue
 
 ![services](https://img.shields.io/badge/services-435-2563eb)
 ![full specs](https://img.shields.io/badge/full_specs-126-16a34a)
@@ -10,10 +10,6 @@ The open service catalogue behind [CircuitFlow](https://github.com/johnwylie70/C
 One folder per service: a compact OpenAPI manifest, its auth scheme, and metadata.
 Plain data, no code — CI checks every manifest, and `api()` generates the callable
 from the file alone.
-
-Part of the [Circuitry](https://github.com/johnwylie70/Circuitry) ecosystem —
-the same catalogue feeds [Circuitry Studio's integrations gallery](https://www.circuitry.dev/docs/plugins)
-and the [Service Connectors docs](https://www.circuitry.dev/docs/circuitflow/services).
 
 ```python
 from circuitflow import api

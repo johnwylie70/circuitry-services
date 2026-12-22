@@ -2,7 +2,7 @@
   "name": "circuitry-services",
   "version": "1.0.0",
   "private": true,
-  "description": "The open service catalogue: one folder per service, compact OpenAPI specs, CI-verified. Consumed by CircuitFlow's api() resolver (CIRCUITFLOW_SERVICES_DIR=dist) and Circuitry Studio's integrations gallery.",
+  "description": "The open service catalogue: one folder per service, compact OpenAPI specs, CI-verified. Consumed by CircuitFlow's api() resolver (CIRCUITFLOW_SERVICES_DIR=dist).",
   "type": "module",
   "scripts": {
     "seed": "tsx scripts/seed.ts",
