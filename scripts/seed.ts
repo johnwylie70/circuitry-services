@@ -82,7 +82,7 @@ for (const [id, { entry, paths }] of [...merged].sort()) {
         id, label: v.label, category: entry.category || v.category, icon: id, aliases: [],
         needsConnection: Boolean(v.needsConnection), scope: 'stub',
         featured: Boolean((entry as { featured?: boolean }).featured),
-        specSource: null, note: 'spec fetched at runtime (specUrl) — no inline spec',
+        specSource: null,
       },
     }, null, 2) + '\n');
     if (existsSync(specPath)) rmSync(specPath);

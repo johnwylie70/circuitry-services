@@ -62,9 +62,9 @@ const cards = services.map((s) => {
            onerror="this.replaceWith(Object.assign(document.createElement('span'), { className: 'ph', textContent: '${initial}' }))">
       <div class="meta">
         <h3>${esc(s.label)}${s.featured ? ' <span class="star" title="Featured">★</span>' : ''}</h3>
-        <code>api("${esc(s.id)}")</code>
-        <p class="meta-line">${s.spec ? `${s.ops} operation${s.ops === 1 ? '' : 's'} · ${esc(s.category)}` : `spec pending — ${esc(s.category)} · in the live catalog, awaiting export`}</p>
-        <span class="badge ${s.spec ? 'ok' : 'stub'}">${s.spec ? 'verified' : 'stub'}</span>
+        ${s.spec ? `<code>api("${esc(s.id)}")</code>` : ''}
+        <p class="meta-line">${s.spec ? `${s.ops} operation${s.ops === 1 ? '' : 's'} · ${esc(s.category)}` : esc(s.category)}</p>
+        ${s.spec ? '<span class="badge ok">verified</span>' : ''}
       </div>
     </article>`;
 }).join('\n');
@@ -105,7 +105,7 @@ const html = `<!doctype html>
 <body>
 <header>
   <h1>Circuitry services catalogue</h1>
-  <p>${index.count} services — ${index.specCount} with specs, the rest awaiting a spec PR.
+  <p>${index.count} services catalogued — ${index.specCount} ship full specs; the catalogue grows with every PR.
      Consume with <code>api("service-id")</code>; point
      <code>CIRCUITFLOW_SERVICES_DIR</code> at <code>dist/</code> for offline use.</p>
   <input id="q" type="search" placeholder="Search id, name, alias, category…" autofocus>

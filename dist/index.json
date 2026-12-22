@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T11:55:16.138Z",
+  "generated": "2026-12-22T12:08:31.181Z",
   "count": 435,
   "specCount": 126,
   "services": [
@@ -3010,7 +3010,6 @@
       "scope": "stub",
       "featured": false,
       "specSource": null,
-      "note": "spec fetched at runtime (specUrl) — no inline spec",
       "ops": 0,
       "hash": null,
       "spec": false

@@ -94,9 +94,7 @@ callable from this file alone.
 
 - `verified` — a manifest that `api()` can resolve today.
 - `stub` — the service is in the vocabulary (435 providers) but has no inline
-  spec yet (its spec is fetched at runtime, or it's user-hosted). Stubs appear
-  on the catalogue page as "spec pending — PR welcome". Promoting a stub to
-  verified is exactly the PR above.
+  spec yet. Promoting a stub to verified is exactly the PR above.
 
 ## Where the seed comes from
 
