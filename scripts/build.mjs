@@ -63,7 +63,7 @@ const cards = services.map((s) => {
       <div class="meta">
         <h3>${esc(s.label)}${s.featured ? ' <span class="star" title="Featured">★</span>' : ''}</h3>
         <code>api("${esc(s.id)}")</code>
-        <p class="meta-line">${s.spec ? `${s.ops} operation${s.ops === 1 ? '' : 's'} · ${esc(s.category)}` : `spec pending — ${esc(s.category)} · PR welcome`}</p>
+        <p class="meta-line">${s.spec ? `${s.ops} operation${s.ops === 1 ? '' : 's'} · ${esc(s.category)}` : `spec pending — ${esc(s.category)} · in the live catalog, awaiting export`}</p>
         <span class="badge ${s.spec ? 'ok' : 'stub'}">${s.spec ? 'verified' : 'stub'}</span>
       </div>
     </article>`;

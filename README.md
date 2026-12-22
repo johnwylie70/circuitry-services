@@ -1,8 +1,9 @@
 # Circuitry services catalogue
 
 The open service catalogue behind [CircuitFlow](https://github.com/johnwylie70/CircuitFlow)'s
-`api("service")` — **435 services, 126 with specs, the rest awaiting a spec PR.**
-One folder per service: a compact OpenAPI manifest, its auth scheme, and metadata.
+`api("service")` — **435 services; 126 exported with specs, the rest being
+harvested from the live catalog.** One folder per service: a compact OpenAPI
+manifest, its auth scheme, and metadata.
 Plain data, no code — CI checks every manifest, and `api()` generates the callable
 from the file alone.
 
@@ -51,8 +52,11 @@ A 15-minute PR — one `service.json`, CI checks it. Full guide in
 
 ## Status
 
-- 435 providers: 126 with specs, 309 stubs (spec pending), 41 with templated
-  hosts (`needsHost` — user-supplied, e.g. `{subdomain}.myshopify.com`).
+- 435 providers: 126 exported with specs; 309 awaiting export from the live
+  catalog (they have specs there — the aggregator harvests them); 41 with
+  templated hosts (`needsHost` — user-supplied, e.g. `{subdomain}.myshopify.com`).
+- A service that isn't in the live catalog at all is added by PR — see
+  CONTRIBUTING.
 - Every manifest: https + public host (or templated), unique `operationId`s,
   `x-catalog` metadata with provenance.
 - `lastVerified` is stamped by CI on merge.
