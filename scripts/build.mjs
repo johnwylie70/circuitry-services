@@ -170,9 +170,9 @@ ${cards}
   // Icon cascade (mirrors provider-icon.ts): x-logo/simple-icons -> domain favicon -> letter
   function iconFail(img) {
     const dom = img.dataset.dom;
-    if (dom && !img.dataset.fav) {
-      img.dataset.fav = '1';
-      img.src = 'https://icons.duckduckgo.com/ip3/' + encodeURIComponent(dom) + '.ico';
+    if (dom && !img.dataset.bf) {
+      img.dataset.bf = '1';
+      img.src = 'https://cdn.brandfetch.io/' + encodeURIComponent(dom);
       return;
     }
     const ph = document.createElement('span');
