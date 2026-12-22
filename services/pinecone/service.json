@@ -1,0 +1,292 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Pinecone Plane",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://unknown"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "Api-Key": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "Api-Key"
+      }
+    }
+  },
+  "security": [
+    {
+      "Api-Key": []
+    }
+  ],
+  "paths": {
+    "/vectors/upsert": {
+      "post": {
+        "operationId": "pinecone_upsertvectors",
+        "summary": "Upsert vectors",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Api-Key": []
+          }
+        ]
+      }
+    },
+    "/query": {
+      "post": {
+        "operationId": "pinecone_queryvectors",
+        "summary": "Search with a vector",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Api-Key": []
+          }
+        ]
+      }
+    },
+    "/vectors/list": {
+      "get": {
+        "operationId": "pinecone_listvectors",
+        "summary": "List vector IDs",
+        "parameters": [
+          {
+            "name": "prefix",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "paginationToken",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "namespace",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Api-Key": []
+          }
+        ]
+      }
+    },
+    "/vectors/fetch": {
+      "get": {
+        "operationId": "pinecone_fetchvectors",
+        "summary": "Fetch vectors",
+        "parameters": [
+          {
+            "name": "ids",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "namespace",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Api-Key": []
+          }
+        ]
+      }
+    },
+    "/namespaces": {
+      "get": {
+        "operationId": "pinecone_listnamespacesoperation",
+        "summary": "List namespaces",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "paginationToken",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Api-Key": []
+          }
+        ]
+      }
+    },
+    "/describe_index_stats": {
+      "post": {
+        "operationId": "pinecone_describeindexstats",
+        "summary": "Get index stats",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Api-Key": []
+          }
+        ]
+      }
+    },
+    "/vectors/delete": {
+      "post": {
+        "operationId": "pinecone_deletevectors",
+        "summary": "Delete vectors",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Api-Key": []
+          }
+        ]
+      }
+    },
+    "/vectors/update": {
+      "post": {
+        "operationId": "pinecone_updatevector",
+        "summary": "Update a vector",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Api-Key": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "pinecone",
+    "label": "Pinecone Plane",
+    "category": "Data",
+    "icon": "pinecone",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

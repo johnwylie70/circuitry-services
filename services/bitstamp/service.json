@@ -1,0 +1,244 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Bitstamp",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://www.bitstamp.net"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "X-Auth": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-Auth"
+      }
+    }
+  },
+  "security": [
+    {
+      "X-Auth": []
+    }
+  ],
+  "paths": {
+    "/api/v2/ohlc/{market_symbol}/": {
+      "get": {
+        "operationId": "bitstamp_getohlcdata",
+        "summary": "OHLC data",
+        "parameters": [
+          {
+            "name": "end",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "exclude_current_candle",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "start",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "step",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Auth": []
+          }
+        ]
+      }
+    },
+    "/api/v2/buy/{market_symbol}/": {
+      "post": {
+        "operationId": "bitstamp_openlimitbuyorder",
+        "summary": "Buy limit order",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "www-form-urlencoded": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Auth": []
+          }
+        ]
+      }
+    },
+    "/api/v2/ticker/": {
+      "get": {
+        "operationId": "bitstamp_getcurrencypairtickers",
+        "summary": "All currency pairs tickers",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Auth": []
+          }
+        ]
+      }
+    },
+    "/api/v2/trading-pairs-info/": {
+      "get": {
+        "operationId": "bitstamp_gettradingpairsinfo",
+        "summary": "Trading pairs info",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Auth": []
+          }
+        ]
+      }
+    },
+    "/api/v2/transactions/{market_symbol}/": {
+      "get": {
+        "operationId": "bitstamp_gettransactions",
+        "summary": "Get transactions",
+        "parameters": [
+          {
+            "name": "time",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Auth": []
+          }
+        ]
+      }
+    },
+    "/api/v2/account_balances/": {
+      "post": {
+        "operationId": "bitstamp_getaccountbalances",
+        "summary": "Account balances",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Auth": []
+          }
+        ]
+      }
+    },
+    "/api/v2/order_book/{market_symbol}/": {
+      "get": {
+        "operationId": "bitstamp_getorderbook",
+        "summary": "Order book",
+        "parameters": [
+          {
+            "name": "group",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Auth": []
+          }
+        ]
+      }
+    },
+    "/api/v2/ticker/{market_symbol}/": {
+      "get": {
+        "operationId": "bitstamp_getmarketticker",
+        "summary": "Market ticker",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Auth": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "bitstamp",
+    "label": "Bitstamp",
+    "category": "Crypto",
+    "icon": "bitstamp",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

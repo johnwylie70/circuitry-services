@@ -1,0 +1,297 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "CircleCI",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://circleci.com/api/v2"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "Circle-Token": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "Circle-Token"
+      }
+    }
+  },
+  "security": [
+    {
+      "Circle-Token": []
+    }
+  ],
+  "paths": {
+    "/organization/{org-slug-or-id}/project": {
+      "post": {
+        "operationId": "circleci_createproject",
+        "summary": "Create a new project",
+        "parameters": [
+          {
+            "name": "org-slug-or-id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Circle-Token": []
+          }
+        ]
+      }
+    },
+    "/pipeline": {
+      "get": {
+        "operationId": "circleci_listpipelines",
+        "summary": "Get a list of pipelines",
+        "parameters": [
+          {
+            "name": "org-slug",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page-token",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "mine",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Circle-Token": []
+          }
+        ]
+      }
+    },
+    "/project/{project-slug}/pipeline": {
+      "get": {
+        "operationId": "circleci_listpipelinesforproject",
+        "summary": "Get all pipelines",
+        "parameters": [
+          {
+            "name": "project-slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "branch",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page-token",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Circle-Token": []
+          }
+        ]
+      }
+    },
+    "/project/{project-slug}": {
+      "get": {
+        "operationId": "circleci_getprojectbyslug",
+        "summary": "Get a project",
+        "parameters": [
+          {
+            "name": "project-slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Circle-Token": []
+          }
+        ]
+      }
+    },
+    "/workflow/{id}/job": {
+      "get": {
+        "operationId": "circleci_listworkflowjobs_trigger",
+        "summary": "New Workflow Job",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Circle-Token": []
+          }
+        ]
+      }
+    },
+    "/workflow/{id}": {
+      "get": {
+        "operationId": "circleci_getworkflowbyid",
+        "summary": "Get a workflow",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Circle-Token": []
+          }
+        ]
+      }
+    },
+    "/pipeline/{pipeline-id}/workflow": {
+      "get": {
+        "operationId": "circleci_listworkflowsbypipelineid_trigger",
+        "summary": "New Workflow",
+        "parameters": [
+          {
+            "name": "pipeline-id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page-token",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Circle-Token": []
+          }
+        ]
+      }
+    },
+    "/pipeline/{pipeline-id}": {
+      "get": {
+        "operationId": "circleci_getpipelinebyid",
+        "summary": "Get a pipeline by ID",
+        "parameters": [
+          {
+            "name": "pipeline-id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Circle-Token": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "circleci",
+    "label": "CircleCI",
+    "category": "Developer",
+    "icon": "circleci",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

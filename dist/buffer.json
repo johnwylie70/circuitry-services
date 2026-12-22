@@ -1,0 +1,324 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Bufferapp",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.bufferapp.com/1"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "oauth2": {
+        "type": "oauth2",
+        "flows": {
+          "authorizationCode": {
+            "authorizationUrl": "",
+            "tokenUrl": "",
+            "scopes": {}
+          }
+        }
+      }
+    }
+  },
+  "security": [
+    {
+      "oauth2": []
+    }
+  ],
+  "paths": {
+    "/profiles/{id}/updates/pending{mediaTypeExtension}": {
+      "get": {
+        "operationId": "buffer_get_profiles_id_updates_pending_mediatypeextension",
+        "summary": "GET /profiles/{id}/updates/pending{mediaTypeExtension}",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "mediaTypeExtension",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "since",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "utc",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ]
+      }
+    },
+    "/profiles{mediaTypeExtension}": {
+      "get": {
+        "operationId": "buffer_get_profiles_mediatypeextension",
+        "summary": "GET /profiles{mediaTypeExtension}",
+        "parameters": [
+          {
+            "name": "mediaTypeExtension",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ]
+      }
+    },
+    "/updates/{id}/update{mediaTypeExtension}": {
+      "post": {
+        "operationId": "buffer_post_updates_id_update_mediatypeextension",
+        "summary": "POST /updates/{id}/update{mediaTypeExtension}",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "mediaTypeExtension",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ]
+      }
+    },
+    "/updates/{id}{mediaTypeExtension}": {
+      "get": {
+        "operationId": "buffer_get_updates_id_mediatypeextension",
+        "summary": "GET /updates/{id}{mediaTypeExtension}",
+        "parameters": [
+          {
+            "name": "mediaTypeExtension",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ]
+      }
+    },
+    "/updates/{id}/share{mediaTypeExtension}": {
+      "post": {
+        "operationId": "buffer_post_updates_id_share_mediatypeextension",
+        "summary": "POST /updates/{id}/share{mediaTypeExtension}",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "mediaTypeExtension",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ]
+      }
+    },
+    "/updates/create{mediaTypeExtension}": {
+      "post": {
+        "operationId": "buffer_post_updates_create_mediatypeextension",
+        "summary": "POST /updates/create{mediaTypeExtension}",
+        "parameters": [
+          {
+            "name": "mediaTypeExtension",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ]
+      }
+    },
+    "/user{mediaTypeExtension}": {
+      "get": {
+        "operationId": "buffer_get_user_mediatypeextension",
+        "summary": "GET /user{mediaTypeExtension}",
+        "parameters": [
+          {
+            "name": "mediaTypeExtension",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ]
+      }
+    },
+    "/updates/{id}/destroy{mediaTypeExtension}": {
+      "post": {
+        "operationId": "buffer_post_updates_id_destroy_mediatypeextension",
+        "summary": "POST /updates/{id}/destroy{mediaTypeExtension}",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "mediaTypeExtension",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "oauth2": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "buffer",
+    "label": "Bufferapp",
+    "category": "Marketing",
+    "icon": "buffer",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

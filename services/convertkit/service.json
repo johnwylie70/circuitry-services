@@ -1,0 +1,825 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Kit",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.kit.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "X-Kit-Api-Key": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-Kit-Api-Key"
+      }
+    }
+  },
+  "security": [
+    {
+      "X-Kit-Api-Key": []
+    }
+  ],
+  "paths": {
+    "/v4/subscribers/{id}": {
+      "get": {
+        "operationId": "convertkit_get_v4_subscribers_id",
+        "summary": "Get a subscriber",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      },
+      "put": {
+        "operationId": "convertkit_put_v4_subscribers_id",
+        "summary": "Update a subscriber",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/v4/account": {
+      "get": {
+        "operationId": "convertkit_get_v4_account",
+        "summary": "Get current account",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/v4/subscribers/{id}/unsubscribe": {
+      "post": {
+        "operationId": "convertkit_post_v4_subscribers_id_unsubscribe",
+        "summary": "Unsubscribe subscriber",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/v4/subscribers": {
+      "get": {
+        "operationId": "convertkit_get_v4_subscribers",
+        "summary": "List subscribers",
+        "parameters": [
+          {
+            "name": "after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "before",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "created_after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "created_before",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "email_address",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "include",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "include_total_count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "per_page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "slim",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sort_field",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sort_order",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "updated_after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "updated_before",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "convertkit_post_v4_subscribers",
+        "summary": "Create a subscriber",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/v4/broadcasts/{broadcast_id}/stats": {
+      "get": {
+        "operationId": "convertkit_get_v4_broadcasts_broadcast_id_stats",
+        "summary": "Get stats for a broadcast",
+        "parameters": [
+          {
+            "name": "broadcast_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/v4/broadcasts": {
+      "post": {
+        "operationId": "convertkit_post_v4_broadcasts",
+        "summary": "Create a broadcast",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      },
+      "get": {
+        "operationId": "convertkit_get_v4_broadcasts",
+        "summary": "List broadcasts",
+        "parameters": [
+          {
+            "name": "after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "before",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "include_total_count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "per_page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sent_after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sent_before",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "slim",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/v4/broadcasts/{id}": {
+      "get": {
+        "operationId": "convertkit_get_v4_broadcasts_id",
+        "summary": "Get a broadcast",
+        "parameters": [
+          {
+            "name": "[]",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "convertkit_delete_v4_broadcasts_id",
+        "summary": "Delete a broadcast",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      },
+      "put": {
+        "operationId": "convertkit_put_v4_broadcasts_id",
+        "summary": "Update a broadcast",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/v4/tags/{tag_id}/subscribers/{id}": {
+      "delete": {
+        "operationId": "convertkit_delete_v4_tags_tag_id_subscribers_id",
+        "summary": "Remove tag from subscriber",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "tag_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "convertkit_post_v4_tags_tag_id_subscribers_id",
+        "summary": "Tag a subscriber",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "tag_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/v4/tags": {
+      "post": {
+        "operationId": "convertkit_post_v4_tags",
+        "summary": "Create a tag",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      },
+      "get": {
+        "operationId": "convertkit_get_v4_tags",
+        "summary": "List tags",
+        "parameters": [
+          {
+            "name": "after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "before",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "include_total_count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "per_page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/v4/sequences": {
+      "get": {
+        "operationId": "convertkit_get_v4_sequences_trigger",
+        "summary": "New Sequence",
+        "parameters": [
+          {
+            "name": "after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "before",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "include_total_count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "per_page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "convertkit_post_v4_sequences",
+        "summary": "Create a sequence",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/v4/custom_fields": {
+      "post": {
+        "operationId": "convertkit_post_v4_custom_fields",
+        "summary": "Create a custom field",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      },
+      "get": {
+        "operationId": "convertkit_get_v4_custom_fields",
+        "summary": "List custom fields",
+        "parameters": [
+          {
+            "name": "after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "before",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "include_total_count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "per_page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Kit-Api-Key": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "convertkit",
+    "label": "Kit",
+    "category": "Marketing",
+    "icon": "convertkit",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

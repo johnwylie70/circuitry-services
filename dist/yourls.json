@@ -1,0 +1,404 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Yourls",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://{host}"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "signature": {
+        "type": "apiKey",
+        "in": "query",
+        "name": "signature"
+      }
+    }
+  },
+  "security": [
+    {
+      "signature": []
+    }
+  ],
+  "paths": {
+    "/yourls-api.php?action=stats&filter=bottom": {
+      "get": {
+        "operationId": "yourls_getbottomlinks",
+        "summary": "Get least popular links",
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "signature": []
+          }
+        ]
+      }
+    },
+    "/yourls-api.php?action=db-stats": {
+      "get": {
+        "operationId": "yourls_getdatabasestats",
+        "summary": "Get global database stats",
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "signature": []
+          }
+        ]
+      }
+    },
+    "/yourls-api.php?action=stats&filter=last": {
+      "get": {
+        "operationId": "yourls_getrecentlinks",
+        "summary": "Get recently created links",
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "signature": []
+          }
+        ]
+      }
+    },
+    "/yourls-api.php?action=shorturl": {
+      "post": {
+        "operationId": "yourls_createshorturl",
+        "summary": "Create a short URL",
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "signature": []
+          }
+        ]
+      }
+    },
+    "/yourls-api.php?action=expand": {
+      "get": {
+        "operationId": "yourls_expandshorturl",
+        "summary": "Expand a short URL",
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "shorturl",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "signature": []
+          }
+        ]
+      }
+    },
+    "/yourls-api.php?action=url-stats": {
+      "get": {
+        "operationId": "yourls_geturlstats",
+        "summary": "Get stats for a short URL",
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "shorturl",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "signature": []
+          }
+        ]
+      }
+    },
+    "/yourls-api.php?action=stats&filter=top": {
+      "get": {
+        "operationId": "yourls_gettoplinks",
+        "summary": "Get top links by clicks",
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "signature": []
+          }
+        ]
+      }
+    },
+    "/yourls-api.php?action=stats&filter=rand": {
+      "get": {
+        "operationId": "yourls_getrandomlinks",
+        "summary": "Get random links",
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "signature": []
+          }
+        ]
+      }
+    },
+    "/yourls-api.php?action=version": {
+      "get": {
+        "operationId": "yourls_getversion",
+        "summary": "Get YOURLS version",
+        "parameters": [
+          {
+            "name": "username",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "signature": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "yourls",
+    "label": "Yourls",
+    "category": "Developer",
+    "icon": "yourls",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)",
+    "needsHost": true
+  }
+}

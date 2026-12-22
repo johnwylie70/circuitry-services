@@ -1,0 +1,359 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Binance Spot",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.binance.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "X-MBX-APIKEY": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-MBX-APIKEY"
+      }
+    }
+  },
+  "security": [
+    {
+      "X-MBX-APIKEY": []
+    }
+  ],
+  "paths": {
+    "/api/v3/trades": {
+      "get": {
+        "operationId": "binance_get_api_v3_trades_trigger",
+        "summary": "New Trade",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-MBX-APIKEY": []
+          }
+        ]
+      }
+    },
+    "/api/v3/depth": {
+      "get": {
+        "operationId": "binance_get_api_v3_depth",
+        "summary": "Order Book",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-MBX-APIKEY": []
+          }
+        ]
+      }
+    },
+    "/api/v3/ticker/price": {
+      "get": {
+        "operationId": "binance_get_api_v3_ticker_price",
+        "summary": "Symbol Price Ticker",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "symbols",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-MBX-APIKEY": []
+          }
+        ]
+      }
+    },
+    "/api/v3/account": {
+      "get": {
+        "operationId": "binance_get_api_v3_account",
+        "summary": "Account Information (USER_DATA)",
+        "parameters": [
+          {
+            "name": "recvWindow",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "timestamp",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "signature",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-MBX-APIKEY": []
+          }
+        ]
+      }
+    },
+    "/api/v3/avgPrice": {
+      "get": {
+        "operationId": "binance_get_api_v3_avgprice",
+        "summary": "Current Average Price",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-MBX-APIKEY": []
+          }
+        ]
+      }
+    },
+    "/api/v3/exchangeInfo": {
+      "get": {
+        "operationId": "binance_get_api_v3_exchangeinfo",
+        "summary": "Exchange Information",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "symbols",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "permissions",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-MBX-APIKEY": []
+          }
+        ]
+      }
+    },
+    "/api/v3/klines": {
+      "get": {
+        "operationId": "binance_get_api_v3_klines",
+        "summary": "Kline/Candlestick Data",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "interval",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "startTime",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "endTime",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "timeZone",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-MBX-APIKEY": []
+          }
+        ]
+      }
+    },
+    "/api/v3/ticker/24hr": {
+      "get": {
+        "operationId": "binance_get_api_v3_ticker_24hr",
+        "summary": "24hr Ticker Price Change Statistics",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "symbols",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-MBX-APIKEY": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "binance",
+    "label": "Binance Spot",
+    "category": "Crypto",
+    "icon": "binance",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

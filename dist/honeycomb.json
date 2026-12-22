@@ -1,0 +1,201 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Honeycomb",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.honeycomb.io"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "X-Honeycomb-Team": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-Honeycomb-Team"
+      }
+    }
+  },
+  "security": [
+    {
+      "X-Honeycomb-Team": []
+    }
+  ],
+  "paths": {
+    "/1/recipients": {
+      "post": {
+        "operationId": "honeycomb_createrecipient",
+        "summary": "Create a Recipient",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Honeycomb-Team": []
+          }
+        ]
+      }
+    },
+    "/1/datasets": {
+      "get": {
+        "operationId": "honeycomb_listdatasets",
+        "summary": "List All Datasets",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Honeycomb-Team": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "honeycomb_createdataset",
+        "summary": "Create a Dataset",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Honeycomb-Team": []
+          }
+        ]
+      }
+    },
+    "/1/markers/{datasetSlug}": {
+      "get": {
+        "operationId": "honeycomb_getmarker",
+        "summary": "List All Markers",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Honeycomb-Team": []
+          }
+        ]
+      }
+    },
+    "/1/boards": {
+      "get": {
+        "operationId": "honeycomb_listboards",
+        "summary": "List All Boards",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Honeycomb-Team": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "honeycomb_createboard",
+        "summary": "Create a Board",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Honeycomb-Team": []
+          }
+        ]
+      }
+    },
+    "/1/triggers/{datasetSlug}": {
+      "get": {
+        "operationId": "honeycomb_listtriggers",
+        "summary": "List All Triggers",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Honeycomb-Team": []
+          }
+        ]
+      }
+    },
+    "/1/slos/{datasetSlug}": {
+      "get": {
+        "operationId": "honeycomb_listslos",
+        "summary": "Get all SLOs",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Honeycomb-Team": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "honeycomb",
+    "label": "Honeycomb",
+    "category": "Developer",
+    "icon": "honeycomb",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

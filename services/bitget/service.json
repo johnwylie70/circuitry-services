@@ -1,0 +1,302 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Bitget",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.bitget.com/api/v2"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "ACCESS-KEY": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "ACCESS-KEY"
+      }
+    }
+  },
+  "security": [
+    {
+      "ACCESS-KEY": []
+    }
+  ],
+  "paths": {
+    "/spot/market/fills": {
+      "get": {
+        "operationId": "bitget_get_spot_market_fills_trigger",
+        "summary": "New Recent Trade",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/public/symbol": {
+      "get": {
+        "operationId": "bitget_get_public_symbol",
+        "summary": "Get Symbols Info",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/spot/market/orderbook": {
+      "get": {
+        "operationId": "bitget_get_spot_market_orderbook",
+        "summary": "Get OrderBook Depth",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/spot/account/assets": {
+      "get": {
+        "operationId": "bitget_get_spot_account_assets",
+        "summary": "Get account Assets",
+        "parameters": [
+          {
+            "name": "coin",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "assetType",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/spot/market/candles": {
+      "get": {
+        "operationId": "bitget_get_spot_market_candles",
+        "summary": "Get Candlestick Data",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "granularity",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "startTime",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "endTime",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/spot/market/vip-fee-rate": {
+      "get": {
+        "operationId": "bitget_get_spot_market_vip_fee_rate",
+        "summary": "Get VIP Fee Rate",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/public/coin": {
+      "get": {
+        "operationId": "bitget_get_public_coin",
+        "summary": "Get Coin Info",
+        "parameters": [
+          {
+            "name": "coin",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/spot/market/tickers": {
+      "get": {
+        "operationId": "bitget_get_spot_market_tickers",
+        "summary": "Get Tickers Info",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "bitget",
+    "label": "Bitget",
+    "category": "Crypto",
+    "icon": "bitget",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

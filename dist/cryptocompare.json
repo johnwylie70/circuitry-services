@@ -1,0 +1,99 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Cryptocompare",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://min-api.cryptocompare.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {}
+  },
+  "security": [],
+  "paths": {
+    "/data/all/coinlist": {
+      "get": {
+        "operationId": "cryptocompare_dataallcoinlistget",
+        "summary": "Get coinlist",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/data/price": {
+      "get": {
+        "operationId": "cryptocompare_datapriceget",
+        "summary": "Get single price",
+        "parameters": [
+          {
+            "name": "fsym",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "tsyms",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/data/pricemulti": {
+      "get": {
+        "operationId": "cryptocompare_datapricemultiget",
+        "summary": "Get multiple prices",
+        "parameters": [
+          {
+            "name": "fsyms",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "tsyms",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "cryptocompare",
+    "label": "Cryptocompare",
+    "category": "Crypto",
+    "icon": "cryptocompare",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

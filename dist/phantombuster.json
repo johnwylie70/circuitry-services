@@ -1,0 +1,470 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Phantombuster",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://phantombuster.com/api/v1"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "X-Phantombuster-Key-1": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-Phantombuster-Key-1"
+      }
+    }
+  },
+  "security": [
+    {
+      "X-Phantombuster-Key-1": []
+    }
+  ],
+  "paths": {
+    "/agents/delete": {
+      "post": {
+        "operationId": "phantombuster_deleteagent",
+        "summary": "Delete an agent",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/org-storage/lists/delete": {
+      "post": {
+        "operationId": "phantombuster_deleteleadlist",
+        "summary": "Delete a lead list from organization storage",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/containers/fetch-all": {
+      "get": {
+        "operationId": "phantombuster_listcontainers_trigger",
+        "summary": "New Container",
+        "parameters": [
+          {
+            "name": "agentId",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/agents/fetch": {
+      "get": {
+        "operationId": "phantombuster_getagent",
+        "summary": "Get an agent by ID",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/containers/fetch-result-object": {
+      "get": {
+        "operationId": "phantombuster_getcontainerresult",
+        "summary": "Get the result object from a container",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/orgs/fetch": {
+      "get": {
+        "operationId": "phantombuster_getorganization",
+        "summary": "Get the current organization",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/agents/launch": {
+      "post": {
+        "operationId": "phantombuster_launchagent",
+        "summary": "Launch an agent",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/agents/fetch-all": {
+      "get": {
+        "operationId": "phantombuster_listagents",
+        "summary": "List all agents",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/org-storage/lists/fetch-all": {
+      "get": {
+        "operationId": "phantombuster_listleadlists",
+        "summary": "List all lead lists in organization storage",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/agents/save": {
+      "post": {
+        "operationId": "phantombuster_saveagent",
+        "summary": "Create or update an agent",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/org-storage/lists/save": {
+      "post": {
+        "operationId": "phantombuster_saveleadlist",
+        "summary": "Create or update a lead list",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/agents/stop": {
+      "post": {
+        "operationId": "phantombuster_stopagent",
+        "summary": "Stop a running agent",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/agents/launch-soon": {
+      "post": {
+        "operationId": "phantombuster_scheduleagent",
+        "summary": "Schedule agent to launch before a deadline",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/agents/fetch-output": {
+      "get": {
+        "operationId": "phantombuster_getagentoutput",
+        "summary": "Get the most recent output of an agent",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "withObject",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "withCSV",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/org-storage/leads/save": {
+      "post": {
+        "operationId": "phantombuster_savelead",
+        "summary": "Save a lead to organization storage",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/orgs/fetch-resources": {
+      "get": {
+        "operationId": "phantombuster_getorgresources",
+        "summary": "Get organization resource usage",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    },
+    "/org-storage/leads/save-many": {
+      "post": {
+        "operationId": "phantombuster_savemanyleads",
+        "summary": "Save multiple leads to organization storage",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Phantombuster-Key-1": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "phantombuster",
+    "label": "Phantombuster",
+    "category": "Marketing",
+    "icon": "phantombuster",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

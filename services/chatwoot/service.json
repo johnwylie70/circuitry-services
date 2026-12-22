@@ -1,0 +1,671 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Chatwoot",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://app.chatwoot.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "api_access_token": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "api_access_token"
+      }
+    }
+  },
+  "security": [
+    {
+      "api_access_token": []
+    }
+  ],
+  "paths": {
+    "/api/v1/accounts/{account_id}/conversations/{conversation_id}/assignments": {
+      "post": {
+        "operationId": "chatwoot_assignconversation",
+        "summary": "Assign a conversation",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "conversation_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      }
+    },
+    "/api/v1/accounts/{account_id}/conversations/{conversation_id}/messages": {
+      "post": {
+        "operationId": "chatwoot_sendmessage",
+        "summary": "Send a message",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "conversation_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      }
+    },
+    "/api/v1/accounts/{account_id}/conversations": {
+      "get": {
+        "operationId": "chatwoot_listconversations",
+        "summary": "List conversations",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      }
+    },
+    "/api/v1/accounts/{account_id}/conversations/{conversation_id}/toggle_status": {
+      "post": {
+        "operationId": "chatwoot_updateconversationstatus",
+        "summary": "Update conversation status",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "conversation_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      }
+    },
+    "/api/v1/accounts/{account_id}/conversations/{conversation_id}": {
+      "get": {
+        "operationId": "chatwoot_getconversation",
+        "summary": "Get a conversation",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "conversation_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      }
+    },
+    "/api/v1/accounts/{account_id}/contacts/{id}/conversations": {
+      "get": {
+        "operationId": "chatwoot_listcontactconversations",
+        "summary": "List conversations for a contact",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      }
+    },
+    "/api/v1/accounts/{account_id}/contacts/{id}": {
+      "get": {
+        "operationId": "chatwoot_getcontact",
+        "summary": "Get a contact",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      },
+      "put": {
+        "operationId": "chatwoot_updatecontact",
+        "summary": "Update a contact",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "chatwoot_deletecontact",
+        "summary": "Delete a contact",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      }
+    },
+    "/api/v1/accounts/{account_id}/contacts": {
+      "post": {
+        "operationId": "chatwoot_createcontact",
+        "summary": "Create a contact",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      },
+      "get": {
+        "operationId": "chatwoot_listcontacts_trigger",
+        "summary": "New Contact",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      }
+    },
+    "/api/v1/accounts/{account_id}/labels": {
+      "post": {
+        "operationId": "chatwoot_createlabel",
+        "summary": "Create a label",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      },
+      "get": {
+        "operationId": "chatwoot_listlabels",
+        "summary": "List labels",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      }
+    },
+    "/api/v1/accounts/{account_id}/inboxes": {
+      "get": {
+        "operationId": "chatwoot_listinboxes_trigger",
+        "summary": "New Inbox",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      }
+    },
+    "/api/v1/accounts/{account_id}/canned_responses": {
+      "post": {
+        "operationId": "chatwoot_createcannedresponse",
+        "summary": "Create a canned response",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      },
+      "get": {
+        "operationId": "chatwoot_listcannedresponses",
+        "summary": "List canned responses",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "search",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      }
+    },
+    "/api/v1/accounts/{account_id}/agents": {
+      "get": {
+        "operationId": "chatwoot_listagents",
+        "summary": "List agents",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      }
+    },
+    "/api/v1/accounts/{account_id}/teams": {
+      "get": {
+        "operationId": "chatwoot_listteams_trigger",
+        "summary": "New Team",
+        "parameters": [
+          {
+            "name": "account_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "api_access_token": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "chatwoot",
+    "label": "Chatwoot",
+    "category": "Support",
+    "icon": "chatwoot",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Shortcut",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.app.shortcut.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "Shortcut-Token": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "Shortcut-Token"
+      }
+    }
+  },
+  "security": [
+    {
+      "Shortcut-Token": []
+    }
+  ],
+  "paths": {
+    "/api/v3/epics": {
+      "get": {
+        "operationId": "shortcut_listepics",
+        "summary": "List Epics",
+        "parameters": [
+          {
+            "name": "includes_description",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Shortcut-Token": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "shortcut_createepic",
+        "summary": "Create Epic",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Shortcut-Token": []
+          }
+        ]
+      }
+    },
+    "/api/v3/iterations": {
+      "get": {
+        "operationId": "shortcut_listiterations",
+        "summary": "List Iterations",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Shortcut-Token": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "shortcut_createiteration",
+        "summary": "Create Iteration",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Shortcut-Token": []
+          }
+        ]
+      }
+    },
+    "/api/v3/search/stories": {
+      "get": {
+        "operationId": "shortcut_searchstories_trigger",
+        "summary": "New Story",
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page_size",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "detail",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "next",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "entity_types",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Shortcut-Token": []
+          }
+        ]
+      }
+    },
+    "/api/v3/projects": {
+      "get": {
+        "operationId": "shortcut_listprojects_trigger",
+        "summary": "New Project",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Shortcut-Token": []
+          }
+        ]
+      }
+    },
+    "/api/v3/objectives": {
+      "post": {
+        "operationId": "shortcut_createobjective",
+        "summary": "Create Objective",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Shortcut-Token": []
+          }
+        ]
+      }
+    },
+    "/api/v3/stories": {
+      "post": {
+        "operationId": "shortcut_createstory",
+        "summary": "Create Story",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Shortcut-Token": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "shortcut",
+    "label": "Shortcut",
+    "category": "Developer",
+    "icon": "shortcut",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

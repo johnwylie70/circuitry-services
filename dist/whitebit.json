@@ -1,0 +1,167 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Whitebit",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://whitebit.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {}
+  },
+  "security": [],
+  "paths": {
+    "/api/v4/public/time": {
+      "get": {
+        "operationId": "whitebit_get_api_v4_public_time",
+        "summary": "Server Time",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v4/public/assets": {
+      "get": {
+        "operationId": "whitebit_get_api_v4_public_assets",
+        "summary": "Asset Status List",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v4/public/futures": {
+      "get": {
+        "operationId": "whitebit_get_api_v4_public_futures",
+        "summary": "Available Futures Markets List",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v4/public/markets": {
+      "get": {
+        "operationId": "whitebit_get_api_v4_public_markets",
+        "summary": "Market Info",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v4/public/fee": {
+      "get": {
+        "operationId": "whitebit_get_api_v4_public_fee",
+        "summary": "Fee",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v4/public/ticker": {
+      "get": {
+        "operationId": "whitebit_get_api_v4_public_ticker",
+        "summary": "Market activity",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v4/public/orderbook/{market}": {
+      "get": {
+        "operationId": "whitebit_get_api_v4_public_orderbook_market",
+        "summary": "Orderbook",
+        "parameters": [
+          {
+            "name": "market",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "level",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/v4/public/trades/{market}": {
+      "get": {
+        "operationId": "whitebit_get_api_v4_public_trades_market",
+        "summary": "Recent Trades",
+        "parameters": [
+          {
+            "name": "market",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "whitebit",
+    "label": "Whitebit",
+    "category": "Crypto",
+    "icon": "whitebit",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

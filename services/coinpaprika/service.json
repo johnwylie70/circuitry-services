@@ -1,0 +1,123 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Coinpaprika",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.coinpaprika.com/v1"
+    }
+  ],
+  "components": {
+    "securitySchemes": {}
+  },
+  "security": [],
+  "paths": {
+    "/search/": {
+      "get": {
+        "operationId": "coinpaprika_get_search",
+        "summary": "Search for currencies/icos/people/exchanges/tags",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "c",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/coins": {
+      "get": {
+        "operationId": "coinpaprika_get_coins",
+        "summary": "Get all coins listed on coinpaprika",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/global": {
+      "get": {
+        "operationId": "coinpaprika_get_global",
+        "summary": "Get global information",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/ticker": {
+      "get": {
+        "operationId": "coinpaprika_get_ticker",
+        "summary": "Get ticker information for all coins",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/ticker/{coin_id}": {
+      "get": {
+        "operationId": "coinpaprika_get_ticker_coin_id",
+        "summary": "Get ticker information for specific coin",
+        "parameters": [
+          {
+            "name": "coin_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "coinpaprika",
+    "label": "Coinpaprika",
+    "category": "Crypto",
+    "icon": "coinpaprika",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

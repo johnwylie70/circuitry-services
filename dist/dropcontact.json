@@ -1,0 +1,189 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Dropcontact",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.dropcontact.com/v1"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "X-Access-Token": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-Access-Token"
+      }
+    }
+  },
+  "security": [
+    {
+      "X-Access-Token": []
+    }
+  ],
+  "paths": {
+    "/enrich/webhook": {
+      "delete": {
+        "operationId": "dropcontact_deletewebhookurl",
+        "summary": "Delete enrichment webhook URL",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Access-Token": []
+          }
+        ]
+      },
+      "put": {
+        "operationId": "dropcontact_setwebhookurl",
+        "summary": "Set enrichment webhook URL",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Access-Token": []
+          }
+        ]
+      },
+      "get": {
+        "operationId": "dropcontact_getwebhookurl",
+        "summary": "Get enrichment webhook URL",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Access-Token": []
+          }
+        ]
+      }
+    },
+    "/enrich/all": {
+      "get": {
+        "operationId": "dropcontact_getenrichmentresults",
+        "summary": "Get enrichment results",
+        "parameters": [
+          {
+            "name": "request_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "forceResults",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Access-Token": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "dropcontact_enrichcontacts",
+        "summary": "Enrich contacts",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Access-Token": []
+          }
+        ]
+      }
+    },
+    "/enrich/all/{request_id}": {
+      "get": {
+        "operationId": "dropcontact_pollenrichmentbyid",
+        "summary": "Poll enrichment by request ID",
+        "parameters": [
+          {
+            "name": "request_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "forceResults",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-Access-Token": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "dropcontact",
+    "label": "Dropcontact",
+    "category": "Data",
+    "icon": "dropcontact",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

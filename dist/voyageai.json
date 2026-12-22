@@ -1,0 +1,120 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Voyage AI",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.voyageai.com/v1"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "Authorization: Bearer": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "Authorization: Bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "Authorization: Bearer": []
+    }
+  ],
+  "paths": {
+    "/multimodalembeddings": {
+      "post": {
+        "operationId": "voyageai_multimodal_embeddings_api",
+        "summary": "Multimodal embedding models",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Authorization: Bearer": []
+          }
+        ]
+      }
+    },
+    "/rerank": {
+      "post": {
+        "operationId": "voyageai_reranker_api",
+        "summary": "Reranker api",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Authorization: Bearer": []
+          }
+        ]
+      }
+    },
+    "/embeddings": {
+      "post": {
+        "operationId": "voyageai_embeddings_api",
+        "summary": "Text embedding models",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Authorization: Bearer": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "voyageai",
+    "label": "Voyage AI",
+    "category": "Data",
+    "icon": "voyageai",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

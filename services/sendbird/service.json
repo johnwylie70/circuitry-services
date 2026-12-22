@@ -1,0 +1,257 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Sendbird",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.sendbird.com/v3"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "Api-Token": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "Api-Token"
+      }
+    }
+  },
+  "security": [
+    {
+      "Api-Token": []
+    }
+  ],
+  "paths": {
+    "/{channel_type}/{channel_url}/messages": {
+      "post": {
+        "operationId": "sendbird_messages_sendmessage",
+        "summary": "Send a message",
+        "parameters": [
+          {
+            "name": "channel_type",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "channel_url",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Api-Token": []
+          }
+        ]
+      }
+    },
+    "/users/{user_id}": {
+      "get": {
+        "operationId": "sendbird_users_getbyid",
+        "summary": "Get a user by ID",
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Api-Token": []
+          }
+        ]
+      }
+    },
+    "/open_channels": {
+      "get": {
+        "operationId": "sendbird_openchannels_getall",
+        "summary": "Get a list of all Open Channels",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Api-Token": []
+          }
+        ]
+      }
+    },
+    "/users": {
+      "post": {
+        "operationId": "sendbird_users_create",
+        "summary": "Create a new user",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Api-Token": []
+          }
+        ]
+      }
+    },
+    "/group_channels": {
+      "get": {
+        "operationId": "sendbird_groupchannels_getall_trigger",
+        "summary": "New Group Channel",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Api-Token": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "sendbird_groupchannels_create",
+        "summary": "Create a new group channel",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Api-Token": []
+          }
+        ]
+      }
+    },
+    "/group_channels/{channel_url}": {
+      "get": {
+        "operationId": "sendbird_groupchannels_getbyid",
+        "summary": "Get a channel by URL",
+        "parameters": [
+          {
+            "name": "channel_url",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Api-Token": []
+          }
+        ]
+      }
+    },
+    "/group_channels/{channel_url}/invite": {
+      "post": {
+        "operationId": "sendbird_groupchannels_invitemembers",
+        "summary": "Invite members to a Group Channel",
+        "parameters": [
+          {
+            "name": "channel_url",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Api-Token": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "sendbird",
+    "label": "Sendbird",
+    "category": "Communication",
+    "icon": "sendbird",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Lemon Squeezy",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.lemonsqueezy.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "bearer": []
+    }
+  ],
+  "paths": {
+    "/v1/discounts": {
+      "get": {
+        "operationId": "lemonsqueezy_get_v1_discounts_trigger",
+        "summary": "New Discount",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    },
+    "/v1/products": {
+      "get": {
+        "operationId": "lemonsqueezy_get_v1_products",
+        "summary": "Lemon Squeezy List all products",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    },
+    "/v1/stores": {
+      "get": {
+        "operationId": "lemonsqueezy_get_v1_stores",
+        "summary": "Lemon Squeezy List all stores",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    },
+    "/v1/usage-records": {
+      "post": {
+        "operationId": "lemonsqueezy_post_v1_usage_records",
+        "summary": "Lemon Squeezy Create a usage record",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    },
+    "/v1/customers": {
+      "get": {
+        "operationId": "lemonsqueezy_get_v1_customers",
+        "summary": "Lemon Squeezy List all customers",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    },
+    "/v1/checkouts": {
+      "get": {
+        "operationId": "lemonsqueezy_get_v1_checkouts_trigger",
+        "summary": "New Checkout",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    },
+    "/v1/orders": {
+      "get": {
+        "operationId": "lemonsqueezy_get_v1_orders",
+        "summary": "Lemon Squeezy List all orders",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    },
+    "/v1/subscriptions": {
+      "get": {
+        "operationId": "lemonsqueezy_get_v1_subscriptions",
+        "summary": "Lemon Squeezy List all subscriptions",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "lemonsqueezy",
+    "label": "Lemon Squeezy",
+    "category": "Finance",
+    "icon": "lemonsqueezy",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

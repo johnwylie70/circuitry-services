@@ -1,0 +1,93 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Google Perspective",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://commentanalyzer.googleapis.com/v1alpha1"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "key": {
+        "type": "apiKey",
+        "in": "query",
+        "name": "key"
+      }
+    }
+  },
+  "security": [
+    {
+      "key": []
+    }
+  ],
+  "paths": {
+    "/comments:suggestCommentScore": {
+      "post": {
+        "operationId": "google_perspective_suggestcommentscore",
+        "summary": "Suggest a toxicity score for a comment",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "key": []
+          }
+        ]
+      }
+    },
+    "/comments:analyze": {
+      "post": {
+        "operationId": "google_perspective_analyzecomment",
+        "summary": "Analyze a comment for toxicity",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "key": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "google-perspective",
+    "label": "Google Perspective",
+    "category": "Content",
+    "icon": "google-perspective",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

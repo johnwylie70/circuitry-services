@@ -1,0 +1,169 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Semrush Appcenter",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.semrush.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "bearer": []
+    }
+  ],
+  "paths": {
+    "/apis/v4/hermes/v0/event/{id}": {
+      "get": {
+        "operationId": "semrush_get_apis_v4_hermes_v0_event_id",
+        "summary": "Get event status",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    },
+    "/apis/v4/hermes/v0/subscriptions": {
+      "get": {
+        "operationId": "semrush_get_apis_v4_hermes_v0_subscriptions",
+        "summary": "Get available subscriptions",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    },
+    "/apis/v4/hermes/v0/user/{user_id}/subscription/{id}": {
+      "get": {
+        "operationId": "semrush_get_apis_v4_hermes_v0_user_user_id_subscription_id",
+        "summary": "Get user's subscription status",
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    },
+    "/apis/v4/app-center/v2/partner/viewer-status": {
+      "post": {
+        "operationId": "semrush_post_apis_v4_app_center_v2_partner_viewer_status",
+        "summary": "User status",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    },
+    "/apis/v4/hermes/v0/event": {
+      "post": {
+        "operationId": "semrush_post_apis_v4_hermes_v0_event",
+        "summary": "Send notification",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "semrush",
+    "label": "Semrush Appcenter",
+    "category": "Marketing",
+    "icon": "semrush",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

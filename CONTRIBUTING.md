@@ -90,16 +90,20 @@ callable from this file alone.
   executes your spec — `api()` generates the call at the user's runtime, with
   the user's token from their environment. A manifest is data, not code.
 
-## Scope: verified vs stub
+## Scope
 
-- `verified` — a manifest that `api()` can resolve today.
-- `stub` — the service is in the vocabulary (435 providers) but has no inline
-  spec yet. Promoting a stub to verified is exactly the PR above.
+Every entry is `verified` — a manifest `api()` can resolve today. New services
+start as `verified`; there is no draft tier (CI is the gate).
 
-## Where the seed comes from
+## Where the specs come from
 
-The initial 126 specs were seeded from Circuitry's hand-authored compact specs
-(`scripts/seed-specs.ts`) and the live 435-provider vocabulary
-(`src/lib/front-door/integrations.generated.ts`). Re-seed with
-`npx tsx scripts/seed.ts --circuitry ../circuitry` — existing folders are never
-overwritten, so hand-authored entries survive.
+Two sources, both committed:
+
+- **126 curated specs** — hand-authored compact OpenAPI, seeded from
+  Circuitry's `scripts/seed-specs.ts` (`scripts/seed.ts`).
+- **309 exported specs** — reconstructed from the live plugins table's
+  operation descriptors (`scripts/export-from-plugins.mjs`), one folder per
+  provider, covering every operation the app can call.
+
+Both scripts read from the Circuitry repo at runtime and never overwrite an
+existing `service.json`, so hand-authored entries survive a re-run.

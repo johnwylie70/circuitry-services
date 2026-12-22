@@ -1,0 +1,255 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Plaid",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://production.plaid.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "PLAID-CLIENT-ID": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "PLAID-CLIENT-ID"
+      }
+    }
+  },
+  "security": [
+    {
+      "PLAID-CLIENT-ID": []
+    }
+  ],
+  "paths": {
+    "/institutions/search": {
+      "post": {
+        "operationId": "plaid_institutionssearch",
+        "summary": "Search institutions",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "PLAID-CLIENT-ID": []
+          }
+        ]
+      }
+    },
+    "/liabilities/get": {
+      "post": {
+        "operationId": "plaid_liabilitiesget",
+        "summary": "Retrieve Liabilities data",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "PLAID-CLIENT-ID": []
+          }
+        ]
+      }
+    },
+    "/bank_transfer/create": {
+      "post": {
+        "operationId": "plaid_banktransfercreate",
+        "summary": "Create a bank transfer",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "PLAID-CLIENT-ID": []
+          }
+        ]
+      }
+    },
+    "/accounts/get": {
+      "post": {
+        "operationId": "plaid_accountsget",
+        "summary": "Retrieve accounts",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "PLAID-CLIENT-ID": []
+          }
+        ]
+      }
+    },
+    "/item/get": {
+      "post": {
+        "operationId": "plaid_itemget",
+        "summary": "Retrieve an Item",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "PLAID-CLIENT-ID": []
+          }
+        ]
+      }
+    },
+    "/auth/get": {
+      "post": {
+        "operationId": "plaid_authget",
+        "summary": "Retrieve auth data",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "PLAID-CLIENT-ID": []
+          }
+        ]
+      }
+    },
+    "/identity/get": {
+      "post": {
+        "operationId": "plaid_identityget",
+        "summary": "Retrieve identity data",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "PLAID-CLIENT-ID": []
+          }
+        ]
+      }
+    },
+    "/institutions/get": {
+      "post": {
+        "operationId": "plaid_institutionsget",
+        "summary": "Get details of all supported institutions",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "PLAID-CLIENT-ID": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "plaid",
+    "label": "Plaid",
+    "category": "Finance",
+    "icon": "plaid",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

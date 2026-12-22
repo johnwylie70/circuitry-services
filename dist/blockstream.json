@@ -1,0 +1,170 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Blockstream Esplora",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://blockstream.info/api"
+    }
+  ],
+  "components": {
+    "securitySchemes": {}
+  },
+  "security": [],
+  "paths": {
+    "/address/{address}/utxo": {
+      "get": {
+        "operationId": "blockstream_getaddressutxo",
+        "summary": "Get the list of unspent transaction outputs associ",
+        "parameters": [
+          {
+            "name": "address",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/block/{hash}": {
+      "get": {
+        "operationId": "blockstream_getblock",
+        "summary": "Returns information about a block.",
+        "parameters": [
+          {
+            "name": "hash",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/blocks/tip/height": {
+      "get": {
+        "operationId": "blockstream_getlastblockheight",
+        "summary": "Returns the height of the last block.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/mempool": {
+      "get": {
+        "operationId": "blockstream_getmempool",
+        "summary": "Get mempool backlog statistics.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/address/{address}/txs": {
+      "get": {
+        "operationId": "blockstream_getaddresstxhistory",
+        "summary": "Get transaction history for the specified address,",
+        "parameters": [
+          {
+            "name": "address",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/tx/{txId}": {
+      "get": {
+        "operationId": "blockstream_gettx",
+        "summary": "Returns information about the transaction.",
+        "parameters": [
+          {
+            "name": "txId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/address/{address}": {
+      "get": {
+        "operationId": "blockstream_getaddress",
+        "summary": "Get information about an address.",
+        "parameters": [
+          {
+            "name": "address",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/fee-estimates": {
+      "get": {
+        "operationId": "blockstream_getfeeestimates",
+        "summary": "Get an object where the key is the confirmation ta",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "blockstream",
+    "label": "Blockstream Esplora",
+    "category": "Crypto",
+    "icon": "blockstream",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

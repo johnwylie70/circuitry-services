@@ -1,0 +1,287 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Elastic Email",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.elasticemail.com/v4"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "X-ElasticEmail-ApiKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-ElasticEmail-ApiKey"
+      }
+    }
+  },
+  "security": [
+    {
+      "X-ElasticEmail-ApiKey": []
+    }
+  ],
+  "paths": {
+    "/campaigns": {
+      "get": {
+        "operationId": "elasticemail_campaignsget",
+        "summary": "Load Campaigns",
+        "parameters": [
+          {
+            "name": "search",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-ElasticEmail-ApiKey": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "elasticemail_campaignspost",
+        "summary": "Add Campaign",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-ElasticEmail-ApiKey": []
+          }
+        ]
+      }
+    },
+    "/emails/transactional": {
+      "post": {
+        "operationId": "elasticemail_emailstransactionalpost",
+        "summary": "Send Transactional Email",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-ElasticEmail-ApiKey": []
+          }
+        ]
+      }
+    },
+    "/contacts": {
+      "post": {
+        "operationId": "elasticemail_contactspost",
+        "summary": "Add Contact",
+        "parameters": [
+          {
+            "name": "listnames",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-ElasticEmail-ApiKey": []
+          }
+        ]
+      },
+      "get": {
+        "operationId": "elasticemail_contactsget",
+        "summary": "Load Contacts",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-ElasticEmail-ApiKey": []
+          }
+        ]
+      }
+    },
+    "/lists": {
+      "get": {
+        "operationId": "elasticemail_listsget",
+        "summary": "Load Lists",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-ElasticEmail-ApiKey": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "elasticemail_listspost",
+        "summary": "Add List",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-ElasticEmail-ApiKey": []
+          }
+        ]
+      }
+    },
+    "/emails": {
+      "post": {
+        "operationId": "elasticemail_emailspost",
+        "summary": "Send Bulk Emails",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-ElasticEmail-ApiKey": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "elasticemail",
+    "label": "Elastic Email",
+    "category": "Communication",
+    "icon": "elasticemail",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

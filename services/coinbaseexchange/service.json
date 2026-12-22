@@ -1,0 +1,285 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Coinbase Exchange",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.exchange.coinbase.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "cb-access-key": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "cb-access-key"
+      }
+    }
+  },
+  "security": [
+    {
+      "cb-access-key": []
+    }
+  ],
+  "paths": {
+    "/products/{product_id}/candles": {
+      "get": {
+        "operationId": "coinbaseexchange_exchangerestapi_getproductcandles",
+        "summary": "Get product candles",
+        "parameters": [
+          {
+            "name": "product_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "granularity",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "start",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "end",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    },
+    "/accounts": {
+      "get": {
+        "operationId": "coinbaseexchange_exchangerestapi_getaccounts",
+        "summary": "Get all accounts for a profile",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    },
+    "/products": {
+      "get": {
+        "operationId": "coinbaseexchange_exchangerestapi_getproducts",
+        "summary": "Get all known trading pairs",
+        "parameters": [
+          {
+            "name": "type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    },
+    "/products/{product_id}/ticker": {
+      "get": {
+        "operationId": "coinbaseexchange_exchangerestapi_getproductticker",
+        "summary": "Get product ticker",
+        "parameters": [
+          {
+            "name": "product_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    },
+    "/products/{product_id}/trades": {
+      "get": {
+        "operationId": "coinbaseexchange_exchangerestapi_getproducttrades",
+        "summary": "Get product trades",
+        "parameters": [
+          {
+            "name": "product_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "before",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    },
+    "/currencies": {
+      "get": {
+        "operationId": "coinbaseexchange_exchangerestapi_getcurrencies",
+        "summary": "Get all known currencies",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    },
+    "/products/{product_id}/book": {
+      "get": {
+        "operationId": "coinbaseexchange_exchangerestapi_getproductbook",
+        "summary": "Get product book",
+        "parameters": [
+          {
+            "name": "product_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "level",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    },
+    "/products/{product_id}": {
+      "get": {
+        "operationId": "coinbaseexchange_exchangerestapi_getproduct",
+        "summary": "Get single product",
+        "parameters": [
+          {
+            "name": "product_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "coinbaseexchange",
+    "label": "Coinbase Exchange",
+    "category": "Crypto",
+    "icon": "coinbaseexchange",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

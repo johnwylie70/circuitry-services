@@ -1,0 +1,255 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Trader",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://paper-api.alpaca.markets"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "APCA-API-KEY-ID": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "APCA-API-KEY-ID"
+      }
+    }
+  },
+  "security": [
+    {
+      "APCA-API-KEY-ID": []
+    }
+  ],
+  "paths": {
+    "/v2/positions": {
+      "get": {
+        "operationId": "alpaca_getallopenpositions",
+        "summary": "All Open Positions",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "APCA-API-KEY-ID": []
+          }
+        ]
+      }
+    },
+    "/v2/orders": {
+      "get": {
+        "operationId": "alpaca_getallorders_trigger",
+        "summary": "New Order",
+        "parameters": [
+          {
+            "name": "status",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "until",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "direction",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "nested",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "symbols",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "APCA-API-KEY-ID": []
+          }
+        ]
+      },
+      "post": {
+        "operationId": "alpaca_postorder",
+        "summary": "Post order",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "APCA-API-KEY-ID": []
+          }
+        ]
+      }
+    },
+    "/v2/watchlists": {
+      "post": {
+        "operationId": "alpaca_postwatchlist",
+        "summary": "Post watchlist",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "APCA-API-KEY-ID": []
+          }
+        ]
+      },
+      "get": {
+        "operationId": "alpaca_getwatchlists_trigger",
+        "summary": "New Watchlist",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "APCA-API-KEY-ID": []
+          }
+        ]
+      }
+    },
+    "/v2/orders/{order_id}": {
+      "get": {
+        "operationId": "alpaca_getorderbyorderid",
+        "summary": "Order by Order ID",
+        "parameters": [
+          {
+            "name": "nested",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "APCA-API-KEY-ID": []
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "alpaca_deleteorderbyorderid",
+        "summary": "Order by Order ID",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "APCA-API-KEY-ID": []
+          }
+        ]
+      }
+    },
+    "/v2/account": {
+      "get": {
+        "operationId": "alpaca_getaccount",
+        "summary": "Get account",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "APCA-API-KEY-ID": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "alpaca",
+    "label": "Trader",
+    "category": "Finance",
+    "icon": "alpaca",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Medium",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://medium2.p.rapidapi.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "x-rapidapi-host": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-rapidapi-host"
+      }
+    }
+  },
+  "security": [
+    {
+      "x-rapidapi-host": []
+    }
+  ],
+  "paths": {
+    "/publication/{publication_id}/articles": {
+      "get": {
+        "operationId": "medium_get_publication_publication_id_articles_trigger",
+        "summary": "New Publication Article",
+        "parameters": [
+          {
+            "name": "publication_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "from",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "x-rapidapi-host": []
+          }
+        ]
+      }
+    },
+    "/search/articles?query={query}": {
+      "get": {
+        "operationId": "medium_get_search_articles_query_query",
+        "summary": "Search Articles",
+        "parameters": [
+          {
+            "name": "query",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "x-rapidapi-host": []
+          }
+        ]
+      }
+    },
+    "/article/{article_id}": {
+      "get": {
+        "operationId": "medium_get_article_article_id",
+        "summary": "Get Article Info",
+        "parameters": [
+          {
+            "name": "article_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "x-rapidapi-host": []
+          }
+        ]
+      }
+    },
+    "/article/{article_id}/content": {
+      "get": {
+        "operationId": "medium_get_article_article_id_content",
+        "summary": "Get Article's Content",
+        "parameters": [
+          {
+            "name": "article_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "x-rapidapi-host": []
+          }
+        ]
+      }
+    },
+    "/article/{article_id}/markdown": {
+      "get": {
+        "operationId": "medium_get_article_article_id_markdown",
+        "summary": "Get Article's Markdown",
+        "parameters": [
+          {
+            "name": "article_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "x-rapidapi-host": []
+          }
+        ]
+      }
+    },
+    "/user/{user_id}": {
+      "get": {
+        "operationId": "medium_get_user_user_id",
+        "summary": "Get User Info",
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "x-rapidapi-host": []
+          }
+        ]
+      }
+    },
+    "/latestposts/{topic_slug}": {
+      "get": {
+        "operationId": "medium_get_latestposts_topic_slug",
+        "summary": "Get Latest Posts",
+        "parameters": [
+          {
+            "name": "topic_slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "x-rapidapi-host": []
+          }
+        ]
+      }
+    },
+    "/user/{user_id}/articles": {
+      "get": {
+        "operationId": "medium_get_user_user_id_articles",
+        "summary": "Get User's Articles",
+        "parameters": [
+          {
+            "name": "user_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "x-rapidapi-host": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "medium",
+    "label": "Medium",
+    "category": "Content",
+    "icon": "medium",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

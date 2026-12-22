@@ -1,0 +1,229 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Kraken",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://futures.kraken.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "APIKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "APIKey"
+      }
+    }
+  },
+  "security": [
+    {
+      "APIKey": []
+    }
+  ],
+  "paths": {
+    "/derivatives/api/v3/instruments": {
+      "get": {
+        "operationId": "krakenfutures_get_derivatives_api_v3_instruments",
+        "summary": "Get Instrument-Instrument Details",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "APIKey": []
+          }
+        ]
+      }
+    },
+    "/derivatives/api/v3/orderbook": {
+      "get": {
+        "operationId": "krakenfutures_get_derivatives_api_v3_orderbook",
+        "summary": "Get Orderbook-Market Data",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "APIKey": []
+          }
+        ]
+      }
+    },
+    "/derivatives/api/v3/history": {
+      "get": {
+        "operationId": "krakenfutures_get_derivatives_api_v3_history_trigger",
+        "summary": "New Trade",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "lastTime",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "APIKey": []
+          }
+        ]
+      }
+    },
+    "/derivatives/api/v3/accounts": {
+      "get": {
+        "operationId": "krakenfutures_get_derivatives_api_v3_accounts",
+        "summary": "Get Wallets-Account Information",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "APIKey": []
+          }
+        ]
+      }
+    },
+    "/derivatives/api/v3/tickers": {
+      "get": {
+        "operationId": "krakenfutures_get_derivatives_api_v3_tickers",
+        "summary": "Get tickers-Market Data",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "APIKey": []
+          }
+        ]
+      }
+    },
+    "/derivatives/api/v3/sendorder": {
+      "post": {
+        "operationId": "krakenfutures_post_derivatives_api_v3_sendorder",
+        "summary": "Send Order-Order Management",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "APIKey": []
+          }
+        ]
+      }
+    },
+    "/derivatives/api/v3/tickers/{symbol}": {
+      "get": {
+        "operationId": "krakenfutures_get_derivatives_api_v3_tickers_symbol",
+        "summary": "Get tickers by symbol-Market Data",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "APIKey": []
+          }
+        ]
+      }
+    },
+    "/derivatives/api/v3/historicalfundingrates": {
+      "get": {
+        "operationId": "krakenfutures_get_derivatives_api_v3_historicalfundingrates",
+        "summary": "Historical Funding Rates",
+        "parameters": [
+          {
+            "name": "symbol",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "APIKey": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "krakenfutures",
+    "label": "Kraken",
+    "category": "Crypto",
+    "icon": "krakenfutures",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

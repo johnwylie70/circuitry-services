@@ -1,0 +1,1403 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "httpbin.org",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://httpbin.org"
+    }
+  ],
+  "components": {
+    "securitySchemes": {}
+  },
+  "security": [],
+  "paths": {
+    "/post": {
+      "post": {
+        "operationId": "httpbin_post_post",
+        "summary": "The request's POST parameters.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/anything": {
+      "delete": {
+        "operationId": "httpbin_delete_anything",
+        "summary": "Returns anything passed in request data.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "patch": {
+        "operationId": "httpbin_patch_anything",
+        "summary": "Returns anything passed in request data.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "operationId": "httpbin_post_anything",
+        "summary": "Returns anything passed in request data.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "operationId": "httpbin_put_anything",
+        "summary": "Returns anything passed in request data.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "operationId": "httpbin_get_anything",
+        "summary": "Returns anything passed in request data.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/basic-auth/{user}/{passwd}": {
+      "get": {
+        "operationId": "httpbin_get_basic_auth_user_passwd",
+        "summary": "Prompts the user for authorization using HTTP Basic Auth.",
+        "parameters": [
+          {
+            "name": "user",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "passwd",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/anything/{anything}": {
+      "delete": {
+        "operationId": "httpbin_delete_anything_anything",
+        "summary": "Returns anything passed in request data.",
+        "parameters": [
+          {
+            "name": "anything",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "operationId": "httpbin_get_anything_anything",
+        "summary": "Returns anything passed in request data.",
+        "parameters": [
+          {
+            "name": "anything",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "patch": {
+        "operationId": "httpbin_patch_anything_anything",
+        "summary": "Returns anything passed in request data.",
+        "parameters": [
+          {
+            "name": "anything",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "operationId": "httpbin_put_anything_anything",
+        "summary": "Returns anything passed in request data.",
+        "parameters": [
+          {
+            "name": "anything",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "operationId": "httpbin_post_anything_anything",
+        "summary": "Returns anything passed in request data.",
+        "parameters": [
+          {
+            "name": "anything",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/redirect-to": {
+      "delete": {
+        "operationId": "httpbin_delete_redirect_to",
+        "summary": "302/3XX Redirects to the given URL.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "operationId": "httpbin_get_redirect_to",
+        "summary": "302/3XX Redirects to the given URL.",
+        "parameters": [
+          {
+            "name": "url",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status_code",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "patch": {
+        "operationId": "httpbin_patch_redirect_to",
+        "summary": "302/3XX Redirects to the given URL.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "operationId": "httpbin_post_redirect_to",
+        "summary": "302/3XX Redirects to the given URL.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "operationId": "httpbin_put_redirect_to",
+        "summary": "302/3XX Redirects to the given URL.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/base64/{value}": {
+      "get": {
+        "operationId": "httpbin_get_base64_value",
+        "summary": "Decodes base64url-encoded string.",
+        "parameters": [
+          {
+            "name": "value",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/bearer": {
+      "get": {
+        "operationId": "httpbin_get_bearer",
+        "summary": "Prompts the user for authorization using bearer authentication.",
+        "parameters": [
+          {
+            "name": "Authorization",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/cookies": {
+      "get": {
+        "operationId": "httpbin_get_cookies",
+        "summary": "Returns cookie data.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/bytes/{n}": {
+      "get": {
+        "operationId": "httpbin_get_bytes_n",
+        "summary": "Returns n random bytes generated with given seed",
+        "parameters": [
+          {
+            "name": "n",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/delay/{delay}": {
+      "get": {
+        "operationId": "httpbin_get_delay_delay",
+        "summary": "Returns a delayed response (max of 10 seconds).",
+        "parameters": [
+          {
+            "name": "delay",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "operationId": "httpbin_put_delay_delay",
+        "summary": "Returns a delayed response (max of 10 seconds).",
+        "parameters": [
+          {
+            "name": "delay",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "operationId": "httpbin_delete_delay_delay",
+        "summary": "Returns a delayed response (max of 10 seconds).",
+        "parameters": [
+          {
+            "name": "delay",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "operationId": "httpbin_post_delay_delay",
+        "summary": "Returns a delayed response (max of 10 seconds).",
+        "parameters": [
+          {
+            "name": "delay",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "patch": {
+        "operationId": "httpbin_patch_delay_delay",
+        "summary": "Returns a delayed response (max of 10 seconds).",
+        "parameters": [
+          {
+            "name": "delay",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/image/png": {
+      "get": {
+        "operationId": "httpbin_get_image_png",
+        "summary": "Returns a simple PNG image.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/deny": {
+      "get": {
+        "operationId": "httpbin_get_deny",
+        "summary": "Returns page denied by robots.txt rules.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/digest-auth/{qop}/{user}/{passwd}": {
+      "get": {
+        "operationId": "httpbin_get_digest_auth_qop_user_passwd",
+        "summary": "Prompts the user for authorization using Digest Auth.",
+        "parameters": [
+          {
+            "name": "qop",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "user",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "passwd",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/html": {
+      "get": {
+        "operationId": "httpbin_get_html",
+        "summary": "Returns a simple HTML document.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/encoding/utf8": {
+      "get": {
+        "operationId": "httpbin_get_encoding_utf8",
+        "summary": "Returns a UTF-8 encoded body.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/image/webp": {
+      "get": {
+        "operationId": "httpbin_get_image_webp",
+        "summary": "Returns a simple WEBP image.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/relative-redirect/{n}": {
+      "get": {
+        "operationId": "httpbin_get_relative_redirect_n",
+        "summary": "Relatively 302 Redirects n times.",
+        "parameters": [
+          {
+            "name": "n",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/response-headers": {
+      "get": {
+        "operationId": "httpbin_get_response_headers",
+        "summary": "Returns a set of response headers from the query string.",
+        "parameters": [
+          {
+            "name": "freeform",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "operationId": "httpbin_post_response_headers",
+        "summary": "Returns a set of response headers from the query string.",
+        "parameters": [
+          {
+            "name": "freeform",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/status/{codes}": {
+      "get": {
+        "operationId": "httpbin_get_status_codes",
+        "summary": "Return status code or random status code if more than one are given",
+        "parameters": [
+          {
+            "name": "codes",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "operationId": "httpbin_put_status_codes",
+        "summary": "Return status code or random status code if more than one are given",
+        "parameters": [
+          {
+            "name": "codes",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "operationId": "httpbin_delete_status_codes",
+        "summary": "Return status code or random status code if more than one are given",
+        "parameters": [
+          {
+            "name": "codes",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "operationId": "httpbin_post_status_codes",
+        "summary": "Return status code or random status code if more than one are given",
+        "parameters": [
+          {
+            "name": "codes",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "patch": {
+        "operationId": "httpbin_patch_status_codes",
+        "summary": "Return status code or random status code if more than one are given",
+        "parameters": [
+          {
+            "name": "codes",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/stream-bytes/{n}": {
+      "get": {
+        "operationId": "httpbin_get_stream_bytes_n",
+        "summary": "Streams n random bytes generated with given seed, at given chunk si",
+        "parameters": [
+          {
+            "name": "n",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/stream/{n}": {
+      "get": {
+        "operationId": "httpbin_get_stream_n",
+        "summary": "Stream n JSON responses",
+        "parameters": [
+          {
+            "name": "n",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/user-agent": {
+      "get": {
+        "operationId": "httpbin_get_user_agent",
+        "summary": "Return the incoming requests's User-Agent header.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/uuid": {
+      "get": {
+        "operationId": "httpbin_get_uuid",
+        "summary": "Return a UUID4.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/ip": {
+      "get": {
+        "operationId": "httpbin_get_ip",
+        "summary": "Returns the requester's IP Address.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/cookies/set/{name}/{value}": {
+      "get": {
+        "operationId": "httpbin_get_cookies_set_name_value",
+        "summary": "Sets a cookie and redirects to cookie list.",
+        "parameters": [
+          {
+            "name": "name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "value",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/patch": {
+      "patch": {
+        "operationId": "httpbin_patch_patch",
+        "summary": "The request's PATCH parameters.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/links/{n}/{offset}": {
+      "get": {
+        "operationId": "httpbin_get_links_n_offset",
+        "summary": "Generate a page containing n links to other pages which do the same",
+        "parameters": [
+          {
+            "name": "n",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/delete": {
+      "delete": {
+        "operationId": "httpbin_delete_delete",
+        "summary": "The request's DELETE parameters.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/image/svg": {
+      "get": {
+        "operationId": "httpbin_get_image_svg",
+        "summary": "Returns a simple SVG image.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/drip": {
+      "get": {
+        "operationId": "httpbin_get_drip",
+        "summary": "Drips data over a duration after an optional initial delay.",
+        "parameters": [
+          {
+            "name": "duration",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "numbytes",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "code",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "delay",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/cache": {
+      "get": {
+        "operationId": "httpbin_get_cache",
+        "summary": "Returns a 304 if an If-Modified-Since header or If-None-Match is pr",
+        "parameters": [
+          {
+            "name": "If-Modified-Since",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "If-None-Match",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/deflate": {
+      "get": {
+        "operationId": "httpbin_get_deflate",
+        "summary": "Returns Deflate-encoded data.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/digest-auth/{qop}/{user}/{passwd}/{algorithm}": {
+      "get": {
+        "operationId": "httpbin_get_digest_auth_qop_user_passwd_algorithm",
+        "summary": "Prompts the user for authorization using Digest Auth + Algorithm.",
+        "parameters": [
+          {
+            "name": "qop",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "user",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "passwd",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "algorithm",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/etag/{etag}": {
+      "get": {
+        "operationId": "httpbin_get_etag_etag",
+        "summary": "Assumes the resource has the given etag and responds to If-None-Mat",
+        "parameters": [
+          {
+            "name": "If-None-Match",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "If-Match",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "etag",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/range/{numbytes}": {
+      "get": {
+        "operationId": "httpbin_get_range_numbytes",
+        "summary": "Streams n random bytes generated with given seed, at given chunk si",
+        "parameters": [
+          {
+            "name": "numbytes",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/get": {
+      "get": {
+        "operationId": "httpbin_get_get",
+        "summary": "The request's query parameters.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/hidden-basic-auth/{user}/{passwd}": {
+      "get": {
+        "operationId": "httpbin_get_hidden_basic_auth_user_passwd",
+        "summary": "Prompts the user for authorization using HTTP Basic Auth.",
+        "parameters": [
+          {
+            "name": "user",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "passwd",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/brotli": {
+      "get": {
+        "operationId": "httpbin_get_brotli",
+        "summary": "Returns Brotli-encoded data.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/cookies/set": {
+      "get": {
+        "operationId": "httpbin_get_cookies_set",
+        "summary": "Sets cookie(s) as provided by the query string and redirects to coo",
+        "parameters": [
+          {
+            "name": "freeform",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/image": {
+      "get": {
+        "operationId": "httpbin_get_image",
+        "summary": "Returns a simple image of the type suggest by the Accept header.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/image/jpeg": {
+      "get": {
+        "operationId": "httpbin_get_image_jpeg",
+        "summary": "Returns a simple JPEG image.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/robots.txt": {
+      "get": {
+        "operationId": "httpbin_get_robots_txt",
+        "summary": "Returns some robots.txt rules.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/cache/{value}": {
+      "get": {
+        "operationId": "httpbin_get_cache_value",
+        "summary": "Sets a Cache-Control header for n seconds.",
+        "parameters": [
+          {
+            "name": "value",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/put": {
+      "put": {
+        "operationId": "httpbin_put_put",
+        "summary": "The request's PUT parameters.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/cookies/delete": {
+      "get": {
+        "operationId": "httpbin_get_cookies_delete",
+        "summary": "Deletes cookie(s) as provided by the query string and redirects to ",
+        "parameters": [
+          {
+            "name": "freeform",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/json": {
+      "get": {
+        "operationId": "httpbin_get_json",
+        "summary": "Returns a simple JSON document.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/redirect/{n}": {
+      "get": {
+        "operationId": "httpbin_get_redirect_n",
+        "summary": "302 Redirects n times.",
+        "parameters": [
+          {
+            "name": "n",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/digest-auth/{qop}/{user}/{passwd}/{algorithm}/{stale_after}": {
+      "get": {
+        "operationId": "httpbin_get_digest_auth_qop_user_passwd_algorithm_stale_after",
+        "summary": "Prompts the user for authorization using Digest Auth + Algorithm.",
+        "parameters": [
+          {
+            "name": "qop",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "user",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "passwd",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "algorithm",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "stale_after",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/xml": {
+      "get": {
+        "operationId": "httpbin_get_xml",
+        "summary": "Returns a simple XML document.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/gzip": {
+      "get": {
+        "operationId": "httpbin_get_gzip",
+        "summary": "Returns GZip-encoded data.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/absolute-redirect/{n}": {
+      "get": {
+        "operationId": "httpbin_get_absolute_redirect_n",
+        "summary": "Absolutely 302 Redirects n times.",
+        "parameters": [
+          {
+            "name": "n",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/headers": {
+      "get": {
+        "operationId": "httpbin_get_headers",
+        "summary": "Return the incoming request's HTTP headers.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "httpbin",
+    "label": "httpbin.org",
+    "category": "Testing",
+    "icon": "httpbin",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "verified",
+    "featured": true,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

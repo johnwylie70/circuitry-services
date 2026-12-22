@@ -1,0 +1,167 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Hacker News",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://hacker-news.firebaseio.com/v0"
+    }
+  ],
+  "components": {
+    "securitySchemes": {}
+  },
+  "security": [],
+  "paths": {
+    "/beststories.json": {
+      "get": {
+        "operationId": "hackernews_getbeststories",
+        "summary": "Get best-ranked story IDs",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/showstories.json": {
+      "get": {
+        "operationId": "hackernews_getshowstories",
+        "summary": "Get Show HN story IDs",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/item/{id}.json": {
+      "get": {
+        "operationId": "hackernews_getitem",
+        "summary": "Get an item by ID",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/askstories.json": {
+      "get": {
+        "operationId": "hackernews_getaskstories",
+        "summary": "Get Ask HN story IDs",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/jobstories.json": {
+      "get": {
+        "operationId": "hackernews_getjobstories",
+        "summary": "Get job posting IDs",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/maxitem.json": {
+      "get": {
+        "operationId": "hackernews_getmaxitem",
+        "summary": "Get the current largest item ID",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/newstories.json": {
+      "get": {
+        "operationId": "hackernews_getnewstories",
+        "summary": "Get newest story IDs",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/topstories.json": {
+      "get": {
+        "operationId": "hackernews_gettopstories",
+        "summary": "Get top story IDs",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/updates.json": {
+      "get": {
+        "operationId": "hackernews_getupdates",
+        "summary": "Get recently changed items and profiles",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/user/{id}.json": {
+      "get": {
+        "operationId": "hackernews_getuser",
+        "summary": "Get a user profile",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "hackernews",
+    "label": "Hacker News",
+    "category": "Content",
+    "icon": "hackernews",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

@@ -1,13 +1,14 @@
 # CircuitFlow services catalogue
 
 ![services](https://img.shields.io/badge/services-435-2563eb)
-![full specs](https://img.shields.io/badge/full_specs-126-16a34a)
+![operations](https://img.shields.io/badge/operations-5%2C428-16a34a)
 ![code: MIT](https://img.shields.io/badge/code-MIT-blue)
 ![data: CC0](https://img.shields.io/badge/data-CC0-lightgrey)
 
 The open service catalogue behind [CircuitFlow](https://github.com/johnwylie70/CircuitFlow)'s
-`api("service")` — **435 services catalogued, 126 shipping full OpenAPI specs.**
-One folder per service: a compact OpenAPI manifest, its auth scheme, and metadata.
+`api("service")` — **435 services, 5,428 operations, every one with a full
+OpenAPI spec.** One folder per service: a compact OpenAPI manifest, its auth
+scheme, and metadata.
 Plain data, no code — CI checks every manifest, and `api()` generates the callable
 from the file alone.
 
@@ -23,11 +24,11 @@ sheets.appendRow(spreadsheetId="abc123", range="Sheet1!A:C",
 
 ```
 services/<id>/service.json   canonical manifest (OpenAPI 3.0 + x-catalog metadata)
-services/<id>/meta.json      metadata-only entry
 dist/<id>.json               published flat manifests (what api() resolves)
 dist/index.json              the search index (id, label, category, ops, hash)
 index.html                   the generated catalogue page
-scripts/seed.ts              seed from Circuitry's specs + vocabulary (one-shot)
+scripts/seed.ts              seed the curated set from Circuitry's specs (one-shot)
+scripts/export-from-plugins.mjs  export the rest from the live plugins table
 scripts/validate.mjs         the manifest contract
 scripts/smoke.mjs            CI smoke — promised operations resolve
 scripts/build.mjs            dist/ + index.json + index.html
@@ -52,8 +53,8 @@ A 15-minute PR — one `service.json`, CI checks it. Full guide in
 
 ## Status
 
-- 435 services catalogued; 126 ship full specs.
-- Every spec'd manifest: https + public host (or templated — `needsHost` for
+- 435 services, 5,428 operations — every service ships a full spec.
+- Every manifest: https + public host (or templated — `needsHost` for
   user-supplied hosts like `{subdomain}.myshopify.com`), unique `operationId`s,
   `x-catalog` metadata with provenance.
 - `lastVerified` is stamped by CI on merge.

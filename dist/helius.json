@@ -1,0 +1,205 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Photon Indexer",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://devnet.helius-rpc.com?api-key=<api_key>"
+    }
+  ],
+  "components": {
+    "securitySchemes": {}
+  },
+  "security": [],
+  "paths": {
+    "/getTransactionWithCompressionInfo": {
+      "post": {
+        "operationId": "helius_post_gettransactionwithcompressioninfo",
+        "summary": "POST /getTransactionWithCompressionInfo",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/getCompressedTokenAccountsByOwner": {
+      "post": {
+        "operationId": "helius_post_getcompressedtokenaccountsbyowner",
+        "summary": "POST /getCompressedTokenAccountsByOwner",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/getIndexerHealth": {
+      "post": {
+        "operationId": "helius_post_getindexerhealth",
+        "summary": "POST /getIndexerHealth",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/getIndexerSlot": {
+      "post": {
+        "operationId": "helius_post_getindexerslot",
+        "summary": "POST /getIndexerSlot",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/getCompressedAccountBalance": {
+      "post": {
+        "operationId": "helius_post_getcompressedaccountbalance",
+        "summary": "POST /getCompressedAccountBalance",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/getCompressedAccountsByOwner": {
+      "post": {
+        "operationId": "helius_post_getcompressedaccountsbyowner",
+        "summary": "POST /getCompressedAccountsByOwner",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/getCompressedTokenBalancesByOwner": {
+      "post": {
+        "operationId": "helius_post_getcompressedtokenbalancesbyowner",
+        "summary": "POST /getCompressedTokenBalancesByOwner",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/getCompressedAccount": {
+      "post": {
+        "operationId": "helius_post_getcompressedaccount",
+        "summary": "POST /getCompressedAccount",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "helius",
+    "label": "Photon Indexer",
+    "category": "Crypto",
+    "icon": "helius",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

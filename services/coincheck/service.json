@@ -1,0 +1,254 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Coincheck Crypto Exchange",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://coincheck.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "ACCESS-KEY": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "ACCESS-KEY"
+      }
+    }
+  },
+  "security": [
+    {
+      "ACCESS-KEY": []
+    }
+  ],
+  "paths": {
+    "/api/trades": {
+      "get": {
+        "operationId": "coincheck_get_api_trades",
+        "summary": "Retrieve current order transactions",
+        "parameters": [
+          {
+            "name": "pair",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/api/exchange/orders/rate": {
+      "get": {
+        "operationId": "coincheck_get_api_exchange_orders_rate",
+        "summary": "Calculate order rate",
+        "parameters": [
+          {
+            "name": "order_type",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pair",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "amount",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "price",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/api/ticker": {
+      "get": {
+        "operationId": "coincheck_get_api_ticker",
+        "summary": "Retrieve ticker information",
+        "parameters": [
+          {
+            "name": "pair",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/api/exchange_status": {
+      "get": {
+        "operationId": "coincheck_get_api_exchange_status",
+        "summary": "Retrieve exchange status",
+        "parameters": [
+          {
+            "name": "pair",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/api/order_books": {
+      "get": {
+        "operationId": "coincheck_get_api_order_books",
+        "summary": "Fetch order book information",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/api/rate/{pair}": {
+      "get": {
+        "operationId": "coincheck_get_api_rate_pair",
+        "summary": "Standard rate of coin",
+        "parameters": [
+          {
+            "name": "pair",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/api/accounts/balance": {
+      "get": {
+        "operationId": "coincheck_get_api_accounts_balance",
+        "summary": "Account Balance",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/api/exchange/orders": {
+      "post": {
+        "operationId": "coincheck_placeorder",
+        "summary": "Place a new order on the exchange",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "coincheck",
+    "label": "Coincheck Crypto Exchange",
+    "category": "Crypto",
+    "icon": "coincheck",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

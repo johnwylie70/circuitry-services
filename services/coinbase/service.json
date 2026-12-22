@@ -1,0 +1,340 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Coinbase Exchange",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.exchange.coinbase.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "cb-access-key": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "cb-access-key"
+      }
+    }
+  },
+  "security": [
+    {
+      "cb-access-key": []
+    }
+  ],
+  "paths": {
+    "/orders": {
+      "post": {
+        "operationId": "coinbase_exchangerestapi_postorders",
+        "summary": "Create a new order",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      },
+      "get": {
+        "operationId": "coinbase_exchangerestapi_getorders",
+        "summary": "Get all orders",
+        "parameters": [
+          {
+            "name": "profile_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "product_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sortedBy",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sorting",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "start_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "end_date",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "before",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    },
+    "/products/{product_id}/ticker": {
+      "get": {
+        "operationId": "coinbase_exchangerestapi_getproductticker",
+        "summary": "Get product ticker",
+        "parameters": [
+          {
+            "name": "product_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    },
+    "/products": {
+      "get": {
+        "operationId": "coinbase_exchangerestapi_getproducts",
+        "summary": "Get all known trading pairs",
+        "parameters": [
+          {
+            "name": "type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    },
+    "/orders/{order_id}": {
+      "get": {
+        "operationId": "coinbase_exchangerestapi_getorder",
+        "summary": "Get single order",
+        "parameters": [
+          {
+            "name": "order_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    },
+    "/accounts": {
+      "get": {
+        "operationId": "coinbase_exchangerestapi_getaccounts",
+        "summary": "Get all accounts for a profile",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    },
+    "/fills": {
+      "get": {
+        "operationId": "coinbase_exchangerestapi_getfills",
+        "summary": "Get all fills",
+        "parameters": [
+          {
+            "name": "order_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "product_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "profile_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "before",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    },
+    "/currencies": {
+      "get": {
+        "operationId": "coinbase_exchangerestapi_getcurrencies",
+        "summary": "Get all known currencies",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "cb-access-key": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "coinbase",
+    "label": "Coinbase Exchange",
+    "category": "Finance",
+    "icon": "coinbase",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

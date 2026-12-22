@@ -1,0 +1,254 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Bitflyer Lightning",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.bitflyer.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "ACCESS-KEY": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "ACCESS-KEY"
+      }
+    }
+  },
+  "security": [
+    {
+      "ACCESS-KEY": []
+    }
+  ],
+  "paths": {
+    "/v1/getexecutions": {
+      "get": {
+        "operationId": "bitflyer_get_v1_getexecutions",
+        "summary": "市場経済履歴の取得",
+        "parameters": [
+          {
+            "name": "product_code",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "before",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "after",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/v1/getmarkets": {
+      "get": {
+        "operationId": "bitflyer_get_v1_getmarkets",
+        "summary": "市場一覧取得 (JP)",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/v1/getboard": {
+      "get": {
+        "operationId": "bitflyer_get_v1_getboard",
+        "summary": "板情報の取得",
+        "parameters": [
+          {
+            "name": "product_code",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/v1/getfundingrate": {
+      "get": {
+        "operationId": "bitflyer_get_v1_getfundingrate",
+        "summary": "資金貯積率の取得",
+        "parameters": [
+          {
+            "name": "product_code",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/v1/gethealth": {
+      "get": {
+        "operationId": "bitflyer_get_v1_gethealth",
+        "summary": "取得所状態の取得",
+        "parameters": [
+          {
+            "name": "product_code",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/v1/getticker": {
+      "get": {
+        "operationId": "bitflyer_get_v1_getticker",
+        "summary": "Ticker情報の取得",
+        "parameters": [
+          {
+            "name": "product_code",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/v1/me/getbalance": {
+      "get": {
+        "operationId": "bitflyer_get_v1_me_getbalance",
+        "summary": "資産残高の取得",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    },
+    "/v1/me/sendchildorder": {
+      "post": {
+        "operationId": "bitflyer_post_v1_me_sendchildorder",
+        "summary": "新規子注文",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "ACCESS-KEY": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "bitflyer",
+    "label": "Bitflyer Lightning",
+    "category": "Crypto",
+    "icon": "bitflyer",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

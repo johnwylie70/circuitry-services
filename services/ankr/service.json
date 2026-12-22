@@ -1,0 +1,205 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Ankr Advanced",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://rpc.ankr.com/multichain/79258ce7f7ee046decc3b5292a24eb4bf7c910d7e39b691384c7ce0cfb839a01"
+    }
+  ],
+  "components": {
+    "securitySchemes": {}
+  },
+  "security": [],
+  "paths": {
+    "/?ankr_getBlockchainStats": {
+      "post": {
+        "operationId": "ankr_post_ankr_getblockchainstats",
+        "summary": "Ankr get blockchain stats",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/?ankr_getTokenPrice": {
+      "post": {
+        "operationId": "ankr_post_ankr_gettokenprice",
+        "summary": "Ankr get token price",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/?ankr_getAccountBalance": {
+      "post": {
+        "operationId": "ankr_post_ankr_getaccountbalance",
+        "summary": "Ankr get account balance",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/?ankr_getCurrencies": {
+      "post": {
+        "operationId": "ankr_post_ankr_getcurrencies",
+        "summary": "Ankr get currencies",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/?ankr_getTokenHolders": {
+      "post": {
+        "operationId": "ankr_post_ankr_gettokenholders",
+        "summary": "Ankr get token holders",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/?ankr_getNFTsByOwner": {
+      "post": {
+        "operationId": "ankr_post_ankr_getnftsbyowner",
+        "summary": "Ankr get nfts by owner",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/?ankr_getTransactionsByAddress": {
+      "post": {
+        "operationId": "ankr_post_ankr_gettransactionsbyaddress",
+        "summary": "Ankr get transactions by address",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/?ankr_getTransactionsByHash": {
+      "post": {
+        "operationId": "ankr_post_ankr_gettransactionsbyhash",
+        "summary": "Ankr get transactions by hash",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "ankr",
+    "label": "Ankr Advanced",
+    "category": "Crypto",
+    "icon": "ankr",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

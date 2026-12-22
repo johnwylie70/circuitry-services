@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22T12:10:48.495Z",
+  "generated": "2026-12-22T12:14:55.263Z",
   "count": 435,
-  "specCount": 126,
+  "specCount": 435,
   "services": [
     {
       "id": "0x",
@@ -10,12 +10,12 @@
       "icon": "0x",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "bf824585d744cd2a3f280c9ee436c885ce666a6867d53ad85cbddf167c8b2969",
+      "spec": true
     },
     {
       "id": "1inch",
@@ -24,12 +24,12 @@
       "icon": "1inch",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 7,
+      "hash": "d595e8b4b31fc937dea45a0a0dcabaee84b50042b4769db6fa560626114d3b97",
+      "spec": true
     },
     {
       "id": "ably",
@@ -38,12 +38,12 @@
       "icon": "ably",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "42a518d7cf7e26d4385563efd04ae7cde7a642177ac6fd4ff724d169dd7903df",
+      "spec": true
     },
     {
       "id": "abstractapi",
@@ -52,12 +52,12 @@
       "icon": "abstractapi",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 3,
+      "hash": "662fa1130e34700e1f144fd12df19ba4cfed62e2829ca88f185ff9b2f7edb0d5",
+      "spec": true
     },
     {
       "id": "actionnetwork",
@@ -81,12 +81,12 @@
       "icon": "activecampaign",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "b5dd29604a0900fdd0dc15190c7826f4f522bc7a8f08caa8494328a6aa27abf9",
+      "spec": true
     },
     {
       "id": "acuityscheduling",
@@ -95,12 +95,12 @@
       "icon": "acuityscheduling",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 15,
+      "hash": "54dd9d157a9bd4cdd9cd86a4b39ef78b8bfc2402037181d7e8e57f863b5dff96",
+      "spec": true
     },
     {
       "id": "adalo",
@@ -109,12 +109,12 @@
       "icon": "adalo",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 6,
+      "hash": "e918f7bb47d4f7b81f4e991d6cb2deafd076893befab06ebe22659441ca0586a",
+      "spec": true
     },
     {
       "id": "affinity",
@@ -123,12 +123,12 @@
       "icon": "affinity",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 14,
+      "hash": "c2000823284ae8fc58b65e769dce37bd467a17d7684b9e55784c8c51c043414f",
+      "spec": true
     },
     {
       "id": "agilecrm",
@@ -137,12 +137,13 @@
       "icon": "agilecrm",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 23,
+      "hash": "8c4c67a39938c1ae609f9866ea864ef0ae862c25feb74d8b97838e07840e0784",
+      "spec": true
     },
     {
       "id": "airtable",
@@ -181,12 +182,12 @@
       "icon": "alchemy",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 3,
+      "hash": "02810b58962d963446c3a63dd1cb3dc541c6204195215c0ab21eaae3127fd224",
+      "spec": true
     },
     {
       "id": "algolia",
@@ -210,12 +211,12 @@
       "icon": "alpaca",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "1956501efb94bd14630e968eee82062dc290186f28a960e22f3a9a12cae59895",
+      "spec": true
     },
     {
       "id": "amberdata",
@@ -224,12 +225,12 @@
       "icon": "amberdata",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "779edc1ebcdc7d66aa285c5893e9a22cfd3d04d5e30131a72a249ca005edd477",
+      "spec": true
     },
     {
       "id": "amplitude",
@@ -238,12 +239,12 @@
       "icon": "amplitude",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "af007c6f2d2c4cedc5d63af5d358c983d7de89ceb75dd9f463b842f9910b73c6",
+      "spec": true
     },
     {
       "id": "ankr",
@@ -252,12 +253,12 @@
       "icon": "ankr",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "52a759392a0092bb5c7431cd52b41fa10e904aaf2a9bf8b9aa56817708246698",
+      "spec": true
     },
     {
       "id": "anthropic",
@@ -266,12 +267,12 @@
       "icon": "anthropic",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 5,
+      "hash": "a6b561b1fc8b43d271a851523e63ba3ec00305ef3d4de6df2b7df62770a4a328",
+      "spec": true
     },
     {
       "id": "apify",
@@ -280,12 +281,12 @@
       "icon": "apify",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "76a6baabcfaa6a6cdaa1deae03f2256bcf7a2523cb8fee5640219a70f0cd8fb3",
+      "spec": true
     },
     {
       "id": "apitemplate",
@@ -294,12 +295,12 @@
       "icon": "apitemplate",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 10,
+      "hash": "0878bdbe1e40995aa9f4ece738238fb2bedb97806a7f2738bf3c7f5f0bc50b2e",
+      "spec": true
     },
     {
       "id": "appwrite",
@@ -353,12 +354,12 @@
       "icon": "assemblyai",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "90089271ba7c82082df23d11aa022e6286940fa8813d0f691b81e70e6c492f9a",
+      "spec": true
     },
     {
       "id": "attio",
@@ -367,12 +368,12 @@
       "icon": "attio",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "9269f374b9a85d7354206fc9bb1ba61264a0a7a311344b882b25f1c15e9da0c1",
+      "spec": true
     },
     {
       "id": "autopilot",
@@ -396,12 +397,13 @@
       "icon": "aws-acm",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 11,
+      "hash": "5ab9d7203a815e7868ef56ff149504a68f0318b94325eb27c47e530803e42917",
+      "spec": true
     },
     {
       "id": "aws-cognito",
@@ -410,12 +412,13 @@
       "icon": "aws-cognito",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 12,
+      "hash": "45eb6cec3c89f1fd6fde549300c3190f41c97716e4bf07d02277328f3ae81bf4",
+      "spec": true
     },
     {
       "id": "aws-comprehend",
@@ -424,12 +427,13 @@
       "icon": "aws-comprehend",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 10,
+      "hash": "2970c972052cd114f4cc25068909627d45df5bf8610e7664234f9ba376bd8c54",
+      "spec": true
     },
     {
       "id": "aws-dynamodb",
@@ -438,12 +442,13 @@
       "icon": "aws-dynamodb",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 12,
+      "hash": "dd951aabad984d3793fa32550b8c0a8bbc78952ef92fcd92491bbae979f879ef",
+      "spec": true
     },
     {
       "id": "aws-iam",
@@ -452,12 +457,12 @@
       "icon": "aws-iam",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 12,
+      "hash": "3c4a74272d428234a37626ef91706e8a928956d69457c099dabc2267eeee455a",
+      "spec": true
     },
     {
       "id": "aws-lambda",
@@ -466,12 +471,13 @@
       "icon": "aws-lambda",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 10,
+      "hash": "a898913ec9a8c5c970a7bea5dd674ba48a4b489aa7b6f831e0d86270bf615b6b",
+      "spec": true
     },
     {
       "id": "aws-rekognition",
@@ -480,12 +486,13 @@
       "icon": "aws-rekognition",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 11,
+      "hash": "d52e42719194af109ef83fc1458c1750a1651dd14f2aadbbab8e2e537daf0088",
+      "spec": true
     },
     {
       "id": "aws-s3",
@@ -494,12 +501,13 @@
       "icon": "aws-s3",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 11,
+      "hash": "94a432bd2159730b6c7202edccc4e9aec1f20e2dd73d10e7a898348af64ab9fc",
+      "spec": true
     },
     {
       "id": "aws-ses",
@@ -508,12 +516,13 @@
       "icon": "aws-ses",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 12,
+      "hash": "2b05b3c84fdc1a1d0ef5a11469f291bc46a229de4614910794022371ea1e870f",
+      "spec": true
     },
     {
       "id": "aws-sqs",
@@ -522,12 +531,13 @@
       "icon": "aws-sqs",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 12,
+      "hash": "b3837deb4aa35f77deadd85539c79bf147f888743d39303d79c537bdac7a5790",
+      "spec": true
     },
     {
       "id": "aws-textract",
@@ -536,12 +546,13 @@
       "icon": "aws-textract",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 12,
+      "hash": "50df5989cdaf9d3b16dbbee459b321c013c000677231e70b4b45bc18e5d066a5",
+      "spec": true
     },
     {
       "id": "aws-transcribe",
@@ -550,12 +561,13 @@
       "icon": "aws-transcribe",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 9,
+      "hash": "097e234ea05948e8b48b4ed91ea5cfbe262d7cacb7ac6744b2297c71e4eeb863",
+      "spec": true
     },
     {
       "id": "bamboohr",
@@ -564,12 +576,12 @@
       "icon": "bamboohr",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "534831080c15e4871758c68dd637257b4a73c19f2a2150926198dc9c60b4a6e6",
+      "spec": true
     },
     {
       "id": "bandwidth",
@@ -578,12 +590,12 @@
       "icon": "bandwidth",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 6,
+      "hash": "696a931ed851f0f0c43ad75a26e45e8afa4153a13e184c26ee4d3e46add8473b",
+      "spec": true
     },
     {
       "id": "bannerbear",
@@ -607,12 +619,12 @@
       "icon": "basecamp",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "333bd3eef57305e677d05d762fe752c45f11c468f3de2f3781c32aa8bf86986d",
+      "spec": true
     },
     {
       "id": "baserow",
@@ -621,12 +633,12 @@
       "icon": "baserow",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 20,
+      "hash": "d79ddf85747e19bdb85d4b4b57087d165861b183e79a60e702b8846e93f36ae8",
+      "spec": true
     },
     {
       "id": "beeminder",
@@ -635,12 +647,12 @@
       "icon": "beeminder",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 14,
+      "hash": "6fa8f587d24d0416b11f872fbc39250176bc5a85506987a6c8aeb42b8590f825",
+      "spec": true
     },
     {
       "id": "betterstack",
@@ -649,12 +661,12 @@
       "icon": "betterstack",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "e3e8643d73db08bb00a55702007ed33b7f6aa7b43340bd57265646b4279fc126",
+      "spec": true
     },
     {
       "id": "bigcommerce",
@@ -663,12 +675,12 @@
       "icon": "bigcommerce",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "6bf131f84261d7be3a0f95c322a07f6e27cd330d16315919ec87d86da3cfb342",
+      "spec": true
     },
     {
       "id": "binance",
@@ -677,12 +689,12 @@
       "icon": "binance",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "6658ac9b5a0812d39b19cdf635a9d1f282e919da739d04bb4697b4074fee6eda",
+      "spec": true
     },
     {
       "id": "birdeye",
@@ -691,12 +703,12 @@
       "icon": "birdeye",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "781e1293ef99b35162d94bff1be47498729a465dcb486fce52147a518f5804e7",
+      "spec": true
     },
     {
       "id": "bitbucket",
@@ -705,12 +717,12 @@
       "icon": "bitbucket",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "e49f0e8528a910ce6579e43f35897d35eb97391d6b909a5e473a8981d4a3fdca",
+      "spec": true
     },
     {
       "id": "bitflyer",
@@ -719,12 +731,12 @@
       "icon": "bitflyer",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "c18add3adc19ed5b79065e8cf830c469099bd2293918317f6d7792606a0d9c44",
+      "spec": true
     },
     {
       "id": "bitget",
@@ -733,12 +745,12 @@
       "icon": "bitget",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "fea140c9bca9108716ef2f9ba8295e875d39bd52c4ccf95c634f4ad4030c354f",
+      "spec": true
     },
     {
       "id": "bitly",
@@ -762,12 +774,12 @@
       "icon": "bitmex",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "a445b13c617440c564e31a32ada58e577b80de21c2ee765c9f59350f2f9d026a",
+      "spec": true
     },
     {
       "id": "bitrix24",
@@ -776,12 +788,13 @@
       "icon": "bitrix24",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 24,
+      "hash": "31c165fe4d6de7673e36237f487401b5e09b57ba864eca45a8886c6d7e388ac2",
+      "spec": true
     },
     {
       "id": "bitstamp",
@@ -790,12 +803,12 @@
       "icon": "bitstamp",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "ced62168d98238ceee8b84ef12b0ca4d1d4903030278240ccd42bd4f22af326a",
+      "spec": true
     },
     {
       "id": "bitwarden",
@@ -804,12 +817,12 @@
       "icon": "bitwarden",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 15,
+      "hash": "6431217d41ade1528ff1e6cdb778fc77cd1e6925f7878b18077f68686ade758d",
+      "spec": true
     },
     {
       "id": "blockchair",
@@ -818,12 +831,13 @@
       "icon": "blockchair",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 8,
+      "hash": "0720b108616a43e62dbbf1a0ffded95974cdcd666e4cc404e333f248a0a6fb50",
+      "spec": true
     },
     {
       "id": "blockstream",
@@ -832,12 +846,12 @@
       "icon": "blockstream",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "0abe14160698c4b0e4a393d5e931092f4eb84d27c045696e5a5284c60bf511cc",
+      "spec": true
     },
     {
       "id": "bluesky",
@@ -846,12 +860,12 @@
       "icon": "bluesky",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "46af898def387a12749384cf91efc58e98f3204261b67b5c8460542f97e6452a",
+      "spec": true
     },
     {
       "id": "box",
@@ -875,12 +889,12 @@
       "icon": "brevo",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "f5e905c5c7bfc3dbf08c94b6437a72b4ca8d95cc1cf823c52b4a1c317543ac4f",
+      "spec": true
     },
     {
       "id": "brightdata",
@@ -889,12 +903,12 @@
       "icon": "brightdata",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 16,
+      "hash": "b1d5ee76c9039b8738aaa267ce988b393ba8c10bf94b6e248a5abc02b1b52a94",
+      "spec": true
     },
     {
       "id": "bubble",
@@ -918,12 +932,12 @@
       "icon": "buffer",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "aac8e1abd97ca49259ae4ee53ca44f9e937be72f68e9789bff9f9c1eb5f440f7",
+      "spec": true
     },
     {
       "id": "bugsnag",
@@ -932,12 +946,12 @@
       "icon": "bugsnag",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "00fa90ce9278e08de3d834c13aca2a32475b107faad4fedfdfccdc5f7b87a6d4",
+      "spec": true
     },
     {
       "id": "bybit",
@@ -946,12 +960,12 @@
       "icon": "bybit",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "5ab1b8a24c98ee8043f393e51780bef9f190025d48d34842d0c5148ceb3e646d",
+      "spec": true
     },
     {
       "id": "calcom",
@@ -960,12 +974,12 @@
       "icon": "calcom",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "3967b088d6a6e92fddc4679583e041a48f62002331160f969eb511635feae8d0",
+      "spec": true
     },
     {
       "id": "calendly",
@@ -989,12 +1003,12 @@
       "icon": "chainbase",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 6,
+      "hash": "a87a64b19be40c2c0a8061766f40c015559a78b28975eca07ad0c05a0dfd5c34",
+      "spec": true
     },
     {
       "id": "chargebee",
@@ -1003,12 +1017,12 @@
       "icon": "chargebee",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "92e3ca3a92fb6c741ee6f8d20f8b8da778e448ad3f954bbdc12b0a556ef80fed",
+      "spec": true
     },
     {
       "id": "chargify",
@@ -1017,12 +1031,12 @@
       "icon": "chargify",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "0bab0deea5b9d225ea30b542d96e882933b68238bb79e731bbdd3d3e3cb81a25",
+      "spec": true
     },
     {
       "id": "chatwoot",
@@ -1031,12 +1045,12 @@
       "icon": "chatwoot",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 18,
+      "hash": "45f221dd4c6d9bebade06149185857256c1b89196d02735c3e3324fb93970317",
+      "spec": true
     },
     {
       "id": "circleci",
@@ -1045,12 +1059,12 @@
       "icon": "circleci",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "d3d8ca6f73eadedd949ff8232a3e0388d87e30d157c0330f5167a9495dc10a20",
+      "spec": true
     },
     {
       "id": "clearbit",
@@ -1059,12 +1073,12 @@
       "icon": "clearbit",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 1,
+      "hash": "71531937af7243f21ccf72cc1256693d0905285b8d26afba9fdfafdd66647311",
+      "spec": true
     },
     {
       "id": "clicksend",
@@ -1073,12 +1087,12 @@
       "icon": "clicksend",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "15f604859c327a8c296bf1d61bf43f33f3da3c92f478c65a48d0125955f59453",
+      "spec": true
     },
     {
       "id": "clickup",
@@ -1102,12 +1116,12 @@
       "icon": "clockify",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "102fbe3558050a4ac241ba3d781df8da06cc3447333f525368d848794639ec0a",
+      "spec": true
     },
     {
       "id": "close",
@@ -1116,12 +1130,12 @@
       "icon": "close",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 2,
+      "hash": "d6673a5ced6a85c77e9bdc036a82fb003226cef4ac5de4ce231be17e54b0f838",
+      "spec": true
     },
     {
       "id": "cloudflare",
@@ -1130,12 +1144,12 @@
       "icon": "cloudflare",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "12683d1da411fc48caa3d29963ce5cbbcca8151470144d27d8071bc71e55b82f",
+      "spec": true
     },
     {
       "id": "cloudinary",
@@ -1159,12 +1173,12 @@
       "icon": "cockpit",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 18,
+      "hash": "306f44f079776faef63046b86a164d2b25bc252b8c471c42daa0113a63e0f331",
+      "spec": true
     },
     {
       "id": "coda",
@@ -1173,12 +1187,12 @@
       "icon": "coda",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 18,
+      "hash": "588907733c78dc579d483fe70d76ece99298539419d61ebed50e9347e30d4811",
+      "spec": true
     },
     {
       "id": "cohere",
@@ -1187,12 +1201,12 @@
       "icon": "cohere",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "88e0dd1e033d7fd89baf006653ad0d8e51d9034889490ee260506f48d1718d4a",
+      "spec": true
     },
     {
       "id": "coinapi",
@@ -1201,12 +1215,12 @@
       "icon": "coinapi",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "503c8a71ee9272c961e5e948d3ee9053bf0c8e1c0cfb72a6c61c1559ff951ae8",
+      "spec": true
     },
     {
       "id": "coinbase",
@@ -1215,12 +1229,12 @@
       "icon": "coinbase",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "7c697cddd382ff710bf2354788590f9cf23026a19c7560e1525d68b26343e610",
+      "spec": true
     },
     {
       "id": "coinbasecommerce",
@@ -1229,12 +1243,12 @@
       "icon": "coinbasecommerce",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "2cc306919744efb6c699fe4ba360c18d2c1ca0b2dd4e4cc38b92788ca29ef9b2",
+      "spec": true
     },
     {
       "id": "coinbaseexchange",
@@ -1243,12 +1257,12 @@
       "icon": "coinbaseexchange",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "21ee8766df480f46b65365b18923362ed52d81058ea4e64753c4fb4c59c7eaeb",
+      "spec": true
     },
     {
       "id": "coincheck",
@@ -1257,12 +1271,12 @@
       "icon": "coincheck",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "8bda0110732d9f53a99a2eab3056c9a6bc178da713a858d72dbe831384c6b625",
+      "spec": true
     },
     {
       "id": "coingecko",
@@ -1271,12 +1285,12 @@
       "icon": "coingecko",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "f64a472cf9830421d2f30c5001ef8af7764dfe4cad45bdc5e2179aa69d00cce3",
+      "spec": true
     },
     {
       "id": "coinmarketcap",
@@ -1285,12 +1299,12 @@
       "icon": "coinmarketcap",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "ea1a15748bd5884f941df1020f9abd8aba79b295a248022cf4d76c22fd733879",
+      "spec": true
     },
     {
       "id": "coinpaprika",
@@ -1299,12 +1313,12 @@
       "icon": "coinpaprika",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 5,
+      "hash": "fa768fa0ee740bf5111db72b59c6eacd1e2db1e469d2d01a9cfad02905dd9e74",
+      "spec": true
     },
     {
       "id": "commercetools",
@@ -1313,12 +1327,12 @@
       "icon": "commercetools",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "20ae43a6d5263e747ecfa5b1cdddbb76a0181e9408d58d2584e86f2a5fca76ce",
+      "spec": true
     },
     {
       "id": "contentful",
@@ -1327,12 +1341,12 @@
       "icon": "contentful",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 14,
+      "hash": "a59dc1efc7edefe4eeda4493c085aaeae4ebbd329e4dde8d0cce6753acb3ec1f",
+      "spec": true
     },
     {
       "id": "convertkit",
@@ -1341,12 +1355,12 @@
       "icon": "convertkit",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 20,
+      "hash": "07d7dd9e77c6cdb445b6e2b398d675f20d143b03cb1d8304412dd4440656022f",
+      "spec": true
     },
     {
       "id": "copper",
@@ -1370,12 +1384,12 @@
       "icon": "courier",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "3080071717fa2c222cebd296377239126658b6e67d22c143a0f4b23f5d5e85ed",
+      "spec": true
     },
     {
       "id": "covalent",
@@ -1384,12 +1398,12 @@
       "icon": "covalent",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "286ecfcb41c1749302532cc4efa00664c4e3739d45093ac79dd7b30d9e2fe23a",
+      "spec": true
     },
     {
       "id": "cowswap",
@@ -1398,12 +1412,12 @@
       "icon": "cowswap",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "f14630a22f62a5051a67a3334b2f62cc3b3191b89c2e5756e5f9848f64b94c78",
+      "spec": true
     },
     {
       "id": "crisp",
@@ -1427,12 +1441,12 @@
       "icon": "cryptocompare",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 3,
+      "hash": "f79cf280278aa40cf25e3599153a4139e85f58823b5cfa3d26f6c794f935118b",
+      "spec": true
     },
     {
       "id": "currencyapi",
@@ -1441,12 +1455,12 @@
       "icon": "currencyapi",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 4,
+      "hash": "0db94b11133cebd293749dba6a164446d4f7b891888e6d97a93d4afee2bbf095",
+      "spec": true
     },
     {
       "id": "customerio",
@@ -1455,12 +1469,12 @@
       "icon": "customerio",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "1e1bb3dc2cc5c29311e70ce793034bc18646d4fb8d631032689d67d24e3ccb8a",
+      "spec": true
     },
     {
       "id": "databricks",
@@ -1469,12 +1483,13 @@
       "icon": "databricks",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 18,
+      "hash": "9f10bf24741b8d2527e71fc72f6245b7964c2bc6146b2f5b302e58011331124e",
+      "spec": true
     },
     {
       "id": "datadog",
@@ -1483,12 +1498,12 @@
       "icon": "datadog",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "272e1bb9f8a3d84d550e76778470677a926a38382a0ce56052e3179f92dbc5f9",
+      "spec": true
     },
     {
       "id": "deepgram",
@@ -1497,12 +1512,12 @@
       "icon": "deepgram",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 6,
+      "hash": "a13d0ddfd754804e0149e6ff4de5eaa166ed61e728b63d612cc242e50d0bfaa4",
+      "spec": true
     },
     {
       "id": "deepl",
@@ -1511,12 +1526,12 @@
       "icon": "deepl",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "e0be25d2e600b25528d7f568837a5c67fb4806a45b128eebf9f7abb689482a14",
+      "spec": true
     },
     {
       "id": "defillama",
@@ -1525,12 +1540,12 @@
       "icon": "defillama",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "8169332ffe43423dd72594df76e5ab8f5d5842c24da3c38fa87fa1d2c21a60c1",
+      "spec": true
     },
     {
       "id": "demio",
@@ -1539,12 +1554,12 @@
       "icon": "demio",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 15,
+      "hash": "9e48517c05a1871884eec690d2fc81ff0e9b7dfa9c92cc65d9d04e3472d1371d",
+      "spec": true
     },
     {
       "id": "deribit",
@@ -1553,12 +1568,12 @@
       "icon": "deribit",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "15d7f5747144af9da0cf7c567eff1be1c54feb75133393abdfbc0859d56c4a11",
+      "spec": true
     },
     {
       "id": "dhl",
@@ -1582,12 +1597,12 @@
       "icon": "digitalocean",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "7d3079f3f0e3ab2f8329f72284d24f9da5dbdc9848aee7e5b771acc60eb79359",
+      "spec": true
     },
     {
       "id": "dingtalk",
@@ -1596,12 +1611,12 @@
       "icon": "dingtalk",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 20,
+      "hash": "2a0a8e78354a8fa1f4ed3f2415e3325f9427ddc1dcb532aac0600f3f88420d59",
+      "spec": true
     },
     {
       "id": "directus",
@@ -1610,12 +1625,13 @@
       "icon": "directus",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 16,
+      "hash": "4b4a97aea34d8e7ea6deb50f848c0f4169b0a456999270c2c591e842bfc10759",
+      "spec": true
     },
     {
       "id": "discord",
@@ -1639,12 +1655,12 @@
       "icon": "discourse",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 20,
+      "hash": "027358d02b44b907611ebf33cfe5292ad467f77c9b7ec1397e39fab4c18cebcc",
+      "spec": true
     },
     {
       "id": "disqus",
@@ -1668,12 +1684,12 @@
       "icon": "docker",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 7,
+      "hash": "02dc91847690ece68488e246222b214e52e8462f37ab560f0655269ec09a709d",
+      "spec": true
     },
     {
       "id": "documenso",
@@ -1682,12 +1698,12 @@
       "icon": "documenso",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 22,
+      "hash": "73e018b4145d192b1eb03f5d409cc2a6c212940e3d1b6e4dcc373e0c1edb443f",
+      "spec": true
     },
     {
       "id": "docusign",
@@ -1696,12 +1712,12 @@
       "icon": "docusign",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 28,
+      "hash": "b2902e8a2cc563c0bc3dfb1c66dd5b511e6e5c7c9f9ed5d0add3ae8978bfdac2",
+      "spec": true
     },
     {
       "id": "doppler",
@@ -1710,12 +1726,12 @@
       "icon": "doppler",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "d61eedf8fed0fa71ebd5c71f8a13a602daa4dd801fbe0c3ecf914eea5d5543ff",
+      "spec": true
     },
     {
       "id": "drift",
@@ -1724,12 +1740,12 @@
       "icon": "drift",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 14,
+      "hash": "ccf5252cc542dec2b15078f4a8d09381d3799549670eb7855341e37d973a31bb",
+      "spec": true
     },
     {
       "id": "dropbox",
@@ -1753,12 +1769,12 @@
       "icon": "dropcontact",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 6,
+      "hash": "2f1a58e9bcb034f32e448692baf6f898a603d081741b1c6055b6cd9075759285",
+      "spec": true
     },
     {
       "id": "dune",
@@ -1767,12 +1783,12 @@
       "icon": "dune",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "051265951c0055fe1aee763ddc708e53c168906f6165a6b921dc428fd4cb4b40",
+      "spec": true
     },
     {
       "id": "dydx",
@@ -1781,12 +1797,12 @@
       "icon": "dydx",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "b3e2f10e6f23d61dbf1132cf645beea54d7f920df47f2f6d800db8747ab72d48",
+      "spec": true
     },
     {
       "id": "egoi",
@@ -1810,12 +1826,13 @@
       "icon": "elastic",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 17,
+      "hash": "7d9a8ef0aca17c2dd0f38db09ff3116475866c5dfbbcebd3780f880e337fac4a",
+      "spec": true
     },
     {
       "id": "elasticemail",
@@ -1824,12 +1841,12 @@
       "icon": "elasticemail",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "6478044ef751aa8ca71c42df2c435e813b6199615cf9a04e14a77961b0012633",
+      "spec": true
     },
     {
       "id": "elevenlabs",
@@ -1838,12 +1855,12 @@
       "icon": "elevenlabs",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "6a10e203afc6a0f90ccb6a4b428b40fbbf364ed8376267946038bebe97eabb1d",
+      "spec": true
     },
     {
       "id": "emelia",
@@ -1882,12 +1899,12 @@
       "icon": "etherscan",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "35cf1b1b87a17d1266f3bc7f852dbbf4cdc2a76db6a88cf9eba1e58657099098",
+      "spec": true
     },
     {
       "id": "etsy",
@@ -1896,12 +1913,12 @@
       "icon": "etsy",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "c4238f931766c92e632f96192dc93f16690e3a09db0649949c68ca6048dde8c7",
+      "spec": true
     },
     {
       "id": "eventbrite",
@@ -1910,12 +1927,12 @@
       "icon": "eventbrite",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 17,
+      "hash": "56b9c37ef9219d0e5894e98b4252dd9952fbef0e89abb9ef508edd7a6c21429b",
+      "spec": true
     },
     {
       "id": "evolutionapi",
@@ -1940,12 +1957,12 @@
       "icon": "exchangerateapi",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 7,
+      "hash": "72c36a7289f73b4af13824eb9f5989d061ee36f6d6d08d8b8114e22111ce718c",
+      "spec": true
     },
     {
       "id": "facebook",
@@ -1969,12 +1986,12 @@
       "icon": "facebook-leadads",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 14,
+      "hash": "e6efe18ceba5c30971160400a56f5570dee8954ff5a3d88738e25c95ea59502b",
+      "spec": true
     },
     {
       "id": "feishu",
@@ -1983,12 +2000,12 @@
       "icon": "feishu",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 22,
+      "hash": "48118b9cb73c9a34a9f1d4efbd921f93b4628a200f52c1c487edd5ac0c18b07d",
+      "spec": true
     },
     {
       "id": "figma",
@@ -1997,12 +2014,12 @@
       "icon": "figma",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "45cd712d3300eca19f89da820f3ccc4cd8262b697de03cdd3480def4cccf28dc",
+      "spec": true
     },
     {
       "id": "finnhub",
@@ -2011,12 +2028,12 @@
       "icon": "finnhub",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "02b084ff54a8da252812c9ea6c041fd2ec23693a745255b1a3cb30184e50ee12",
+      "spec": true
     },
     {
       "id": "firecrawl",
@@ -2025,12 +2042,12 @@
       "icon": "firecrawl",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "07ddaa32e86c79f20a2ced070149f2e9ae504e487a12e099a7210ff57ee4b953",
+      "spec": true
     },
     {
       "id": "flutterwave",
@@ -2039,12 +2056,12 @@
       "icon": "flutterwave",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "b3b71fdd16fb2b76c37b89db760d7af9b5938dbd3d7a5338be5c01261796d901",
+      "spec": true
     },
     {
       "id": "formio",
@@ -2083,12 +2100,12 @@
       "icon": "fourthwall",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "321b1d516b20d3369905ded5951db30477ae1f841d06c577053144356e72465c",
+      "spec": true
     },
     {
       "id": "freshbooks",
@@ -2097,12 +2114,12 @@
       "icon": "freshbooks",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "e454f9b009d8d31224b96c36b6211c9ecc42f5074f4f22a824a974cb37744822",
+      "spec": true
     },
     {
       "id": "freshdesk",
@@ -2111,12 +2128,13 @@
       "icon": "freshdesk",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 28,
+      "hash": "ef4c18043061ee630da27faaffc53c04105eb76a403eaf6e20631f7bd2cb6c2a",
+      "spec": true
     },
     {
       "id": "freshservice",
@@ -2140,12 +2158,13 @@
       "icon": "freshworkscrm",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 30,
+      "hash": "f1f6ebc678a1bb2507de6dd1b6fa7722724def7f35fdf196bb4abecfd1ee842f",
+      "spec": true
     },
     {
       "id": "front",
@@ -2154,12 +2173,12 @@
       "icon": "front",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 28,
+      "hash": "1c9425b19d65a3958c124914b511b4cb58064bdad7f9bcb1a7a651735fb04c64",
+      "spec": true
     },
     {
       "id": "getresponse",
@@ -2183,12 +2202,12 @@
       "icon": "getstream",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "af543d8c05789874dfe67b3b95d52ea1623e59341b9c9b2613a1a52d5f81bb03",
+      "spec": true
     },
     {
       "id": "ghost",
@@ -2212,12 +2231,12 @@
       "icon": "giphy",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "1ca7ac4ddc2cac199a50332ce5f351de5032829fff852b985ff530230543221b",
+      "spec": true
     },
     {
       "id": "github",
@@ -2258,12 +2277,12 @@
       "icon": "gladly",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "1d6b688befc31424aeef3ab000c04fb224f7a4f37a6b8c25fdd60caa2b5f1297",
+      "spec": true
     },
     {
       "id": "gmx",
@@ -2272,12 +2291,12 @@
       "icon": "gmx",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "350a76ca767ef77c5d35815de0c6877800927771e4921eb591095f55ae16c38b",
+      "spec": true
     },
     {
       "id": "gnews",
@@ -2286,12 +2305,12 @@
       "icon": "gnews",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 2,
+      "hash": "99c830a1d9da13ffd2e9e34f7d332ae84867fdc1eb33c859ed46e0c94f4e2530",
+      "spec": true
     },
     {
       "id": "gocardless",
@@ -2300,12 +2319,12 @@
       "icon": "gocardless",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "4a8444f38be02a6975f40ea66783d46e6c645315dd30409ba4c7006a3c7d7d7e",
+      "spec": true
     },
     {
       "id": "gohighlevel",
@@ -2314,12 +2333,12 @@
       "icon": "gohighlevel",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "d8cf75d34d338a5d5b5586f4baefa1ca8fd25567deb553bc225ee2586b6675a7",
+      "spec": true
     },
     {
       "id": "gong",
@@ -2343,12 +2362,12 @@
       "icon": "google-admin",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 18,
+      "hash": "99a8db96dab1a97b3aa6f92fae475d7f4ba16cdf078223d0dbd56630feee516b",
+      "spec": true
     },
     {
       "id": "google-ads",
@@ -2387,12 +2406,12 @@
       "icon": "google-bigquery",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 15,
+      "hash": "bc99cd672296a45fdb5bd7aa4453642bc29027441becfa2234eb0f819170636e",
+      "spec": true
     },
     {
       "id": "google-books",
@@ -2461,12 +2480,12 @@
       "icon": "google-cloud-storage",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 18,
+      "hash": "5557a61920ed25d29cc2b282ff3f7c46e0941fc8d68eefa2d26dd8c977a9f082",
+      "spec": true
     },
     {
       "id": "google-contacts",
@@ -2475,12 +2494,12 @@
       "icon": "google-contacts",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 14,
+      "hash": "8a68805c9a50b6a78dfdb2164369e5bc0d5c4180c0d056657de692178e30693e",
+      "spec": true
     },
     {
       "id": "google-docs",
@@ -2519,12 +2538,12 @@
       "icon": "google-firebase",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 15,
+      "hash": "91ef9bc3fe72f5bd1feb082169a2ec9c3f4c0c7fe2808c2fcb07968cd73a2032",
+      "spec": true
     },
     {
       "id": "google-gmail",
@@ -2548,12 +2567,12 @@
       "icon": "google-natural-language",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 4,
+      "hash": "29a918c56b6eb3e1d305e6cfe322696854d5d4a77579116dc29eeb04cbff52be",
+      "spec": true
     },
     {
       "id": "google-perspective",
@@ -2562,12 +2581,12 @@
       "icon": "google-perspective",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 2,
+      "hash": "bee284a383ef4ea1ae3b4634f508c57caedb545e14adc88094aea2e50f84268a",
+      "spec": true
     },
     {
       "id": "google-sheets",
@@ -2623,12 +2642,12 @@
       "icon": "google-translate",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 11,
+      "hash": "b716fb65ef8b624b38ec9aa0b261eff16f0cab0be327f2a950b66ebe9e104e6a",
+      "spec": true
     },
     {
       "id": "google-youtube",
@@ -2637,12 +2656,12 @@
       "icon": "google-youtube",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 28,
+      "hash": "aedb82c4183993f214b37e97cd572711158e6f16758e754cff782e7f7b17c8ca",
+      "spec": true
     },
     {
       "id": "gorgias",
@@ -2651,12 +2670,12 @@
       "icon": "gorgias",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "8d662e5c983e8f16ef1dfd858f03bba916ddb38490b85d94cf1fa73c16e59bb6",
+      "spec": true
     },
     {
       "id": "gotify",
@@ -2680,12 +2699,12 @@
       "icon": "gotowebinar",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 15,
+      "hash": "44d191be2c281eb5936b112ea75e0c319d3cb46b229607a3c4398173805ee59c",
+      "spec": true
     },
     {
       "id": "grafana",
@@ -2694,12 +2713,13 @@
       "icon": "grafana",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 23,
+      "hash": "1a01f333cd01fb7f256545ef463088c37bce13375a2476f9018139b210e33eca",
+      "spec": true
     },
     {
       "id": "grist",
@@ -2708,12 +2728,13 @@
       "icon": "grist",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 19,
+      "hash": "a565e8cbcb5caaae0c10a2da4022a370c849eca2e64098c5b8caa59139e8a84a",
+      "spec": true
     },
     {
       "id": "groq",
@@ -2722,12 +2743,12 @@
       "icon": "groq",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "c382492d45074b4065ffdb0fe9da5ada41a20755d6ee207494159f302f5a1142",
+      "spec": true
     },
     {
       "id": "gumroad",
@@ -2736,12 +2757,12 @@
       "icon": "gumroad",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "07e1b56e0b10f1fc8ba9616db8af06cf6e7fc075eb07b6ce6cc1fbf7d49d17c4",
+      "spec": true
     },
     {
       "id": "hackernews",
@@ -2750,12 +2771,12 @@
       "icon": "hackernews",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 10,
+      "hash": "8100459ae046c4b09597ad07c14190a5b71696914343ba8835c3a90676763757",
+      "spec": true
     },
     {
       "id": "harvest",
@@ -2764,12 +2785,12 @@
       "icon": "harvest",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 21,
+      "hash": "a54ec9d79f7765020cec128a43628cecae982dd5fde48014a63512893198a93d",
+      "spec": true
     },
     {
       "id": "height",
@@ -2778,12 +2799,12 @@
       "icon": "height",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "36a5d45788185d713ee660a14ad8561cf403c382cbaf49bdf1d311fbeecc3db2",
+      "spec": true
     },
     {
       "id": "helius",
@@ -2792,12 +2813,12 @@
       "icon": "helius",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "b841ddf9def2862d93dac97d36deb6391b50f91865ba1b29b784d67ba42402af",
+      "spec": true
     },
     {
       "id": "helpscout",
@@ -2806,12 +2827,12 @@
       "icon": "helpscout",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "54fae5395e0e502a91189d49fb27faa0529f4323cba81fbb593ea2bc3f22a2ab",
+      "spec": true
     },
     {
       "id": "homeassistant",
@@ -2836,12 +2857,12 @@
       "icon": "honeycomb",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "cb43de7c06c4003d87d1a7a06624f05508fe12253e072141c7040eef421352ac",
+      "spec": true
     },
     {
       "id": "httpbin",
@@ -2850,12 +2871,12 @@
       "icon": "httpbin",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
-      "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "scope": "verified",
+      "featured": true,
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 73,
+      "hash": "aaada7797839c4ecedb9e961f1f181ee6c37f23bb4e01ac702dc9d2e4c83b6c3",
+      "spec": true
     },
     {
       "id": "hubspot",
@@ -2879,12 +2900,12 @@
       "icon": "huggingface",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "3d136f272ab90ae739a02377394edf93ec78423e8b5cea3f81a4906b5a25f13b",
+      "spec": true
     },
     {
       "id": "hunter",
@@ -2893,12 +2914,12 @@
       "icon": "hunter",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 4,
+      "hash": "14af3d34a694f9b70ac0c905898eb94f2b5a147f506c0750b1e02517f4039224",
+      "spec": true
     },
     {
       "id": "hyperliquid",
@@ -2907,12 +2928,12 @@
       "icon": "hyperliquid",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 2,
+      "hash": "fab8c7f762aacca5e4a29a9b352d9870331ec3873f96607ff271df4ae2450a9d",
+      "spec": true
     },
     {
       "id": "imagekit",
@@ -2936,12 +2957,12 @@
       "icon": "insightly",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 2,
+      "hash": "ed0a972e90b7489ceda5fc7bb5da8cbef0a88e052b50dec0dd1a15768378033e",
+      "spec": true
     },
     {
       "id": "instantly",
@@ -2950,12 +2971,12 @@
       "icon": "instantly",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 7,
+      "hash": "99a2e597af20352d7701403576c18d309522f133fc8c928a2bfcb5726eca257c",
+      "spec": true
     },
     {
       "id": "intercom",
@@ -2979,12 +3000,13 @@
       "icon": "invoiceninja",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 22,
+      "hash": "ae8d48ad732387b02e10c077bc43bf727cf34bcfb488e8600fc723301d12d779",
+      "spec": true
     },
     {
       "id": "ipinfo",
@@ -2993,12 +3015,12 @@
       "icon": "ipinfo",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "9e0522c484641262ef9e9cc1454bd0f3f17ab9cea9bc2145341e09dc70da116d",
+      "spec": true
     },
     {
       "id": "iterable",
@@ -3007,12 +3029,12 @@
       "icon": "iterable",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 21,
+      "hash": "143ddcc48cf2c6495d914bb80555dcf898e4c724cec048a829ec0749ad3b2f0f",
+      "spec": true
     },
     {
       "id": "jenkins",
@@ -3036,12 +3058,12 @@
       "icon": "jina",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "42cc6437f1f16f9722de541f5663dcbb310e8a64f76a55013125c7ee588e8ec8",
+      "spec": true
     },
     {
       "id": "jira",
@@ -3080,12 +3102,12 @@
       "icon": "jupiter",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 4,
+      "hash": "00b4eae9405017fd49b860b82a5bfd5c3ec346cff2dcb15823450d8e94759c9e",
+      "spec": true
     },
     {
       "id": "keap",
@@ -3094,12 +3116,12 @@
       "icon": "keap",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "bb87cdf5256cdadc03ecf770ebaa166f88de1c2998b7020b6ac0a59c46f67230",
+      "spec": true
     },
     {
       "id": "klaviyo",
@@ -3108,12 +3130,12 @@
       "icon": "klaviyo",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 22,
+      "hash": "150b0270d69d86589c141e56472cb264bac0e69f71e33e2210a71c7e5b890c82",
+      "spec": true
     },
     {
       "id": "knock",
@@ -3122,12 +3144,12 @@
       "icon": "knock",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "a32123c1e07bbc256b7b676a69b9254b73ddde6c3c2e301ac297edbd87b8f6c6",
+      "spec": true
     },
     {
       "id": "kobotoolbox",
@@ -3166,12 +3188,12 @@
       "icon": "kraken",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "160dc360e4a13a6a636824c49ba9eb29f03bf66ebaacbc42d2ed5857e482baed",
+      "spec": true
     },
     {
       "id": "krakenfutures",
@@ -3180,12 +3202,12 @@
       "icon": "krakenfutures",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "f11393b278b69eecc0e313d60d1cfedadb3afeff9924c2eaeb06d66dc5829139",
+      "spec": true
     },
     {
       "id": "kucoin",
@@ -3194,12 +3216,12 @@
       "icon": "kucoin",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "f672fe772faa0833b159bac7bf70ffb27956b1e5550653a3d8076101b5d6c82c",
+      "spec": true
     },
     {
       "id": "kustomer",
@@ -3208,12 +3230,12 @@
       "icon": "kustomer",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "745f32426f82d9111f11d46be27564206591231dcc5ba7297127f61b08294a9e",
+      "spec": true
     },
     {
       "id": "lark",
@@ -3237,12 +3259,12 @@
       "icon": "launchdarkly",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "a2029d99a02b420780c87d77256bc4322a24c700ab5589741c4fc19f5b5c5b14",
+      "spec": true
     },
     {
       "id": "lemlist",
@@ -3251,12 +3273,12 @@
       "icon": "lemlist",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "7c7b969a2462ce90bcc38ff838a61547204ceafcb073d211abdc30dcdba3e40d",
+      "spec": true
     },
     {
       "id": "lemonsqueezy",
@@ -3265,12 +3287,12 @@
       "icon": "lemonsqueezy",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "b0766467f67a07d26c73924d6610bc57b712e8a8f4c3ca17dfe913a1a962b940",
+      "spec": true
     },
     {
       "id": "line",
@@ -3324,12 +3346,12 @@
       "icon": "linode",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "ead195f70a1d372be85a0f40803d3afe33829bcffe42bbf245d0b6dbc382ccad",
+      "spec": true
     },
     {
       "id": "liveagent",
@@ -3338,12 +3360,12 @@
       "icon": "liveagent",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "14ff98dbf988e53fe7c62cffcbf1f8724f08d90f917c5d3babad5144e6848b60",
+      "spec": true
     },
     {
       "id": "loops",
@@ -3352,12 +3374,12 @@
       "icon": "loops",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "c95af719612671f208ad306445cab9a1a16ac27f26ec53bc4120ca87838bc5b5",
+      "spec": true
     },
     {
       "id": "magento",
@@ -3366,12 +3388,13 @@
       "icon": "magento",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 20,
+      "hash": "aeb0aa8111f8ad433626428672f0ae6faf6731cdc3010bff92b8e2b4b804c665",
+      "spec": true
     },
     {
       "id": "mailchimp",
@@ -3395,12 +3418,12 @@
       "icon": "mailerlite",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 20,
+      "hash": "ced8f859446ccfbbe94c196e7ed9e1a2394788985740a3663a60fc23ff0d0797",
+      "spec": true
     },
     {
       "id": "mailersend",
@@ -3409,12 +3432,12 @@
       "icon": "mailersend",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 28,
+      "hash": "31187b1e638914dd31246996b0cfbedf8dd19f9d198e5ab746ea8e4c4af6b29f",
+      "spec": true
     },
     {
       "id": "mailgun",
@@ -3423,12 +3446,12 @@
       "icon": "mailgun",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "0dc20cd6d86072c57b1f3e0c33abe563951b4a2007c2c90e40549877bc924363",
+      "spec": true
     },
     {
       "id": "mailjet",
@@ -3437,12 +3460,12 @@
       "icon": "mailjet",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "408931ec7a700d92d3a6651c997f9a27520f917de7d47e23e1839c2dc1908df9",
+      "spec": true
     },
     {
       "id": "mandrill",
@@ -3481,12 +3504,12 @@
       "icon": "mastodon",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "99bfb6d4c557d4f09998f824a38fcc07104cbee17496132175aaab6cfe03f43f",
+      "spec": true
     },
     {
       "id": "matomo",
@@ -3495,12 +3518,12 @@
       "icon": "matomo",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "0de6e57717119b2f574a20f3129d683f05fff692a2148065e29c4f237c7454aa",
+      "spec": true
     },
     {
       "id": "matrix",
@@ -3524,12 +3547,13 @@
       "icon": "mattermost",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 7,
+      "hash": "179e1308109a852de4857f3015fdaed3e37110493f9566ddf8ed6ae23ffa120f",
+      "spec": true
     },
     {
       "id": "mautic",
@@ -3553,12 +3577,12 @@
       "icon": "medium",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "c35bb565081f0ccdaba313dd6372c452af51910f9f9a0be9fc1c23f9bfc8fc93",
+      "spec": true
     },
     {
       "id": "medusa",
@@ -3567,12 +3591,13 @@
       "icon": "medusa",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 8,
+      "hash": "eeb427f3690af8fba3b619b8d1e4d2b18c98ab23c163bf9d72ad55ea78aa2a6f",
+      "spec": true
     },
     {
       "id": "meilisearch",
@@ -3596,12 +3621,12 @@
       "icon": "mem0",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 15,
+      "hash": "91f731629042a6b0fed94283f4ef24fc5f45402f4d05603157da0575611ca355",
+      "spec": true
     },
     {
       "id": "messagebird",
@@ -3610,12 +3635,12 @@
       "icon": "messagebird",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 4,
+      "hash": "57b45d2a587660ced3cef2a71af431edf1ef828c1f3caa9a682f2869a08383a3",
+      "spec": true
     },
     {
       "id": "messari",
@@ -3624,12 +3649,12 @@
       "icon": "messari",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "81abbd2873a112876a674451529caf7eb4791012372974aa4d0c6e0436982ff5",
+      "spec": true
     },
     {
       "id": "metabase",
@@ -3818,12 +3843,12 @@
       "icon": "mindee",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 14,
+      "hash": "5b1fa3c595ab5aa1c2f006ce87be056e4406acb7d1cf45b50580ded25f4f9a8a",
+      "spec": true
     },
     {
       "id": "miro",
@@ -3832,12 +3857,12 @@
       "icon": "miro",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "08e43aceeb960dcc7fa8add47c8c949a30d81e555976ba1c71771ac99444be0a",
+      "spec": true
     },
     {
       "id": "misp",
@@ -3846,12 +3871,13 @@
       "icon": "misp",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 15,
+      "hash": "488e39925d7ada0ecc4f522ab57d96b3e76707b9cb379df0c93fd14ff6fd6332",
+      "spec": true
     },
     {
       "id": "mistral",
@@ -3860,12 +3886,12 @@
       "icon": "mistral",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "b9109c63e013ad7b684926ef226e1501757184aeac148a746e97e0569f85944b",
+      "spec": true
     },
     {
       "id": "mixpanel",
@@ -3874,12 +3900,12 @@
       "icon": "mixpanel",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "61f5de88194280b7de4aedb32526e453a9be4425ce29767907c3624366717b50",
+      "spec": true
     },
     {
       "id": "mollie",
@@ -3888,12 +3914,12 @@
       "icon": "mollie",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "859a397cbcdc40df7aac364c7d18bda16c5333e81531439891be0e4273dc0494",
+      "spec": true
     },
     {
       "id": "monday",
@@ -3917,12 +3943,13 @@
       "icon": "monicacrm",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 14,
+      "hash": "3e2dbd783b1e84e7a484087924c9402787b3d9f13c490bb584bd2b67ab392237",
+      "spec": true
     },
     {
       "id": "moralis",
@@ -3931,12 +3958,12 @@
       "icon": "moralis",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "db3273b51132369f5e7b04c447e91eb27c5ef9d46415b02905ce1ea1479ba1d4",
+      "spec": true
     },
     {
       "id": "msg91",
@@ -3945,12 +3972,12 @@
       "icon": "msg91",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 16,
+      "hash": "41945d161fb72446709ffc2d1ffff6c8126a90fcffb6bdbc8acda1199919d7f3",
+      "spec": true
     },
     {
       "id": "nasa",
@@ -3959,12 +3986,12 @@
       "icon": "nasa",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 10,
+      "hash": "0622c0589b9b6b2205a412481d2168565332cc1247203074c549ba00949104d8",
+      "spec": true
     },
     {
       "id": "neon",
@@ -3973,12 +4000,12 @@
       "icon": "neon",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "80d825f0a026e8b59f1675e60cd41e84b8816450ccd7e57fc3ec02394f595e7b",
+      "spec": true
     },
     {
       "id": "netlify",
@@ -3987,12 +4014,12 @@
       "icon": "netlify",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "efe63f2f0d3ca803beb99ca66e988c2ac2bdf210e81c2f4efdf14371081a9f25",
+      "spec": true
     },
     {
       "id": "newrelic",
@@ -4001,12 +4028,12 @@
       "icon": "newrelic",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "d13d762384689628f7e30b7338833229655f82e4d3a48eaaebc80d461845b494",
+      "spec": true
     },
     {
       "id": "newsapi",
@@ -4015,12 +4042,12 @@
       "icon": "newsapi",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 3,
+      "hash": "9982acd14548c07a8cc52e62c391e7f6476bda966338dca513b3f9c940f2af2a",
+      "spec": true
     },
     {
       "id": "nextcloud",
@@ -4044,12 +4071,12 @@
       "icon": "ngrok",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "c616930e12b3f004d65755e5c38a75198e036a9368cd0c39db70074097da22a2",
+      "spec": true
     },
     {
       "id": "nocodb",
@@ -4088,12 +4115,12 @@
       "icon": "novu",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "59a1e390539a2c6f05ce0b03130db512807a50d1b376684ccfa632ea58e8eb52",
+      "spec": true
     },
     {
       "id": "npm",
@@ -4132,12 +4159,13 @@
       "icon": "okta",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 19,
+      "hash": "b4a9eb481c3fb19eea0d34b0c3253e04cee09fbfa45c560916741dd1c9a8d7de",
+      "spec": true
     },
     {
       "id": "onesignal",
@@ -4146,12 +4174,12 @@
       "icon": "onesignal",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "fe9ce4600eaf39bda07d5afa115c257c2dde63cfb2ce8d8bf761b50919586354",
+      "spec": true
     },
     {
       "id": "onfleet",
@@ -4160,12 +4188,12 @@
       "icon": "onfleet",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 18,
+      "hash": "a2c04636c96360984aacf5e20afe7e4b4222078459c5cdf6d6f587845d3b9ceb",
+      "spec": true
     },
     {
       "id": "openai",
@@ -4174,12 +4202,12 @@
       "icon": "openai",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 28,
+      "hash": "de6f6d14099c467e00122139f1c55d497f7055ca9a83b1f9fe1021c1eb8eb7a0",
+      "spec": true
     },
     {
       "id": "openpix",
@@ -4188,12 +4216,12 @@
       "icon": "openpix",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 16,
+      "hash": "1690cec81e5eea466b1b9e9ceadb01111f3f4e025f40684f952ea3874ad4ff97",
+      "spec": true
     },
     {
       "id": "openrouter",
@@ -4202,12 +4230,12 @@
       "icon": "openrouter",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "c9030b82409f05a5609f790b14e6fab60fce4c55b3e5135377f29e4eef491bd2",
+      "spec": true
     },
     {
       "id": "openweather",
@@ -4231,12 +4259,12 @@
       "icon": "opsgenie",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "18bd35f8ef465d60602df8b90f87be5630f77885a769b1aa2dc2e88537c9cd67",
+      "spec": true
     },
     {
       "id": "orca",
@@ -4245,12 +4273,12 @@
       "icon": "orca",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "74c92f83be5337e004608451562b43f53e1eefc991e5ff74868cb9e0b7cb7105",
+      "spec": true
     },
     {
       "id": "oura",
@@ -4259,12 +4287,12 @@
       "icon": "oura",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 18,
+      "hash": "09271dfd13fe2e545ae3fd47bcfe29aabc0bacf8165b2c1bfef60c65d3f24ed4",
+      "spec": true
     },
     {
       "id": "paddle",
@@ -4273,12 +4301,12 @@
       "icon": "paddle",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 26,
+      "hash": "d6bc156d897e18fcff908285c19ee7e307c6419e6e85a9ddd0d3a9830af34718",
+      "spec": true
     },
     {
       "id": "pagerduty",
@@ -4302,12 +4330,12 @@
       "icon": "paraswap",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 4,
+      "hash": "de85bc6ea72e671247d61e78fa6cd6116d0d170dcb98aadfbd121ee9f64c4f7d",
+      "spec": true
     },
     {
       "id": "paypal",
@@ -4316,12 +4344,12 @@
       "icon": "paypal",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 20,
+      "hash": "f7b59f7f12a66f2d70b1876818489012c913290f28e91f362a6b22176e8df9f8",
+      "spec": true
     },
     {
       "id": "paystack",
@@ -4330,12 +4358,12 @@
       "icon": "paystack",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "2523e2598e1950ed0a8db2247ab7c22ae2bfafb06b89a79a1f503dd5e9cf1696",
+      "spec": true
     },
     {
       "id": "perplexity",
@@ -4344,12 +4372,12 @@
       "icon": "perplexity",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "437da8870e4910a9ec50b75c4fa4294e8209230375b7b4c969d8b418a73a9239",
+      "spec": true
     },
     {
       "id": "phantombuster",
@@ -4358,12 +4386,12 @@
       "icon": "phantombuster",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 17,
+      "hash": "7934f7fb3510a3c3134cf6a2cb8e340e2f7bcde659c1efb51a67d4b5cafb30d6",
+      "spec": true
     },
     {
       "id": "philipshue",
@@ -4372,12 +4400,12 @@
       "icon": "philipshue",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 16,
+      "hash": "bb2b6502b6d5376b2cda7dcf831f7131660ffcbde242d6484b0fb644f720ea29",
+      "spec": true
     },
     {
       "id": "pinecone",
@@ -4386,12 +4414,12 @@
       "icon": "pinecone",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "df5a2d6877f9293526fb03010433e98dca8003653721f306ee6527d0c787b78d",
+      "spec": true
     },
     {
       "id": "pipedrive",
@@ -4415,12 +4443,12 @@
       "icon": "plaid",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "3c09e8535d8643a8025ebd45e6ec447447193ef42eeb0732d3db8ffb818fd91d",
+      "spec": true
     },
     {
       "id": "planetscale",
@@ -4429,12 +4457,12 @@
       "icon": "planetscale",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "252e75e73b7f32e0d6ae00b2582b3ef7a86fc076e5ebc86ed3da276d3a7c09c2",
+      "spec": true
     },
     {
       "id": "plausible",
@@ -4443,12 +4471,12 @@
       "icon": "plausible",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "9d2fad330638ce15d9a796841c4adee5e3859703253df5c23a2fac8778e36ecc",
+      "spec": true
     },
     {
       "id": "plivo",
@@ -4457,12 +4485,12 @@
       "icon": "plivo",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 3,
+      "hash": "c4c4caf8b77b14c05ae3826c155b89b9b951f3a9c59cfe174a75b6ff600b121e",
+      "spec": true
     },
     {
       "id": "pocketbase",
@@ -4471,12 +4499,13 @@
       "icon": "pocketbase",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 16,
+      "hash": "99932bab6d87287c4a2c81863cdd86b24a8fcd611804cb99a2ddffae85209671",
+      "spec": true
     },
     {
       "id": "poloniex",
@@ -4485,12 +4514,12 @@
       "icon": "poloniex",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "787199adb46b288f1c05c90f320dac7b54ea6a7fb7b4c843cbb19135b48aa6bb",
+      "spec": true
     },
     {
       "id": "polygonio",
@@ -4499,12 +4528,12 @@
       "icon": "polygonio",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 6,
+      "hash": "43325524e12300d517736a92842a9cfcb40d426234f5d2a7fb3bd8e3bf2b0bd7",
+      "spec": true
     },
     {
       "id": "posthog",
@@ -4513,12 +4542,12 @@
       "icon": "posthog",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "856ab70f5cddce823ec6fbae552989c5822d7d20123d606839e018a1f8d0f993",
+      "spec": true
     },
     {
       "id": "postmark",
@@ -4527,12 +4556,12 @@
       "icon": "postmark",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "db1fecad469c0cdd129766e3c05fb6b4e361513b2c9436f5733a1b92d792506a",
+      "spec": true
     },
     {
       "id": "printful",
@@ -4541,12 +4570,12 @@
       "icon": "printful",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "19064c8775cd34c6a5d7e2a8009f56f4e3d6a338eabbbaa0c2e13e2c7224d508",
+      "spec": true
     },
     {
       "id": "printify",
@@ -4555,12 +4584,12 @@
       "icon": "printify",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "a6d03ff3b21e27ef4346484395237a1a6f41b150df33c928f7a0812bf93e50f9",
+      "spec": true
     },
     {
       "id": "profitwell",
@@ -4584,12 +4613,12 @@
       "icon": "pubnub",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 7,
+      "hash": "abb49f62fe1ae5b77b3e9803a528873f0a359c60488e482969450f059ba963d3",
+      "spec": true
     },
     {
       "id": "pushbullet",
@@ -4613,12 +4642,12 @@
       "icon": "pushcut",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 10,
+      "hash": "a7a7073f8e21584ad58b568d937587a22291aee133c2a27ae2876453fe92bbf3",
+      "spec": true
     },
     {
       "id": "pusher",
@@ -4627,12 +4656,12 @@
       "icon": "pusher",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 5,
+      "hash": "3fd18a38ebe2b06a55432fcf590df00f5081b5a7e5329d7257bd4aa28573ae03",
+      "spec": true
     },
     {
       "id": "pushover",
@@ -4641,12 +4670,12 @@
       "icon": "pushover",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 16,
+      "hash": "6ec5d381ab398cbe83002c1800119cb9539b2e27c41a502df8229e2864f4b457",
+      "spec": true
     },
     {
       "id": "qdrant",
@@ -4655,12 +4684,13 @@
       "icon": "qdrant",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 8,
+      "hash": "f459f39c913d8b2deb4296a461e0fe07e5384187352e9d820c4775bd19cda945",
+      "spec": true
     },
     {
       "id": "quickbooks",
@@ -4669,12 +4699,12 @@
       "icon": "quickbooks",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "5609b781bf10649635e17b36a768589be081e24607587dfe7da7eb84e06a3a17",
+      "spec": true
     },
     {
       "id": "quickchart",
@@ -4683,12 +4713,12 @@
       "icon": "quickchart",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 9,
+      "hash": "ba825480bf26bb2423ce1b57ff83e35cd8b8e80ea6a5faf08195653cf08d2a0a",
+      "spec": true
     },
     {
       "id": "quicknode",
@@ -4697,12 +4727,12 @@
       "icon": "quicknode",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "d245c765954043bebcf8f334de68ee1371a0632291f809dc2b67351bacac13cb",
+      "spec": true
     },
     {
       "id": "raindrop",
@@ -4726,12 +4756,12 @@
       "icon": "ramp",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "1af02a87b63b8039d9755f0f05bcbe7414f179f01802f739f53357d0ba3f6b64",
+      "spec": true
     },
     {
       "id": "raydium",
@@ -4740,12 +4770,12 @@
       "icon": "raydium",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "46edfa83d5653dca375644ca23921eee7a8b48ebb02c882ecbda7e9118205b22",
+      "spec": true
     },
     {
       "id": "razorpay",
@@ -4754,12 +4784,12 @@
       "icon": "razorpay",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "ceceb43a42a0997c7941b3e748f210421d7008098d8dddbe5cf80672dd7814c7",
+      "spec": true
     },
     {
       "id": "rdstation",
@@ -4783,12 +4813,12 @@
       "icon": "recurly",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "dd2a02aa202fee230139f319b2372f18bdcaa2e7cfff2a9e00d5c035335ed44e",
+      "spec": true
     },
     {
       "id": "reddit",
@@ -4797,12 +4827,12 @@
       "icon": "reddit",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "ca9f928414117ba217d494c24993ac513429de224068fc5ec6d5036e8bd3fc27",
+      "spec": true
     },
     {
       "id": "render",
@@ -4811,12 +4841,12 @@
       "icon": "render",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "53ae78cd89c9f5a50becb9067829f914e06dd4e816888fb281194cb496c2a777",
+      "spec": true
     },
     {
       "id": "replicate",
@@ -4825,12 +4855,12 @@
       "icon": "replicate",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "a3e5f0fed37d5c9a7585383594c5923d78fdeaea6b005436b0449878209408ab",
+      "spec": true
     },
     {
       "id": "resend",
@@ -4839,12 +4869,12 @@
       "icon": "resend",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 28,
+      "hash": "b6e4dadd78484077117d0708a36022a02772719ae19c93c175bba24fd2068b9c",
+      "spec": true
     },
     {
       "id": "rocketchat",
@@ -4868,12 +4898,12 @@
       "icon": "rollbar",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "a49913b07e543fc15d94aab4773ce959726b2c7a006e5d2a3d61549b9eae55e5",
+      "spec": true
     },
     {
       "id": "rundeck",
@@ -4897,12 +4927,12 @@
       "icon": "salesflare",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "e01ae73bcf51415dd692f06b50855f75e7c5deaf72c10969bd83b4b11a5c517d",
+      "spec": true
     },
     {
       "id": "salesforce",
@@ -4941,12 +4971,13 @@
       "icon": "santiment",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 8,
+      "hash": "d5f0ba67e5363084db16c6a8d80e2bc44a3e226b81f77a4bad86030297771847",
+      "spec": true
     },
     {
       "id": "savvycal",
@@ -4955,12 +4986,12 @@
       "icon": "savvycal",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "809a7630801e2f28428523f0a937469321c7f568e6460c0dd8c6215a82aacbee",
+      "spec": true
     },
     {
       "id": "scrapingbee",
@@ -4969,12 +5000,12 @@
       "icon": "scrapingbee",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 3,
+      "hash": "939c68c76f04d654aa67e8c2a6ab584b1a81f7a768c7b2d8bfe98cb378691bca",
+      "spec": true
     },
     {
       "id": "seatable",
@@ -4998,12 +5029,12 @@
       "icon": "securityscorecard",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 18,
+      "hash": "507b660c04f6b1cfed86d79b4dde53356b62dca7b32cf22c752be6557700715e",
+      "spec": true
     },
     {
       "id": "segment",
@@ -5012,12 +5043,12 @@
       "icon": "segment",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "442814e2c89e6844a12a9539f3fbb4e88ede2efbf0ce2cb98dad706402e071fd",
+      "spec": true
     },
     {
       "id": "semrush",
@@ -5026,12 +5057,12 @@
       "icon": "semrush",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 5,
+      "hash": "c1a57809c9eadf930f47740f9a8ad513e2627de76cc5a94699e4097f98a5043b",
+      "spec": true
     },
     {
       "id": "sendbird",
@@ -5040,12 +5071,12 @@
       "icon": "sendbird",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "52927ee80c063f73098b56dc9ab7d80eeba3063c0af6b4b75feb35c8d1684429",
+      "spec": true
     },
     {
       "id": "sendgrid",
@@ -5069,12 +5100,12 @@
       "icon": "sendpulse",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "97cdebdef22c4b48dae3f70d37c728deaf7b20043096bff07d4b59f8170e2e06",
+      "spec": true
     },
     {
       "id": "sendy",
@@ -5098,12 +5129,12 @@
       "icon": "sentry",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 22,
+      "hash": "f6cf18ff7ac172181d6f077c2f838ba6add3cbf1fcd2ab665c69ab1714be711f",
+      "spec": true
     },
     {
       "id": "serper",
@@ -5112,12 +5143,12 @@
       "icon": "serper",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 7,
+      "hash": "412bcde2f55cba3c953e4739ab977624a181b5a0bd074021d30681842c90ed30",
+      "spec": true
     },
     {
       "id": "servicenow",
@@ -5156,12 +5187,12 @@
       "icon": "shortcut",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "4e81b7b1b96d747987fef094b8c0acc582580328ae94c540557658b3db6347eb",
+      "spec": true
     },
     {
       "id": "signl4",
@@ -5170,12 +5201,12 @@
       "icon": "signl4",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 12,
+      "hash": "c214e57361560a0bcf0446398a99d2c6b884ceffa33258b06f803d18f4e5eb21",
+      "spec": true
     },
     {
       "id": "sinch",
@@ -5184,12 +5215,12 @@
       "icon": "sinch",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "683ae46570293423af2f70c42dc5fb9ab61fa44c5424fd82b2e58c5956074625",
+      "spec": true
     },
     {
       "id": "slack",
@@ -5213,12 +5244,12 @@
       "icon": "smartsheet",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "461a746b0df42e010a271426532c4344f14323556ad1770574425db8238e9351",
+      "spec": true
     },
     {
       "id": "smtp2go",
@@ -5227,12 +5258,12 @@
       "icon": "smtp2go",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "ebfb0603683aaa90a51e25a30e15319918658fb08ee479dc0de0348779dfd02d",
+      "spec": true
     },
     {
       "id": "snov",
@@ -5241,12 +5272,12 @@
       "icon": "snov",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "50d505abd105bbcd3fee7f2097f3dc14d372bfbf663ea297a74d6dd251e1f266",
+      "spec": true
     },
     {
       "id": "snyk",
@@ -5255,12 +5286,12 @@
       "icon": "snyk",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "79a56bc5608cd7a111fbdf36ddfb2980790fce4619200c53de73c40649a7056a",
+      "spec": true
     },
     {
       "id": "sparkpost",
@@ -5269,12 +5300,12 @@
       "icon": "sparkpost",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "02a5ddb442e3c9f9caed6b0383f0e16fc1168646be79f12e676a1df68948a9b5",
+      "spec": true
     },
     {
       "id": "splunk",
@@ -5298,12 +5329,12 @@
       "icon": "spotify",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "dcf9f038375a5ebfcf433dc86a27216aedef76250189cad600ed81bf24dd3580",
+      "spec": true
     },
     {
       "id": "square",
@@ -5312,12 +5343,12 @@
       "icon": "square",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 21,
+      "hash": "42a66f5114b56c05ce8e865a9e0e4b5687e2d5a6c29dd79367930b5425dabc41",
+      "spec": true
     },
     {
       "id": "stability",
@@ -5326,12 +5357,12 @@
       "icon": "stability",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 7,
+      "hash": "e54a2cef085b31fd37464fe666dcb9efa7551d0f757a7847fa40acb058ed1003",
+      "spec": true
     },
     {
       "id": "stackby",
@@ -5355,12 +5386,12 @@
       "icon": "storyblok",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 18,
+      "hash": "5409138c04f2747bef6bc45388b65a8118df661aa00b0746fe36fb483ce052bb",
+      "spec": true
     },
     {
       "id": "strapi",
@@ -5385,12 +5416,12 @@
       "icon": "strava",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 22,
+      "hash": "79df682c036382803cbf1a34b5e8dab91ec088cf2a1b724cbf7b5349e2096b81",
+      "spec": true
     },
     {
       "id": "stripe",
@@ -5414,12 +5445,12 @@
       "icon": "supabase",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "ff582278f356fc8e377a1518db37220da5e7ba2086b448051126cdda43f7e7a8",
+      "spec": true
     },
     {
       "id": "surveymonkey",
@@ -5473,12 +5504,12 @@
       "icon": "tally",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 15,
+      "hash": "f333ba7f88d58ad2ed031540fd30280a549c4d4d6aed40c41b9d643dc1587908",
+      "spec": true
     },
     {
       "id": "tapfiliate",
@@ -5487,12 +5518,12 @@
       "icon": "tapfiliate",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 20,
+      "hash": "85f5bce42b802b7eef699eb9a3631c513a3f36a7f5d2884432a13ea7e951a8a3",
+      "spec": true
     },
     {
       "id": "tatum",
@@ -5501,12 +5532,12 @@
       "icon": "tatum",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "ddb7cece7abb730c77c50b63f7c5df67ed138d5c466fe4d837d2afbea38eccef",
+      "spec": true
     },
     {
       "id": "teamwork",
@@ -5515,12 +5546,12 @@
       "icon": "teamwork",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "fed2780d9c73bb9e560f53330dd7cb197db0c88dcc9ddc93a52ed43069ee79b9",
+      "spec": true
     },
     {
       "id": "telegram",
@@ -5529,12 +5560,13 @@
       "icon": "telegram",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 23,
+      "hash": "40ba3d8efe2fb3b5794c128e697a556b9e62923dc3116d2e4261ba71228e4ab1",
+      "spec": true
     },
     {
       "id": "telnyx",
@@ -5543,12 +5575,12 @@
       "icon": "telnyx",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "bc7bd41fc413d12247ffa6ea4d2f834158421b9fc43f1dfb488214e0374e3197",
+      "spec": true
     },
     {
       "id": "thehive",
@@ -5557,12 +5589,13 @@
       "icon": "thehive",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 14,
+      "hash": "298be39905c20882f6e7a9e8d71f5af04fb051ee7abfa7abd66fab0d0c24427c",
+      "spec": true
     },
     {
       "id": "todoist",
@@ -5586,12 +5619,12 @@
       "icon": "togetherai",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "7dc937504111d3774ffeaee97f0cbcc02687dada27aa8c8427c03cf75e281e98",
+      "spec": true
     },
     {
       "id": "toggl",
@@ -5600,12 +5633,12 @@
       "icon": "toggl",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "6d3736bc727aca1f907043dfb6d0642415e4aee1647aff68ddd0b01b9347dbb2",
+      "spec": true
     },
     {
       "id": "travisci",
@@ -5629,12 +5662,12 @@
       "icon": "trello",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 20,
+      "hash": "cf148c10e9b85ff86b7529c9907a25fca25013afe7e660d3eb8e24672dd7dfbb",
+      "spec": true
     },
     {
       "id": "twilio",
@@ -5688,12 +5721,12 @@
       "icon": "typebot",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 16,
+      "hash": "dc60794317205e14a3ac8b13f304ae2007b09039f625dc7f9d92990d4ac1a9cd",
+      "spec": true
     },
     {
       "id": "typeform",
@@ -5717,12 +5750,13 @@
       "icon": "typesense",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 19,
+      "hash": "0220321ae25869cf951129c9802c6af3f3428be0ac31c9acf5276668eea4383c",
+      "spec": true
     },
     {
       "id": "uniswap",
@@ -5731,12 +5765,12 @@
       "icon": "uniswap",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 3,
+      "hash": "4cc005e58170ac976a2a7ae5d48bf329108cdbe8415904075ec21c19619ba392",
+      "spec": true
     },
     {
       "id": "unleashed",
@@ -5760,12 +5794,12 @@
       "icon": "unsplash",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "7234cfa6a0b593f159cf00f7c37aca9380eaa8f0864cb00ae9d21d2c2e127f6d",
+      "spec": true
     },
     {
       "id": "upbit",
@@ -5774,12 +5808,13 @@
       "icon": "upbit",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
-      "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "scope": "verified",
+      "featured": true,
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 8,
+      "hash": "e8b599a27e7b3161ab42e2aef41a4b4fc1a31cc541a980e94b94bef25658fd6e",
+      "spec": true
     },
     {
       "id": "uplead",
@@ -5788,12 +5823,12 @@
       "icon": "uplead",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 17,
+      "hash": "64f7aba15e5aa12763b8b1671c1576e66922a3bc35989ca344a556449be28716",
+      "spec": true
     },
     {
       "id": "upstash",
@@ -5802,12 +5837,12 @@
       "icon": "upstash",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "df4904c93b1c90c265bfe7f0fee4f41e863a9d4422c25613f41819abea0e050d",
+      "spec": true
     },
     {
       "id": "uptimerobot",
@@ -5816,12 +5851,12 @@
       "icon": "uptimerobot",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 13,
+      "hash": "22cea43487308c4f7bd2d2dd429e5ecdb9d01830cf33b32b2b02cf3bf6a60a87",
+      "spec": true
     },
     {
       "id": "urlscanio",
@@ -5830,12 +5865,12 @@
       "icon": "urlscanio",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 4,
+      "hash": "29b013bfedce00264eff6fbe25a6d7951a8640a376dcf9aee49a2fb2fb9805a8",
+      "spec": true
     },
     {
       "id": "vercel",
@@ -5844,12 +5879,12 @@
       "icon": "vercel",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 30,
+      "hash": "8c840655c510974bb97f2feb075be5abcbf8aaf07e17d11643c761dc3dbf4c5e",
+      "spec": true
     },
     {
       "id": "vero",
@@ -5873,12 +5908,12 @@
       "icon": "vimeo",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "b6c436c32a9db7b6d85a781ad4642af1f7272fb935dcdc7295250a12f71e3bd5",
+      "spec": true
     },
     {
       "id": "vonage",
@@ -5887,12 +5922,12 @@
       "icon": "vonage",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 5,
+      "hash": "c5b07fb9b65e141becbe267b81347eacd1428985d578ecfedf8aeeb7392262f4",
+      "spec": true
     },
     {
       "id": "voyageai",
@@ -5901,12 +5936,12 @@
       "icon": "voyageai",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 3,
+      "hash": "662be676a0b80c6314f74f58f55f85bb0704e1c45ea70df0b5e8a7dbf9a2a891",
+      "spec": true
     },
     {
       "id": "vultr",
@@ -5915,12 +5950,12 @@
       "icon": "vultr",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "b2168bbe2548f1f7ba5a830f803758f54ae146f1abee3a6f041ef27de5cf79cd",
+      "spec": true
     },
     {
       "id": "weaviate",
@@ -5929,12 +5964,12 @@
       "icon": "weaviate",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 6,
+      "hash": "9f728ab6639d8172a45411233d770c23626e61a37cbdb37e695928532461e4fe",
+      "spec": true
     },
     {
       "id": "webex",
@@ -5943,12 +5978,12 @@
       "icon": "webex",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "b5fe69ddf5d080265470580af6202916b437a8389a16ae111e107b04cac92496",
+      "spec": true
     },
     {
       "id": "webflow",
@@ -6002,12 +6037,12 @@
       "icon": "whitebit",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "fd25c401bf53c10f4ebbfda7c0359f1857a5d920f61434d7e40e2b491f75a4a8",
+      "spec": true
     },
     {
       "id": "wise",
@@ -6016,12 +6051,12 @@
       "icon": "wise",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "22a39122d2cb03a958111b3b3c5946b803ae1960477159d9412ef701246908b9",
+      "spec": true
     },
     {
       "id": "wolframalpha",
@@ -6030,12 +6065,12 @@
       "icon": "wolframalpha",
       "aliases": [],
       "needsConnection": false,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 1,
+      "hash": "913bb3b78311195074fd984cea1993845b626230e3b7e942be7e57c6a20314d1",
+      "spec": true
     },
     {
       "id": "woocommerce",
@@ -6044,12 +6079,12 @@
       "icon": "woocommerce",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "480482637cb60f2451a3bca82e672f76dacaa3f33ef9c4e8793872831aba8559",
+      "spec": true
     },
     {
       "id": "wordpress",
@@ -6088,12 +6123,12 @@
       "icon": "wrike",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "1365aa2308c1efcaa77b22aaebdf9203f2b3765729aeda45b67f49ec60e9f9f0",
+      "spec": true
     },
     {
       "id": "wufoo",
@@ -6117,12 +6152,12 @@
       "icon": "xero",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 9,
+      "hash": "999ea13813a8dfa72b57ce5b89ce593c40acadd8a038c7bfe6d1acbf8d44901c",
+      "spec": true
     },
     {
       "id": "yourls",
@@ -6131,12 +6166,13 @@
       "icon": "yourls",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "needsHost": true,
+      "ops": 9,
+      "hash": "1be63bf3acd22f04cb1b0962831ba39537cbe62a5d4f0f54b92ae89d6d0bb6f4",
+      "spec": true
     },
     {
       "id": "zalo",
@@ -6145,12 +6181,12 @@
       "icon": "zalo",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 21,
+      "hash": "0fc05466462d9b4d87cc8823e0d1c23f39d61455096fcd8e888a787b9ddd01ab",
+      "spec": true
     },
     {
       "id": "zammad",
@@ -6189,12 +6225,12 @@
       "icon": "zohocrm",
       "aliases": [],
       "needsConnection": true,
-      "scope": "stub",
+      "scope": "verified",
       "featured": false,
-      "specSource": null,
-      "ops": 0,
-      "hash": null,
-      "spec": false
+      "specSource": "plugins table export (OperationDescriptors)",
+      "ops": 8,
+      "hash": "b638e1575fb17e0e60993c552cbbc52974faa4db806a858fc2fe3224a3e789e4",
+      "spec": true
     },
     {
       "id": "zoom",

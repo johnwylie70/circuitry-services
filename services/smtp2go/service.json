@@ -1,0 +1,255 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "SMTP2GO",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.smtp2go.com/v3"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "X-Smtp2go-Api-Key": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-Smtp2go-Api-Key"
+      }
+    }
+  },
+  "security": [
+    {
+      "X-Smtp2go-Api-Key": []
+    }
+  ],
+  "paths": {
+    "/suppression/view": {
+      "post": {
+        "operationId": "smtp2go_view_suppressions",
+        "summary": "View suppressions",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Smtp2go-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/suppression/add": {
+      "post": {
+        "operationId": "smtp2go_add_a_suppression",
+        "summary": "Add a suppression",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Smtp2go-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/email/send": {
+      "post": {
+        "operationId": "smtp2go_send_standard_email",
+        "summary": "Send a standard email",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Smtp2go-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/activity/search": {
+      "post": {
+        "operationId": "smtp2go_search_activity",
+        "summary": "Search activity",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Smtp2go-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/template/search": {
+      "post": {
+        "operationId": "smtp2go_search_email_templates",
+        "summary": "View email templates",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Smtp2go-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/email/batch": {
+      "post": {
+        "operationId": "smtp2go_send_email_batch",
+        "summary": "Send a batch of emails",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Smtp2go-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/sms/send": {
+      "post": {
+        "operationId": "smtp2go_send_sms",
+        "summary": "Send SMS",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Smtp2go-Api-Key": []
+          }
+        ]
+      }
+    },
+    "/template/add": {
+      "post": {
+        "operationId": "smtp2go_add_an_email_template",
+        "summary": "Add an email template",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-Smtp2go-Api-Key": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "smtp2go",
+    "label": "SMTP2GO",
+    "category": "Communication",
+    "icon": "smtp2go",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Urlscan Io",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://urlscan.io/api/v1"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "API-Key": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "API-Key"
+      }
+    }
+  },
+  "security": [
+    {
+      "API-Key": []
+    }
+  ],
+  "paths": {
+    "/result/{uuid}": {
+      "get": {
+        "operationId": "urlscanio_getscanresult",
+        "summary": "Get full scan results by UUID",
+        "parameters": [
+          {
+            "name": "uuid",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "API-Key": []
+          }
+        ]
+      }
+    },
+    "/scan": {
+      "post": {
+        "operationId": "urlscanio_submitscan",
+        "summary": "Submit a URL for security scanning",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "API-Key": []
+          }
+        ]
+      }
+    },
+    "/availableCountries": {
+      "get": {
+        "operationId": "urlscanio_listavailablecountries",
+        "summary": "List available scan countries",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "API-Key": []
+          }
+        ]
+      }
+    },
+    "/search": {
+      "get": {
+        "operationId": "urlscanio_searchscans_trigger",
+        "summary": "New Scan Result",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "size",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "API-Key": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "urlscanio",
+    "label": "Urlscan Io",
+    "category": "Developer",
+    "icon": "urlscanio",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

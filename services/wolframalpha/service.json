@@ -1,0 +1,50 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Wolfram Alpha",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://www.wolframalpha.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {}
+  },
+  "security": [],
+  "paths": {
+    "/api/v1/llm-api": {
+      "get": {
+        "operationId": "wolframalpha_getwolframalpharesults",
+        "summary": "Information from Wolfram|Alpha",
+        "parameters": [
+          {
+            "name": "input",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "wolframalpha",
+    "label": "Wolfram Alpha",
+    "category": "Data",
+    "icon": "wolframalpha",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

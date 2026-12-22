@@ -1,0 +1,441 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Mindee",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api-v2.mindee.net"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "Authorization": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "Authorization"
+      }
+    }
+  },
+  "security": [
+    {
+      "Authorization": []
+    }
+  ],
+  "paths": {
+    "/v2/search/models": {
+      "get": {
+        "operationId": "mindee_search_available_models_v2_search_models_get",
+        "summary": "Search for a list of available models",
+        "parameters": [
+          {
+            "name": "name",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "model_type",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "per_page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    },
+    "/v2/products/split/enqueue": {
+      "post": {
+        "operationId": "mindee_enqueue_split_product_inference_v2_products_split_enqueue_post",
+        "summary": "Send a file for a split utility inference.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    },
+    "/v2/products/crop/results/{inference_id}": {
+      "get": {
+        "operationId": "mindee_get_crop_product_result_v2_products_crop_results_inference_id_get",
+        "summary": "Get the result of a completed crop product inference.",
+        "parameters": [
+          {
+            "name": "inference_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    },
+    "/v2/jobs/{job_id}": {
+      "get": {
+        "operationId": "mindee_get_job_status_v2_jobs_job_id_get",
+        "summary": "Get the status of a file's processing.",
+        "parameters": [
+          {
+            "name": "job_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "redirect",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    },
+    "/v2/inferences/enqueue": {
+      "post": {
+        "operationId": "mindee_enqueue_extraction_product_inference_v2_inferences_enqueue_post",
+        "summary": "Send a file for an extraction product inference.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    },
+    "/v2/products/crop/enqueue": {
+      "post": {
+        "operationId": "mindee_enqueue_crop_product_inference_v2_products_crop_enqueue_post",
+        "summary": "Send a file for a crop utility inference.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    },
+    "/v2/products/ocr/results/{inference_id}": {
+      "get": {
+        "operationId": "mindee_get_ocr_product_result_v2_products_ocr_results_inference_id_get",
+        "summary": "Get the result of a completed ocr product inference.",
+        "parameters": [
+          {
+            "name": "inference_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    },
+    "/v2/products/classification/enqueue": {
+      "post": {
+        "operationId": "mindee_enqueue_classification_product_inference_v2_products_classification_enqueue_post",
+        "summary": "Send a file for a classification utility inference.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    },
+    "/v2/products/extraction/results/{inference_id}": {
+      "get": {
+        "operationId": "mindee_get_extraction_product_result_v2_products_extraction_results_inference_id_get",
+        "summary": "Get the result of a completed extraction product inference.",
+        "parameters": [
+          {
+            "name": "inference_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    },
+    "/v2/products/classification/results/{inference_id}": {
+      "get": {
+        "operationId": "mindee_get_classification_product_result_v2_products_classification_results_inference_id_get",
+        "summary": "Get the result of a completed classification product inference.",
+        "parameters": [
+          {
+            "name": "inference_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    },
+    "/v2/products/ocr/enqueue": {
+      "post": {
+        "operationId": "mindee_enqueue_ocr_product_inference_v2_products_ocr_enqueue_post",
+        "summary": "Send a file for an ocr utility inference.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    },
+    "/v2/products/extraction/enqueue": {
+      "post": {
+        "operationId": "mindee_enqueue_extraction_product_inference_v2_products_extraction_enqueue_post",
+        "summary": "Send a file for an extraction product inference.",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    },
+    "/v2/inferences/{inference_id}": {
+      "get": {
+        "operationId": "mindee_get_extraction_product_result_v2_inferences_inference_id_get",
+        "summary": "Get the result of a completed extraction product inference.",
+        "parameters": [
+          {
+            "name": "inference_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    },
+    "/v2/products/split/results/{inference_id}": {
+      "get": {
+        "operationId": "mindee_get_split_product_result_v2_products_split_results_inference_id_get",
+        "summary": "Get the result of a completed split product inference.",
+        "parameters": [
+          {
+            "name": "inference_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "Authorization": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "mindee",
+    "label": "Mindee",
+    "category": "Data",
+    "icon": "mindee",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

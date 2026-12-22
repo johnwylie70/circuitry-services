@@ -1,0 +1,186 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Defillama",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.llama.fi"
+    }
+  ],
+  "components": {
+    "securitySchemes": {}
+  },
+  "security": [],
+  "paths": {
+    "/pools": {
+      "get": {
+        "operationId": "defillama_get_pools",
+        "summary": "Retrieve the latest data for all pools, including enriched inform",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/overview/dexs": {
+      "get": {
+        "operationId": "defillama_get_overview_dexs_trigger",
+        "summary": "New DEX",
+        "parameters": [
+          {
+            "name": "excludeTotalDataChart",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "excludeTotalDataChartBreakdown",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/prices/current/{coins}": {
+      "get": {
+        "operationId": "defillama_get_prices_current_coins",
+        "summary": "Get current prices of tokens by contract address",
+        "parameters": [
+          {
+            "name": "coins",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "searchWidth",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/protocols": {
+      "get": {
+        "operationId": "defillama_get_protocols",
+        "summary": "List all protocols on defillama along with their tvl",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/v2/chains": {
+      "get": {
+        "operationId": "defillama_get_v2_chains",
+        "summary": "Get current TVL of all chains",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/protocol/{protocol}": {
+      "get": {
+        "operationId": "defillama_get_protocol_protocol",
+        "summary": "Get historical TVL of a protocol and breakdowns by token and chai",
+        "parameters": [
+          {
+            "name": "protocol",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/stablecoins": {
+      "get": {
+        "operationId": "defillama_get_stablecoins",
+        "summary": "List all stablecoins along with their circulating amounts",
+        "parameters": [
+          {
+            "name": "includePrices",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/tvl/{protocol}": {
+      "get": {
+        "operationId": "defillama_get_tvl_protocol",
+        "summary": "Simplified endpoint to get current TVL of a protocol",
+        "parameters": [
+          {
+            "name": "protocol",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "defillama",
+    "label": "Defillama",
+    "category": "Crypto",
+    "icon": "defillama",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}

@@ -1,0 +1,676 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Typesense",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://{host}"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "X-TYPESENSE-API-KEY": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-TYPESENSE-API-KEY"
+      }
+    }
+  },
+  "security": [
+    {
+      "X-TYPESENSE-API-KEY": []
+    }
+  ],
+  "paths": {
+    "/collections": {
+      "post": {
+        "operationId": "typesense_createcollection",
+        "summary": "Create a collection",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      },
+      "get": {
+        "operationId": "typesense_listcollections",
+        "summary": "List all collections",
+        "parameters": [
+          {
+            "name": "num_documents",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      }
+    },
+    "/collections/{collection}/documents/{id}": {
+      "patch": {
+        "operationId": "typesense_updatedocument",
+        "summary": "Update a document",
+        "parameters": [
+          {
+            "name": "collection",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      },
+      "get": {
+        "operationId": "typesense_getdocument",
+        "summary": "Get a document by ID",
+        "parameters": [
+          {
+            "name": "collection",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "typesense_deletedocument",
+        "summary": "Delete a document",
+        "parameters": [
+          {
+            "name": "collection",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      }
+    },
+    "/collections/{collection}": {
+      "delete": {
+        "operationId": "typesense_deletecollection",
+        "summary": "Delete a collection",
+        "parameters": [
+          {
+            "name": "collection",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      },
+      "get": {
+        "operationId": "typesense_getcollection",
+        "summary": "Get a collection",
+        "parameters": [
+          {
+            "name": "collection",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      },
+      "patch": {
+        "operationId": "typesense_updatecollection",
+        "summary": "Update a collection schema",
+        "parameters": [
+          {
+            "name": "collection",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      }
+    },
+    "/collections/{collection}/documents/search": {
+      "get": {
+        "operationId": "typesense_searchdocuments",
+        "summary": "Search documents in a collection",
+        "parameters": [
+          {
+            "name": "collection",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "query_by",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "filter_by",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "per_page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "facet_by",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      }
+    },
+    "/collections/{collection}/synonyms": {
+      "get": {
+        "operationId": "typesense_listsynonyms",
+        "summary": "List all synonyms in a collection",
+        "parameters": [
+          {
+            "name": "collection",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      }
+    },
+    "/collections/{collection}/overrides/{id}": {
+      "put": {
+        "operationId": "typesense_upsertoverride",
+        "summary": "Create or update a search override rule",
+        "parameters": [
+          {
+            "name": "collection",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      }
+    },
+    "/aliases/{alias}": {
+      "put": {
+        "operationId": "typesense_upsertalias",
+        "summary": "Create or update an alias",
+        "parameters": [
+          {
+            "name": "alias",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "typesense_deletealias",
+        "summary": "Delete an alias",
+        "parameters": [
+          {
+            "name": "alias",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      }
+    },
+    "/analytics/events": {
+      "post": {
+        "operationId": "typesense_sendanalyticsevent",
+        "summary": "Send a search or click analytics event",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      }
+    },
+    "/aliases": {
+      "get": {
+        "operationId": "typesense_listaliases_trigger",
+        "summary": "New Collection Alias",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      }
+    },
+    "/collections/{collection}/synonyms/{id}": {
+      "delete": {
+        "operationId": "typesense_deletesynonym",
+        "summary": "Delete a synonym",
+        "parameters": [
+          {
+            "name": "collection",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      },
+      "put": {
+        "operationId": "typesense_upsertsynonym",
+        "summary": "Create or update a synonym",
+        "parameters": [
+          {
+            "name": "collection",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      }
+    },
+    "/health": {
+      "get": {
+        "operationId": "typesense_gethealth",
+        "summary": "Get health status of the Typesense node",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      }
+    },
+    "/collections/{collection}/documents": {
+      "post": {
+        "operationId": "typesense_indexdocument",
+        "summary": "Index a document",
+        "parameters": [
+          {
+            "name": "collection",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "action",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "X-TYPESENSE-API-KEY": []
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "typesense",
+    "label": "Typesense",
+    "category": "Data",
+    "icon": "typesense",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)",
+    "needsHost": true
+  }
+}

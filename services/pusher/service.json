@@ -1,0 +1,152 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Pusher",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://example.invalid"
+    }
+  ],
+  "components": {
+    "securitySchemes": {}
+  },
+  "security": [],
+  "paths": {
+    "/apps/{app_id}/events": {
+      "post": {
+        "operationId": "pusher_triggerevent",
+        "summary": "Trigger an event",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/apps/{app_id}/batch_events": {
+      "post": {
+        "operationId": "pusher_triggerbatchevent",
+        "summary": "Trigger multiple events",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/apps/{app_id}/channels/{channel_name}/users": {
+      "get": {
+        "operationId": "pusher_get_apps_app_id_channels_channel_name_users_trigger",
+        "summary": "New Channel User",
+        "parameters": [
+          {
+            "name": "channel_name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/apps/{app_id}/channels/{channel_name}": {
+      "get": {
+        "operationId": "pusher_getchannelinfo",
+        "summary": "Info for one channel",
+        "parameters": [
+          {
+            "name": "channel_name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "info",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/apps/{app_id}/channels": {
+      "get": {
+        "operationId": "pusher_getchannelsinfo",
+        "summary": "Info for multiple channels",
+        "parameters": [
+          {
+            "name": "filter_by_prefix",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "info",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "pusher",
+    "label": "Pusher",
+    "category": "Communication",
+    "icon": "pusher",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "plugins table export (OperationDescriptors)"
+  }
+}
