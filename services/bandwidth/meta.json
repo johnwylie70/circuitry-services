@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "bandwidth",
+    "label": "Bandwidth",
+    "category": "Communication",
+    "icon": "bandwidth",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

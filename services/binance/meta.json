@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "binance",
+    "label": "Binance Spot",
+    "category": "Crypto",
+    "icon": "binance",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

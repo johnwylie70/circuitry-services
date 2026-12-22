@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "aws-s3",
+    "label": "Aws S3",
+    "category": "Developer",
+    "icon": "aws-s3",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

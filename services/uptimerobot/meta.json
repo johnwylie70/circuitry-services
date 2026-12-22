@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "uptimerobot",
+    "label": "Uptime Robot",
+    "category": "Developer",
+    "icon": "uptimerobot",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

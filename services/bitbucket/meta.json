@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "bitbucket",
+    "label": "Bitbucket",
+    "category": "Developer",
+    "icon": "bitbucket",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

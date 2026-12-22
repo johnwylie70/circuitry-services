@@ -1,0 +1,186 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Microsoft Outlook",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://graph.microsoft.com/v1.0"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "oauth": {
+        "type": "oauth2",
+        "flows": {
+          "authorizationCode": {
+            "authorizationUrl": "https://login.microsoftonline.com/common/oauth2/v2.0/authorize",
+            "tokenUrl": "https://login.microsoftonline.com/common/oauth2/v2.0/token",
+            "scopes": {
+              "Mail.ReadWrite": "Mail.ReadWrite"
+            }
+          }
+        }
+      }
+    }
+  },
+  "security": [
+    {
+      "oauth": []
+    }
+  ],
+  "paths": {
+    "/me/messages": {
+      "get": {
+        "operationId": "listMessages",
+        "summary": "List messages",
+        "tags": [
+          "Mail"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "subject": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "$search",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "$top",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/me/sendMail": {
+      "post": {
+        "operationId": "sendMail",
+        "summary": "Send an email",
+        "tags": [
+          "Mail"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "message": {
+                    "subject": "Hello",
+                    "body": {
+                      "contentType": "Text",
+                      "content": "Sent from Circuitry"
+                    },
+                    "toRecipients": [
+                      {
+                        "emailAddress": {
+                          "address": "to@example.com"
+                        }
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/me/mailFolders": {
+      "get": {
+        "operationId": "listMailFolders",
+        "summary": "List mail folders",
+        "tags": [
+          "Mail"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "value": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "displayName": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "microsoft-outlook",
+    "label": "Outlook",
+    "category": "Communication",
+    "icon": "microsoft-outlook",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": true,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

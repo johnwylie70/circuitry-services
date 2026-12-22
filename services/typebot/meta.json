@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "typebot",
+    "label": "Typebot",
+    "category": "Marketing",
+    "icon": "typebot",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

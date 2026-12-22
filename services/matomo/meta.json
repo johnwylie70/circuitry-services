@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "matomo",
+    "label": "Matomo Analytics",
+    "category": "Marketing",
+    "icon": "matomo",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

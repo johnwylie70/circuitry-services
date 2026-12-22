@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "aws-dynamodb",
+    "label": "Aws Dynamodb",
+    "category": "Developer",
+    "icon": "aws-dynamodb",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

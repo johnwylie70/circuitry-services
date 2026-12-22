@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "launchdarkly",
+    "label": "LaunchDarkly",
+    "category": "Developer",
+    "icon": "launchdarkly",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

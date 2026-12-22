@@ -1,0 +1,1118 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Microsoft Azure Blob Storage",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://{accountName}.blob.core.windows.net",
+      "variables": {
+        "accountName": {
+          "description": "Your Azure storage account name (the subdomain before .blob.core.windows.net)"
+        }
+      }
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "bearer": []
+    }
+  ],
+  "paths": {
+    "/": {
+      "get": {
+        "operationId": "listContainers",
+        "summary": "List all containers in the storage account",
+        "tags": [
+          "Containers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "Name": {
+                        "type": "string"
+                      },
+                      "LastModified": {
+                        "type": "string"
+                      },
+                      "Etag": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "comp",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "list"
+              ]
+            }
+          },
+          {
+            "name": "prefix",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "maxresults",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "marker",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          }
+        ]
+      }
+    },
+    "/{containerName}": {
+      "put": {
+        "operationId": "createContainer",
+        "summary": "Create a new blob container",
+        "tags": [
+          "Containers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "restype",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "container"
+              ]
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          },
+          {
+            "name": "x-ms-blob-public-access",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "container",
+                "blob"
+              ]
+            }
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "deleteContainer",
+        "summary": "Delete a container and all blobs within it",
+        "tags": [
+          "Containers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "restype",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "container"
+              ]
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          }
+        ]
+      },
+      "get": {
+        "operationId": "listBlobs",
+        "summary": "List blobs in a container",
+        "tags": [
+          "Blobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "Name": {
+                        "type": "string"
+                      },
+                      "ContentLength": {
+                        "type": "integer"
+                      },
+                      "ContentType": {
+                        "type": "string"
+                      },
+                      "LastModified": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "restype",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "container"
+              ]
+            }
+          },
+          {
+            "name": "comp",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "list"
+              ]
+            }
+          },
+          {
+            "name": "prefix",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "maxresults",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "marker",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          }
+        ]
+      }
+    },
+    "/{containerName}/{blobName}": {
+      "get": {
+        "operationId": "downloadBlob",
+        "summary": "Download a blob (read blob contents)",
+        "tags": [
+          "Blobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "blobName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          },
+          {
+            "name": "x-ms-range",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "put": {
+        "operationId": "uploadBlob",
+        "summary": "Upload a blob (create or replace)",
+        "tags": [
+          "Blobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "blobName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          },
+          {
+            "name": "x-ms-blob-type",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "BlockBlob",
+                "AppendBlob",
+                "PageBlob"
+              ],
+              "default": "BlockBlob"
+            }
+          },
+          {
+            "name": "Content-Type",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/octet-stream": {
+              "schema": {
+                "type": "string",
+                "format": "binary"
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "operationId": "deleteBlob",
+        "summary": "Delete a blob",
+        "tags": [
+          "Blobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "blobName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          },
+          {
+            "name": "x-ms-delete-snapshots",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "include",
+                "only"
+              ]
+            }
+          }
+        ]
+      },
+      "head": {
+        "operationId": "getBlobProperties",
+        "summary": "Get blob properties and metadata",
+        "tags": [
+          "Blobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "blobName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          }
+        ]
+      }
+    },
+    "/{containerName}/{blobName}?comp=metadata": {
+      "get": {
+        "operationId": "getBlobMetadata",
+        "summary": "Get user-defined metadata of a blob",
+        "tags": [
+          "Blobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "blobName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          }
+        ]
+      },
+      "put": {
+        "operationId": "setBlobMetadata",
+        "summary": "Set user-defined metadata on a blob",
+        "tags": [
+          "Blobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "blobName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          },
+          {
+            "name": "x-ms-meta-key",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/{containerName}/{blobName}?comp=tags": {
+      "get": {
+        "operationId": "getBlobTags",
+        "summary": "Get index tags of a blob",
+        "tags": [
+          "Blobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "Tags": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Key": {
+                            "type": "string"
+                          },
+                          "Value": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "blobName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          }
+        ]
+      },
+      "put": {
+        "operationId": "setBlobTags",
+        "summary": "Set index tags on a blob for secondary indexing",
+        "tags": [
+          "Blobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "blobName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "Key": "project",
+                  "Value": "myproject"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/{containerName}/{blobName}?": {
+      "put": {
+        "operationId": "copyBlob",
+        "summary": "Copy a blob from a source URL to this blob",
+        "tags": [
+          "Blobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "blobName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          },
+          {
+            "name": "x-ms-copy-source",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/{containerName}/{blobName}?comp=tier": {
+      "put": {
+        "operationId": "setBlobAccessTier",
+        "summary": "Set the access tier of a blob (Hot, Cool, Cold, or Archive)",
+        "tags": [
+          "Blobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "blobName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          },
+          {
+            "name": "x-ms-access-tier",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "Hot",
+                "Cool",
+                "Cold",
+                "Archive"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "/{containerName}/{blobName}?comp=snapshot": {
+      "put": {
+        "operationId": "createBlobSnapshot",
+        "summary": "Create a read-only snapshot of a blob",
+        "tags": [
+          "Blobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "blobName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          }
+        ]
+      }
+    },
+    "/{containerName}/{blobName}?comp=undelete": {
+      "put": {
+        "operationId": "undeleteBlob",
+        "summary": "Restore a soft-deleted blob",
+        "tags": [
+          "Blobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "blobName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          }
+        ]
+      }
+    },
+    "/{containerName}?restype=container&comp=acl": {
+      "get": {
+        "operationId": "getContainerACL",
+        "summary": "Get public access policy for a container",
+        "tags": [
+          "Containers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          }
+        ]
+      },
+      "put": {
+        "operationId": "setContainerACL",
+        "summary": "Set public access policy for a container",
+        "tags": [
+          "Containers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "containerName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "2024-11-04"
+            }
+          },
+          {
+            "name": "x-ms-blob-public-access",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "container",
+                "blob"
+              ]
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "microsoft-storage",
+    "label": "Microsoft Azure Blob Storage",
+    "category": "Data",
+    "icon": "microsoft-storage",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

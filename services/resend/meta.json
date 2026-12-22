@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "resend",
+    "label": "Resend",
+    "category": "Communication",
+    "icon": "resend",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

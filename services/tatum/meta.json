@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "tatum",
+    "label": "Tatum",
+    "category": "Crypto",
+    "icon": "tatum",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

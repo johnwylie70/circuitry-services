@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "plivo",
+    "label": "Plivo Sms",
+    "category": "Communication",
+    "icon": "plivo",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "pinecone",
+    "label": "Pinecone Plane",
+    "category": "Data",
+    "icon": "pinecone",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

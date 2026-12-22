@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "wise",
+    "label": "Wise",
+    "category": "Finance",
+    "icon": "wise",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

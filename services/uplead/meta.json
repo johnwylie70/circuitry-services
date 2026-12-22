@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "uplead",
+    "label": "Uplead",
+    "category": "Data",
+    "icon": "uplead",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

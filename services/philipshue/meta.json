@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "philipshue",
+    "label": "Philips Hue",
+    "category": "Productivity",
+    "icon": "philipshue",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

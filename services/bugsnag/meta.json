@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "bugsnag",
+    "label": "Bugsnag",
+    "category": "Developer",
+    "icon": "bugsnag",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

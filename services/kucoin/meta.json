@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "kucoin",
+    "label": "Spot",
+    "category": "Crypto",
+    "icon": "kucoin",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

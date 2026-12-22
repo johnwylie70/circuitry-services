@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "abstractapi",
+    "label": "AbstractAPI",
+    "category": "Data",
+    "icon": "abstractapi",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

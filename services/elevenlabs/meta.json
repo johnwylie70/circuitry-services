@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "elevenlabs",
+    "label": "Elevenlabs",
+    "category": "Data",
+    "icon": "elevenlabs",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

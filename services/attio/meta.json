@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "attio",
+    "label": "Attio",
+    "category": "CRM",
+    "icon": "attio",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

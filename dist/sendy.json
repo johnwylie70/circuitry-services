@@ -1,0 +1,542 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Sendy",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://{instanceUrl}",
+      "variables": {
+        "instanceUrl": {
+          "description": "Your Sendy installation domain (e.g. mail.company.com or sendy.yoursite.com)"
+        }
+      }
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "apiKey": {
+        "type": "apiKey",
+        "in": "query",
+        "name": "api_key",
+        "description": "API key from Sendy Settings page"
+      }
+    }
+  },
+  "security": [
+    {
+      "apiKey": []
+    }
+  ],
+  "paths": {
+    "/subscribe": {
+      "post": {
+        "operationId": "subscribeContact",
+        "summary": "Subscribe a contact to a list",
+        "tags": [
+          "Subscribers"
+        ],
+        "responses": {
+          "200": {
+            "description": "Plain-text result (1 on success; error string on failure)",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "email",
+                  "list"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "example": "jane@example.com"
+                  },
+                  "name": {
+                    "type": "string",
+                    "example": "Jane Smith"
+                  },
+                  "list": {
+                    "type": "string",
+                    "description": "Sendy list ID (hash string from the list URL)",
+                    "example": "a1b2c3d4e5"
+                  },
+                  "country": {
+                    "type": "string",
+                    "example": "US"
+                  },
+                  "ipaddress": {
+                    "type": "string",
+                    "example": "203.0.113.42"
+                  },
+                  "referrer": {
+                    "type": "string",
+                    "example": "https://example.com"
+                  },
+                  "gdpr": {
+                    "type": "string",
+                    "enum": [
+                      "true",
+                      "false"
+                    ],
+                    "example": "true"
+                  },
+                  "boolean": {
+                    "type": "string",
+                    "enum": [
+                      "true"
+                    ],
+                    "description": "Return 1/error string instead of HTML page"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/unsubscribe": {
+      "post": {
+        "operationId": "unsubscribeContact",
+        "summary": "Unsubscribe a contact from a list",
+        "tags": [
+          "Subscribers"
+        ],
+        "responses": {
+          "200": {
+            "description": "Plain-text result (1 on success; error string on failure)",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "security": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "email",
+                  "list"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "example": "jane@example.com"
+                  },
+                  "list": {
+                    "type": "string",
+                    "description": "Sendy list ID (hash string from the list URL)",
+                    "example": "a1b2c3d4e5"
+                  },
+                  "boolean": {
+                    "type": "string",
+                    "enum": [
+                      "true"
+                    ],
+                    "description": "Return 1/error string instead of HTML page"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/subscribers/delete.php": {
+      "post": {
+        "operationId": "deleteSubscriber",
+        "summary": "Delete a subscriber from a list",
+        "tags": [
+          "Subscribers"
+        ],
+        "responses": {
+          "200": {
+            "description": "Plain-text result (1 on success; error string on failure)",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "email",
+                  "list_id"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "example": "jane@example.com"
+                  },
+                  "list_id": {
+                    "type": "string",
+                    "description": "Sendy list ID (hash string from the list URL)",
+                    "example": "a1b2c3d4e5"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/subscribers/subscription-status.php": {
+      "post": {
+        "operationId": "getSubscriptionStatus",
+        "summary": "Get a subscriber's subscription status",
+        "tags": [
+          "Subscribers"
+        ],
+        "responses": {
+          "200": {
+            "description": "Subscribed | Unsubscribed | Unconfirmed | Bounced | Soft bounced | Complained",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string",
+                  "example": "Subscribed"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "email",
+                  "list_id"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "example": "jane@example.com"
+                  },
+                  "list_id": {
+                    "type": "string",
+                    "description": "Sendy list ID (hash string from the list URL)",
+                    "example": "a1b2c3d4e5"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/subscribers/active-subscriber-count.php": {
+      "post": {
+        "operationId": "getActiveSubscriberCount",
+        "summary": "Get active subscriber count for a list",
+        "tags": [
+          "Subscribers"
+        ],
+        "responses": {
+          "200": {
+            "description": "Active subscriber count as integer string",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string",
+                  "example": "1234"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "list_id"
+                ],
+                "properties": {
+                  "list_id": {
+                    "type": "string",
+                    "description": "Sendy list ID (hash string from the list URL)",
+                    "example": "a1b2c3d4e5"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/lists/get-lists.php": {
+      "post": {
+        "operationId": "getLists",
+        "summary": "List subscriber lists for a brand",
+        "tags": [
+          "Lists"
+        ],
+        "responses": {
+          "200": {
+            "description": "JSON array of lists",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "active_subscriber_count": {
+                        "type": "integer"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "brand_id"
+                ],
+                "properties": {
+                  "brand_id": {
+                    "type": "string",
+                    "description": "Sendy brand ID (integer as string)",
+                    "example": "1"
+                  },
+                  "include_hidden": {
+                    "type": "string",
+                    "enum": [
+                      "true",
+                      "false"
+                    ],
+                    "example": "false"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/brands/get-brands.php": {
+      "post": {
+        "operationId": "getBrands",
+        "summary": "List all brands in the Sendy instance",
+        "tags": [
+          "Brands"
+        ],
+        "responses": {
+          "200": {
+            "description": "JSON array of brands",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [],
+                "properties": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/campaigns/create.php": {
+      "post": {
+        "operationId": "createCampaign",
+        "summary": "Create and optionally send an email campaign",
+        "tags": [
+          "Campaigns"
+        ],
+        "responses": {
+          "200": {
+            "description": "Campaign ID on success or error message",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string",
+                  "example": "42"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "from_name",
+                  "from_email",
+                  "reply_to",
+                  "title",
+                  "subject",
+                  "plain_text",
+                  "html_text",
+                  "list_ids",
+                  "brand_id"
+                ],
+                "properties": {
+                  "from_name": {
+                    "type": "string",
+                    "example": "Acme Team"
+                  },
+                  "from_email": {
+                    "type": "string",
+                    "example": "hello@acme.com"
+                  },
+                  "reply_to": {
+                    "type": "string",
+                    "example": "hello@acme.com"
+                  },
+                  "title": {
+                    "type": "string",
+                    "description": "Internal campaign title",
+                    "example": "June Newsletter"
+                  },
+                  "subject": {
+                    "type": "string",
+                    "example": "Your June update is here"
+                  },
+                  "plain_text": {
+                    "type": "string",
+                    "example": "Hello, here is your June update..."
+                  },
+                  "html_text": {
+                    "type": "string",
+                    "example": "<h1>June Update</h1><p>Hello!</p>"
+                  },
+                  "list_ids": {
+                    "type": "string",
+                    "description": "Comma-separated Sendy list IDs",
+                    "example": "a1b2c3d4e5,f6g7h8i9j0"
+                  },
+                  "brand_id": {
+                    "type": "string",
+                    "description": "Sendy brand ID (integer as string)",
+                    "example": "1"
+                  },
+                  "send_campaign": {
+                    "type": "string",
+                    "enum": [
+                      "0",
+                      "1"
+                    ],
+                    "description": "Set to 1 to send immediately",
+                    "example": "0"
+                  },
+                  "schedule_date_time": {
+                    "type": "string",
+                    "description": "UTC schedule datetime (YYYY-MM-DD HH:MM:SS)",
+                    "example": "2026-07-01 09:00:00"
+                  },
+                  "schedule_timezone": {
+                    "type": "string",
+                    "example": "America/New_York"
+                  },
+                  "track_opens": {
+                    "type": "string",
+                    "enum": [
+                      "0",
+                      "1"
+                    ],
+                    "example": "1"
+                  },
+                  "track_clicks": {
+                    "type": "string",
+                    "enum": [
+                      "0",
+                      "1"
+                    ],
+                    "example": "1"
+                  },
+                  "query_string": {
+                    "type": "string",
+                    "description": "UTM parameters appended to campaign links",
+                    "example": "utm_source=newsletter&utm_medium=email"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "sendy",
+    "label": "Sendy",
+    "category": "Marketing",
+    "icon": "sendy",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

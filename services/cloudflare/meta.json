@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "cloudflare",
+    "label": "Cloudflare",
+    "category": "Developer",
+    "icon": "cloudflare",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

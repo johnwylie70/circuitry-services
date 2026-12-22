@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "coinbasecommerce",
+    "label": "Coinbase Commerce",
+    "category": "Finance",
+    "icon": "coinbasecommerce",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

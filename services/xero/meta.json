@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "xero",
+    "label": "Xero Accounting",
+    "category": "Finance",
+    "icon": "xero",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

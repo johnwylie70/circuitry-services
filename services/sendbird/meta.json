@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "sendbird",
+    "label": "Sendbird",
+    "category": "Communication",
+    "icon": "sendbird",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

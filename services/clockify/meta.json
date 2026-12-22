@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "clockify",
+    "label": "Clockify",
+    "category": "Productivity",
+    "icon": "clockify",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

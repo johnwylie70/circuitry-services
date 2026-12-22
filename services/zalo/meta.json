@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "zalo",
+    "label": "Zalo",
+    "category": "Communication",
+    "icon": "zalo",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

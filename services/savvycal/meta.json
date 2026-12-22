@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "savvycal",
+    "label": "Savvycal Appointments",
+    "category": "Productivity",
+    "icon": "savvycal",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

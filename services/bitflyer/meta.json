@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "bitflyer",
+    "label": "Bitflyer Lightning",
+    "category": "Crypto",
+    "icon": "bitflyer",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

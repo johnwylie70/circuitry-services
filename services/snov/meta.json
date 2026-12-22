@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "snov",
+    "label": "Snov.io",
+    "category": "CRM",
+    "icon": "snov",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

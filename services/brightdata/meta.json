@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "brightdata",
+    "label": "Bright",
+    "category": "Data",
+    "icon": "brightdata",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

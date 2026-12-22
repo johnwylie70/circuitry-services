@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "strava",
+    "label": "Strava",
+    "category": "Health",
+    "icon": "strava",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Google Sheets",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://sheets.googleapis.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "oauthGoogle": {
+        "type": "oauth2",
+        "flows": {
+          "authorizationCode": {
+            "authorizationUrl": "https://accounts.google.com/o/oauth2/v2/auth",
+            "tokenUrl": "https://oauth2.googleapis.com/token",
+            "scopes": {
+              "https://www.googleapis.com/auth/spreadsheets": "Read and write spreadsheets"
+            }
+          }
+        }
+      }
+    }
+  },
+  "security": [
+    {
+      "oauthGoogle": []
+    }
+  ],
+  "paths": {
+    "/v4/spreadsheets/{spreadsheetId}/values/{range}:append": {
+      "post": {
+        "operationId": "appendRow",
+        "summary": "Append rows to the end of a range",
+        "tags": [
+          "Values"
+        ],
+        "parameters": [
+          {
+            "name": "spreadsheetId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "range",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "valueInputOption",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "RAW",
+                "USER_ENTERED"
+              ]
+            }
+          },
+          {
+            "name": "insertDataOption",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "INSERT_ROWS",
+                "OVERWRITE"
+              ]
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              },
+              "example": {
+                "values": [
+                  [
+                    "Done",
+                    "2026-12-22"
+                  ]
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/v4/spreadsheets/{spreadsheetId}/values/{range}": {
+      "get": {
+        "operationId": "readRange",
+        "summary": "Read values from a range",
+        "tags": [
+          "Values"
+        ],
+        "parameters": [
+          {
+            "name": "spreadsheetId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "range",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/v4/spreadsheets/{spreadsheetId}/values/{range}:clear": {
+      "post": {
+        "operationId": "clearRange",
+        "summary": "Clear values from a range",
+        "tags": [
+          "Values"
+        ],
+        "parameters": [
+          {
+            "name": "spreadsheetId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "range",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "google-sheets",
+    "label": "Google Sheets",
+    "category": "Productivity",
+    "icon": "googlesheets",
+    "aliases": [
+      "sheets"
+    ],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": true,
+    "specSource": "hand-authored (sheet-sync precedent: src/lib/sheet-sync/providers.ts)",
+    "lastVerified": "2026-12-22"
+  }
+}

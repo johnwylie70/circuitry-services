@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "groq",
+    "label": "Groq",
+    "category": "Data",
+    "icon": "groq",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

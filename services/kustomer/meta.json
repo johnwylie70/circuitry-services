@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "kustomer",
+    "label": "Resources",
+    "category": "Support",
+    "icon": "kustomer",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

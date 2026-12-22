@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "front",
+    "label": "Front",
+    "category": "Support",
+    "icon": "front",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

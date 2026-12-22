@@ -1,0 +1,14 @@
+{
+  "x-catalog": {
+    "id": "iterable",
+    "label": "Iterable",
+    "category": "Marketing",
+    "icon": "iterable",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null,
+    "note": "spec fetched at runtime (specUrl) — no inline spec"
+  }
+}

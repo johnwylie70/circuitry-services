@@ -1,0 +1,950 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Dropbox",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.dropboxapi.com/2"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "bearer": []
+    }
+  ],
+  "paths": {
+    "/files/list_folder": {
+      "post": {
+        "operationId": "listFolder",
+        "summary": "List a folder",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "entries": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          ".tag": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "path": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/files/get_metadata": {
+      "post": {
+        "operationId": "getMetadata",
+        "summary": "Get file/folder metadata",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "path": "/path/to/file"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/files/create_folder_v2": {
+      "post": {
+        "operationId": "createFolder",
+        "summary": "Create a folder",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "path": "/New Folder",
+                  "autorename": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sharing/create_shared_link_with_settings": {
+      "post": {
+        "operationId": "createSharedLink",
+        "summary": "Create a shared link",
+        "tags": [
+          "Sharing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "path": "/path/to/file"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/files/delete_v2": {
+      "post": {
+        "operationId": "deleteFile",
+        "summary": "Delete a file or folder",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "path": "/path/to/file"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/files/move_v2": {
+      "post": {
+        "operationId": "moveFile",
+        "summary": "Move or rename a file or folder",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "from_path": "/source/file.txt",
+                  "to_path": "/dest/file.txt",
+                  "autorename": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/files/copy_v2": {
+      "post": {
+        "operationId": "copyFile",
+        "summary": "Copy a file or folder",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "from_path": "/source/file.txt",
+                  "to_path": "/dest/copy.txt",
+                  "autorename": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/files/search_v2": {
+      "post": {
+        "operationId": "searchFiles",
+        "summary": "Search for files and folders",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "matches": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "query": "report",
+                  "options": {
+                    "path": "",
+                    "max_results": 20
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/files/restore": {
+      "post": {
+        "operationId": "restoreFile",
+        "summary": "Restore a deleted file or folder",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "path": "/path/to/file",
+                  "rev": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/files/get_temporary_link": {
+      "post": {
+        "operationId": "getTemporaryLink",
+        "summary": "Get a temporary download link",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "path": "/path/to/file.pdf"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/files/permanently_delete": {
+      "post": {
+        "operationId": "permanentlyDeleteFile",
+        "summary": "Permanently delete a file or folder",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "path": "/path/to/file"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/files/list_folder/continue": {
+      "post": {
+        "operationId": "listFolderContinue",
+        "summary": "Continue paginated folder listing",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "cursor": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sharing/list_shared_links": {
+      "post": {
+        "operationId": "listSharedLinks",
+        "summary": "List shared links",
+        "tags": [
+          "Sharing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "links": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "url": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "path": "/path/to/file"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sharing/modify_shared_link_settings": {
+      "post": {
+        "operationId": "modifySharedLink",
+        "summary": "Modify shared link settings",
+        "tags": [
+          "Sharing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "url": "",
+                  "settings": {
+                    "requested_visibility": "public"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sharing/revoke_shared_link": {
+      "post": {
+        "operationId": "revokeSharedLink",
+        "summary": "Revoke a shared link",
+        "tags": [
+          "Sharing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "url": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sharing/list_folder_members": {
+      "post": {
+        "operationId": "listFolderMembers",
+        "summary": "List members of a shared folder",
+        "tags": [
+          "Sharing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "users": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "account_id": {
+                            "type": "string"
+                          },
+                          "display_name": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "shared_folder_id": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sharing/add_folder_member": {
+      "post": {
+        "operationId": "addFolderMember",
+        "summary": "Add a member to a shared folder",
+        "tags": [
+          "Sharing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "shared_folder_id": "",
+                  "members": [
+                    {
+                      "member": {
+                        ".tag": "email",
+                        "email": "user@example.com"
+                      },
+                      "access_level": {
+                        ".tag": "editor"
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sharing/remove_folder_member": {
+      "post": {
+        "operationId": "removeFolderMember",
+        "summary": "Remove a member from a shared folder",
+        "tags": [
+          "Sharing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "shared_folder_id": "",
+                  "member": {
+                    ".tag": "email",
+                    "email": "user@example.com"
+                  },
+                  "leave_a_copy": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/users/get_current_account": {
+      "post": {
+        "operationId": "getCurrentAccount",
+        "summary": "Get current account info",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/file_requests/create": {
+      "post": {
+        "operationId": "createFileRequest",
+        "summary": "Create a file request",
+        "tags": [
+          "File Requests"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "title": "Please submit your files",
+                  "destination": "/File Requests"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/file_requests/list_v2": {
+      "post": {
+        "operationId": "listFileRequests",
+        "summary": "List file requests",
+        "tags": [
+          "File Requests"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "file_requests": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "title": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/files/upload": {
+      "post": {
+        "operationId": "uploadFile",
+        "summary": "Upload a file",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Dropbox-API-Arg",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Call arguments as compact JSON, e.g. {\"path\":\"/target/file.txt\",\"mode\":\"add\",\"autorename\":true}"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/octet-stream": {
+              "schema": {
+                "type": "string",
+                "description": "Raw file contents"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/files/download": {
+      "post": {
+        "operationId": "downloadFile",
+        "summary": "Download a file",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Dropbox-API-Arg",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Call arguments as compact JSON, e.g. {\"path\":\"/path/to/file.txt\"}"
+          }
+        ]
+      }
+    },
+    "/files/get_thumbnail": {
+      "post": {
+        "operationId": "getThumbnail",
+        "summary": "Get a thumbnail for a file",
+        "tags": [
+          "Files"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Dropbox-API-Arg",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Call arguments as compact JSON, e.g. {\"path\":\"/path/to/image.jpg\",\"format\":\"jpeg\",\"size\":\"w128h128\"}"
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "dropbox",
+    "label": "Dropbox",
+    "category": "Productivity",
+    "icon": "dropbox",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": true,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

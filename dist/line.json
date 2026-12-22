@@ -1,0 +1,821 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "LINE Messaging",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.line.me"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "bearer": []
+    }
+  ],
+  "paths": {
+    "/v2/bot/info": {
+      "get": {
+        "operationId": "getBotInfo",
+        "summary": "Get bot information",
+        "tags": [
+          "Bot"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/bot/message/push": {
+      "post": {
+        "operationId": "pushMessage",
+        "summary": "Send a push message to a user, group, or room",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "to": "U4af4980629...",
+                  "messages": [
+                    {
+                      "type": "text",
+                      "text": "Hello from Circuitry!"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/bot/message/reply": {
+      "post": {
+        "operationId": "replyMessage",
+        "summary": "Send a reply message in response to a webhook event",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "replyToken": "...",
+                  "messages": [
+                    {
+                      "type": "text",
+                      "text": "Thank you!"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/bot/message/multicast": {
+      "post": {
+        "operationId": "multicastMessage",
+        "summary": "Send a message to multiple users efficiently",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "to": [
+                    "U4af4980629...",
+                    "U0ddb7bb..."
+                  ],
+                  "messages": [
+                    {
+                      "type": "text",
+                      "text": "Announcement!"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/bot/message/broadcast": {
+      "post": {
+        "operationId": "broadcastMessage",
+        "summary": "Send a message to all followers",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "messages": [
+                    {
+                      "type": "text",
+                      "text": "Hello everyone!"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/bot/message/narrowcast": {
+      "post": {
+        "operationId": "narrowcastMessage",
+        "summary": "Send a message to users matching demographic conditions",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "messages": [
+                    {
+                      "type": "text",
+                      "text": "Special offer!"
+                    }
+                  ],
+                  "recipient": {
+                    "type": "all"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/bot/message/quota": {
+      "get": {
+        "operationId": "getMessageQuota",
+        "summary": "Get the message sending limit for the current month",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/bot/message/quota/consumption": {
+      "get": {
+        "operationId": "getMessageQuotaConsumption",
+        "summary": "Get the number of messages sent in the current month",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/bot/message/markAsRead": {
+      "post": {
+        "operationId": "markMessagesAsRead",
+        "summary": "Mark chat messages as read",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "chat": {
+                    "type": "user",
+                    "userId": "U..."
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/bot/profile/{userId}": {
+      "get": {
+        "operationId": "getUserProfile",
+        "summary": "Get a user profile including display name and picture URL",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/v2/bot/followers/ids": {
+      "get": {
+        "operationId": "getFollowerIds",
+        "summary": "Get user IDs of followers",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "userId": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "start",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/v2/bot/group/{groupId}/summary": {
+      "get": {
+        "operationId": "getGroupSummary",
+        "summary": "Get group chat summary including name and icon",
+        "tags": [
+          "Groups"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "groupId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/v2/bot/group/{groupId}/members/ids": {
+      "get": {
+        "operationId": "getGroupMemberIds",
+        "summary": "Get user IDs of all members in a group chat",
+        "tags": [
+          "Groups"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "userId": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "groupId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/v2/bot/richmenu/list": {
+      "get": {
+        "operationId": "listRichMenus",
+        "summary": "List all rich menus",
+        "tags": [
+          "Rich Menus"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "richmenus": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "richMenuId": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/bot/richmenu": {
+      "post": {
+        "operationId": "createRichMenu",
+        "summary": "Create a rich menu",
+        "tags": [
+          "Rich Menus"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "size": {
+                    "width": 2500,
+                    "height": 1686
+                  },
+                  "selected": false,
+                  "name": "Main menu",
+                  "chatBarText": "Tap here",
+                  "areas": []
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v2/bot/richmenu/{richMenuId}": {
+      "get": {
+        "operationId": "getRichMenu",
+        "summary": "Get a rich menu by ID",
+        "tags": [
+          "Rich Menus"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "richMenuId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "deleteRichMenu",
+        "summary": "Delete a rich menu",
+        "tags": [
+          "Rich Menus"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "richMenuId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/v2/bot/user/{userId}/richmenu/{richMenuId}": {
+      "post": {
+        "operationId": "linkRichMenuToUser",
+        "summary": "Link a rich menu to a specific user",
+        "tags": [
+          "Rich Menus"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "richMenuId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/v2/bot/user/{userId}/richmenu": {
+      "get": {
+        "operationId": "getUserRichMenu",
+        "summary": "Get the rich menu linked to a user",
+        "tags": [
+          "Rich Menus"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "unlinkRichMenuFromUser",
+        "summary": "Unlink rich menu from a user",
+        "tags": [
+          "Rich Menus"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "userId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/v2/bot/user/all/richmenu/{richMenuId}": {
+      "put": {
+        "operationId": "setDefaultRichMenu",
+        "summary": "Set the default rich menu for all users",
+        "tags": [
+          "Rich Menus"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "richMenuId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/v2/bot/message/delivery/push": {
+      "get": {
+        "operationId": "getPushMessageDelivery",
+        "summary": "Get the count of push messages sent on a date",
+        "tags": [
+          "Statistics"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "date",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/v2/bot/message/delivery/broadcast": {
+      "get": {
+        "operationId": "getBroadcastMessageDelivery",
+        "summary": "Get the count of broadcast messages sent on a date",
+        "tags": [
+          "Statistics"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "date",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "line",
+    "label": "Line",
+    "category": "Communication",
+    "icon": "line",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

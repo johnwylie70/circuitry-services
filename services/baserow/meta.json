@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "baserow",
+    "label": "Baserow",
+    "category": "Data",
+    "icon": "baserow",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

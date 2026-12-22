@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "google-youtube",
+    "label": "YouTube",
+    "category": "Media",
+    "icon": "google-youtube",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

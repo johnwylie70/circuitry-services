@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "google-contacts",
+    "label": "Google",
+    "category": "Productivity",
+    "icon": "google-contacts",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

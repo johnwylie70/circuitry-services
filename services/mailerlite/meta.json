@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "mailerlite",
+    "label": "Mailerlite",
+    "category": "Marketing",
+    "icon": "mailerlite",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

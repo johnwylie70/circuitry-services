@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "webex",
+    "label": "Webex",
+    "category": "Communication",
+    "icon": "webex",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

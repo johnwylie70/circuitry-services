@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "cohere",
+    "label": "Cohere",
+    "category": "Data",
+    "icon": "cohere",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

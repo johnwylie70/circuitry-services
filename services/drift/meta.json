@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "drift",
+    "label": "Drift",
+    "category": "CRM",
+    "icon": "drift",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

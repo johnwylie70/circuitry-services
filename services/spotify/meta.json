@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "spotify",
+    "label": "Spotify",
+    "category": "Media",
+    "icon": "spotify",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

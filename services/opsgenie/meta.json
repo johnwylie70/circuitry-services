@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "opsgenie",
+    "label": "Opsgenie",
+    "category": "Developer",
+    "icon": "opsgenie",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

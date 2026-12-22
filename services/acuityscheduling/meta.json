@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "acuityscheduling",
+    "label": "Acuity Scheduling",
+    "category": "Productivity",
+    "icon": "acuityscheduling",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

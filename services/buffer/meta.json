@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "buffer",
+    "label": "Bufferapp",
+    "category": "Marketing",
+    "icon": "buffer",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

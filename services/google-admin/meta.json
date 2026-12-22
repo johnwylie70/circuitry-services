@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "google-admin",
+    "label": "Google Workspace",
+    "category": "Productivity",
+    "icon": "google-admin",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

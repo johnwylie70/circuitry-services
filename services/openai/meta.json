@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "openai",
+    "label": "OpenAI",
+    "category": "Data",
+    "icon": "openai",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

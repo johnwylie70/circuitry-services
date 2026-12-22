@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "messagebird",
+    "label": "MessageBird",
+    "category": "Communication",
+    "icon": "messagebird",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

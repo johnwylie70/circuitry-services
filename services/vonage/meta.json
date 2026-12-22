@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "vonage",
+    "label": "Numbers",
+    "category": "Communication",
+    "icon": "vonage",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

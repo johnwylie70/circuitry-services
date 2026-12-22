@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "fourthwall",
+    "label": "Fourthwall",
+    "category": "E-commerce",
+    "icon": "fourthwall",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

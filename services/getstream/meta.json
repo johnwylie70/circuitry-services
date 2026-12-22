@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "getstream",
+    "label": "Stream",
+    "category": "Communication",
+    "icon": "getstream",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

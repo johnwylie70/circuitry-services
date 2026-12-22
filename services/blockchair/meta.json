@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "blockchair",
+    "label": "Ton",
+    "category": "Crypto",
+    "icon": "blockchair",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

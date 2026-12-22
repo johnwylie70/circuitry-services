@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "datadog",
+    "label": "Datadog",
+    "category": "Developer",
+    "icon": "datadog",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

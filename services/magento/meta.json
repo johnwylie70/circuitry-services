@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "magento",
+    "label": "Magento",
+    "category": "E-commerce",
+    "icon": "magento",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

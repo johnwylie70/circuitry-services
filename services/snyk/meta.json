@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "snyk",
+    "label": "Snyk",
+    "category": "Developer",
+    "icon": "snyk",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

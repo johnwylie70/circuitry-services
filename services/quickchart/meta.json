@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "quickchart",
+    "label": "Quickchart",
+    "category": "Media",
+    "icon": "quickchart",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

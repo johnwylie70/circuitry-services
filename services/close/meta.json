@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "close",
+    "label": "Close",
+    "category": "CRM",
+    "icon": "close",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

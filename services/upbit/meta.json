@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "upbit",
+    "label": "Exchange",
+    "category": "Crypto",
+    "icon": "upbit",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

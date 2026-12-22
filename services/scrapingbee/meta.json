@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "scrapingbee",
+    "label": "ScrapingBee",
+    "category": "Data",
+    "icon": "scrapingbee",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

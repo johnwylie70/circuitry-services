@@ -1,0 +1,982 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Splunk",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://{host}:8089",
+      "variables": {
+        "host": {
+          "description": "Your Splunk instance hostname (e.g. splunk.example.com or mystack.splunkcloud.com; omit port — 8089 is included in the base URL)"
+        }
+      }
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "bearer": []
+    }
+  ],
+  "paths": {
+    "/services/search/jobs": {
+      "post": {
+        "operationId": "createSearchJob",
+        "summary": "Create a search job with an SPL query",
+        "tags": [
+          "Search"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "search"
+                ],
+                "properties": {
+                  "search": {
+                    "type": "string",
+                    "example": "search index=main sourcetype=access_combined | stats count by status"
+                  },
+                  "earliest_time": {
+                    "type": "string",
+                    "example": "-24h"
+                  },
+                  "latest_time": {
+                    "type": "string",
+                    "example": "now"
+                  },
+                  "output_mode": {
+                    "type": "string",
+                    "example": "json"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "operationId": "listSearchJobs",
+        "summary": "List active and recent search jobs",
+        "tags": [
+          "Search"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "entry": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "id": {
+                            "type": "string"
+                          },
+                          "content": {
+                            "type": "object"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "output_mode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Response format: json (default), xml, csv"
+          },
+          {
+            "name": "count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Max jobs to return (default 30)"
+          }
+        ]
+      }
+    },
+    "/services/search/jobs/{sid}": {
+      "get": {
+        "operationId": "getSearchJob",
+        "summary": "Get status and metadata of a search job",
+        "tags": [
+          "Search"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "sid",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Search job SID returned by createSearchJob"
+          },
+          {
+            "name": "output_mode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Response format: json (default), xml, csv"
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "deleteSearchJob",
+        "summary": "Cancel and remove a search job",
+        "tags": [
+          "Search"
+        ],
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        },
+        "parameters": [
+          {
+            "name": "sid",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Search job SID returned by createSearchJob"
+          }
+        ]
+      }
+    },
+    "/services/search/v2/jobs/{sid}/results": {
+      "get": {
+        "operationId": "getSearchResults",
+        "summary": "Retrieve results from a completed search job",
+        "tags": [
+          "Search"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "results": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "_time": {
+                            "type": "string"
+                          },
+                          "_raw": {
+                            "type": "string"
+                          },
+                          "host": {
+                            "type": "string"
+                          },
+                          "source": {
+                            "type": "string"
+                          },
+                          "sourcetype": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "sid",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Search job SID returned by createSearchJob"
+          },
+          {
+            "name": "output_mode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Response format: json (default), xml, csv"
+          },
+          {
+            "name": "count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Max results to return (0 = all)"
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Result offset for pagination"
+          },
+          {
+            "name": "field_list",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Comma-separated fields to include in output"
+          }
+        ]
+      }
+    },
+    "/services/data/indexes": {
+      "get": {
+        "operationId": "listIndexes",
+        "summary": "List all indexes in the Splunk instance",
+        "tags": [
+          "Indexes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "entry": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "id": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "output_mode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Response format: json (default), xml, csv"
+          },
+          {
+            "name": "count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "post": {
+        "operationId": "createIndex",
+        "summary": "Create a new index",
+        "tags": [
+          "Indexes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "example": "my_new_index"
+                  },
+                  "maxTotalDataSizeMB": {
+                    "type": "string",
+                    "example": "10000"
+                  },
+                  "frozenTimePeriodInSecs": {
+                    "type": "string",
+                    "example": "7776000"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/services/data/indexes/{index_name}": {
+      "get": {
+        "operationId": "getIndex",
+        "summary": "Get metadata and configuration of a specific index",
+        "tags": [
+          "Indexes"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "index_name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Index name"
+          },
+          {
+            "name": "output_mode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Response format: json (default), xml, csv"
+          }
+        ]
+      }
+    },
+    "/services/saved/searches": {
+      "get": {
+        "operationId": "listSavedSearches",
+        "summary": "List all saved searches and reports",
+        "tags": [
+          "Saved Searches"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "entry": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "id": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "output_mode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Response format: json (default), xml, csv"
+          },
+          {
+            "name": "count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "post": {
+        "operationId": "createSavedSearch",
+        "summary": "Create a new saved search with an SPL query",
+        "tags": [
+          "Saved Searches"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "search"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "example": "My Error Report"
+                  },
+                  "search": {
+                    "type": "string",
+                    "example": "search index=main level=error | stats count by host"
+                  },
+                  "cron_schedule": {
+                    "type": "string",
+                    "example": "0 * * * *"
+                  },
+                  "is_scheduled": {
+                    "type": "string",
+                    "example": "1"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/services/saved/searches/{search_name}/dispatch": {
+      "post": {
+        "operationId": "dispatchSavedSearch",
+        "summary": "Execute a saved search immediately",
+        "tags": [
+          "Saved Searches"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "search_name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Saved search name"
+          }
+        ],
+        "requestBody": {
+          "required": false,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "dispatch": {
+                    "type": "object",
+                    "example": {
+                      "earliest_time": "-24h",
+                      "latest_time": "now"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/services/saved/searches/{search_name}": {
+      "delete": {
+        "operationId": "deleteSavedSearch",
+        "summary": "Delete a saved search",
+        "tags": [
+          "Saved Searches"
+        ],
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        },
+        "parameters": [
+          {
+            "name": "search_name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Saved search name"
+          }
+        ]
+      }
+    },
+    "/services/alerts/fired_alerts": {
+      "get": {
+        "operationId": "listFiredAlerts",
+        "summary": "List alerts that have been triggered",
+        "tags": [
+          "Alerts"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "entry": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "trigger_time": {
+                            "type": "string"
+                          },
+                          "severity": {
+                            "type": "string"
+                          },
+                          "savedsearch_name": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "output_mode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Response format: json (default), xml, csv"
+          },
+          {
+            "name": "count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/services/receivers/simple": {
+      "post": {
+        "operationId": "sendEvent",
+        "summary": "Send a raw event to Splunk for indexing",
+        "tags": [
+          "Events"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "index",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Target index (defaults to the default index)"
+          },
+          {
+            "name": "sourcetype",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Event sourcetype (e.g. access_combined, _json)"
+          },
+          {
+            "name": "source",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Source identifier for the event"
+          },
+          {
+            "name": "host",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Host field override"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "message": "User login",
+                  "user": "alice",
+                  "status": "success",
+                  "timestamp": "2024-01-15T10:30:00Z"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/services/authentication/users": {
+      "get": {
+        "operationId": "listUsers",
+        "summary": "List all Splunk users in the instance",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "entry": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "id": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "output_mode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Response format: json (default), xml, csv"
+          },
+          {
+            "name": "count",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "post": {
+        "operationId": "createUser",
+        "summary": "Create a new Splunk user account",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "password",
+                  "roles"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "example": "jsmith"
+                  },
+                  "password": {
+                    "type": "string",
+                    "example": "SecurePass1!"
+                  },
+                  "roles": {
+                    "type": "string",
+                    "example": "user"
+                  },
+                  "realname": {
+                    "type": "string",
+                    "example": "John Smith"
+                  },
+                  "email": {
+                    "type": "string",
+                    "example": "jsmith@example.com"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/services/authentication/users/{username}": {
+      "get": {
+        "operationId": "getUser",
+        "summary": "Get user profile and role assignments",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "username",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Splunk username"
+          },
+          {
+            "name": "output_mode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Response format: json (default), xml, csv"
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "deleteUser",
+        "summary": "Delete a Splunk user account",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "Deleted"
+          }
+        },
+        "parameters": [
+          {
+            "name": "username",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Splunk username"
+          }
+        ]
+      }
+    },
+    "/services/server/info": {
+      "get": {
+        "operationId": "getServerInfo",
+        "summary": "Get Splunk instance version, build, and license info",
+        "tags": [
+          "Server"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "output_mode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Response format: json (default), xml, csv"
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "splunk",
+    "label": "Splunk",
+    "category": "Data",
+    "icon": "splunk",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

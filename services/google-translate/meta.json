@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "google-translate",
+    "label": "Google Translate",
+    "category": "Content",
+    "icon": "google-translate",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

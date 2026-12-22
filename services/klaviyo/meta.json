@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "klaviyo",
+    "label": "Klaviyo",
+    "category": "Marketing",
+    "icon": "klaviyo",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

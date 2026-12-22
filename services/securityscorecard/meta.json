@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "securityscorecard",
+    "label": "Securityscorecard",
+    "category": "Data",
+    "icon": "securityscorecard",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

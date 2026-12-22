@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "freshdesk",
+    "label": "Freshdesk",
+    "category": "Support",
+    "icon": "freshdesk",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

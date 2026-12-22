@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "assemblyai",
+    "label": "AssemblyAI",
+    "category": "Data",
+    "icon": "assemblyai",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

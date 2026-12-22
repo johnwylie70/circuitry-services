@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "basecamp",
+    "label": "Basecamp",
+    "category": "Productivity",
+    "icon": "basecamp",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "lemlist",
+    "label": "Lemlist",
+    "category": "CRM",
+    "icon": "lemlist",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

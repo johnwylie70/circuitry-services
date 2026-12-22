@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "newrelic",
+    "label": "New Relic",
+    "category": "Developer",
+    "icon": "newrelic",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

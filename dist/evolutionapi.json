@@ -1,0 +1,812 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Evolution API",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "{serverUrl}",
+      "variables": {
+        "serverUrl": {
+          "description": "Your Evolution API server URL (e.g. http://localhost:8080 or https://your-domain.com)"
+        }
+      }
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "apiKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "apikey"
+      }
+    }
+  },
+  "security": [
+    {
+      "apiKey": []
+    }
+  ],
+  "paths": {
+    "/instance/create": {
+      "post": {
+        "operationId": "createInstance",
+        "summary": "Create a WhatsApp instance",
+        "tags": [
+          "Instances"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "instanceName": "my-instance",
+                  "qrcode": true
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/instance/fetchInstances": {
+      "get": {
+        "operationId": "fetchInstances",
+        "summary": "List all WhatsApp instances",
+        "tags": [
+          "Instances"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "instanceName": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/instance/connect/{instanceName}": {
+      "get": {
+        "operationId": "connectInstance",
+        "summary": "Get QR code to connect a WhatsApp instance",
+        "tags": [
+          "Instances"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/instance/connectionState/{instanceName}": {
+      "get": {
+        "operationId": "getInstanceConnectionState",
+        "summary": "Get connection state of a WhatsApp instance",
+        "tags": [
+          "Instances"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/instance/delete/{instanceName}": {
+      "delete": {
+        "operationId": "deleteInstance",
+        "summary": "Delete a WhatsApp instance",
+        "tags": [
+          "Instances"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/message/sendText/{instanceName}": {
+      "post": {
+        "operationId": "sendTextMessage",
+        "summary": "Send a text message",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "number": "15551234567",
+                  "text": "Hello from Evolution API!"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/message/sendMedia/{instanceName}": {
+      "post": {
+        "operationId": "sendMediaMessage",
+        "summary": "Send a media message",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "number": "15551234567",
+                  "mediatype": "image",
+                  "caption": "Check this out!",
+                  "media": "https://example.com/image.jpg"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/message/sendLocation/{instanceName}": {
+      "post": {
+        "operationId": "sendLocationMessage",
+        "summary": "Send a location message",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "number": "15551234567",
+                  "name": "Times Square",
+                  "latitude": 40.758,
+                  "longitude": -73.9855
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/message/sendReaction/{instanceName}": {
+      "post": {
+        "operationId": "sendReaction",
+        "summary": "Send a reaction to a message",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": {
+                    "remoteJid": "15551234567@s.whatsapp.net",
+                    "fromMe": false,
+                    "id": "MSG_ID"
+                  },
+                  "reaction": "👍"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/message/sendPoll/{instanceName}": {
+      "post": {
+        "operationId": "sendPollMessage",
+        "summary": "Send a poll message",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "number": "15551234567",
+                  "name": "Best day to meet?",
+                  "selectableCount": 1,
+                  "values": [
+                    "Monday",
+                    "Wednesday",
+                    "Friday"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/chat/findMessages/{instanceName}": {
+      "post": {
+        "operationId": "findMessages",
+        "summary": "Search messages in a chat",
+        "tags": [
+          "Chats"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "messageTimestamp": {
+                        "type": "integer"
+                      },
+                      "key": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "where": {
+                    "key": {
+                      "remoteJid": "15551234567@s.whatsapp.net"
+                    }
+                  },
+                  "limit": 20
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/chat/findContacts/{instanceName}": {
+      "post": {
+        "operationId": "findContacts",
+        "summary": "Search and list contacts",
+        "tags": [
+          "Chats"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "pushName": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "where": {}
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/chat/markMessageAsRead/{instanceName}": {
+      "post": {
+        "operationId": "markMessageAsRead",
+        "summary": "Mark a message as read",
+        "tags": [
+          "Chats"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "readMessages": [
+                    {
+                      "remoteJid": "15551234567@s.whatsapp.net",
+                      "fromMe": false,
+                      "id": "MSG_ID"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/chat/updateBlockStatus/{instanceName}": {
+      "post": {
+        "operationId": "updateBlockStatus",
+        "summary": "Block or unblock a contact",
+        "tags": [
+          "Chats"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "number": "15551234567",
+                  "status": "block"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/group/create/{instanceName}": {
+      "post": {
+        "operationId": "createGroup",
+        "summary": "Create a WhatsApp group",
+        "tags": [
+          "Groups"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "subject": "Team Chat",
+                  "description": "Our team group",
+                  "participants": [
+                    "15551234567",
+                    "15559876543"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/group/fetchAllGroups/{instanceName}": {
+      "get": {
+        "operationId": "fetchAllGroups",
+        "summary": "List all WhatsApp groups",
+        "tags": [
+          "Groups"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "subject": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "getParticipants",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/group/updateGroupSubject/{instanceName}": {
+      "post": {
+        "operationId": "updateGroupSubject",
+        "summary": "Update a group name",
+        "tags": [
+          "Groups"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "instanceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "groupJid": "1234567890-1234@g.us",
+                  "subject": "New Group Name"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "evolutionapi",
+    "label": "Evolution",
+    "category": "Communication",
+    "icon": "evolutionapi",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "needsHost": true,
+    "lastVerified": "2026-12-22"
+  }
+}

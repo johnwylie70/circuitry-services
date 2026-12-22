@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "upstash",
+    "label": "Upstash",
+    "category": "Developer",
+    "icon": "upstash",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "shortcut",
+    "label": "Shortcut",
+    "category": "Developer",
+    "icon": "shortcut",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

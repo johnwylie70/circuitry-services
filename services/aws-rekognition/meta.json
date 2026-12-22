@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "aws-rekognition",
+    "label": "Aws Rekognition",
+    "category": "Developer",
+    "icon": "aws-rekognition",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

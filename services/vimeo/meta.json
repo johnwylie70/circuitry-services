@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "vimeo",
+    "label": "Vimeo",
+    "category": "Media",
+    "icon": "vimeo",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

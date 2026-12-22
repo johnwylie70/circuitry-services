@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "quicknode",
+    "label": "Streams",
+    "category": "Crypto",
+    "icon": "quicknode",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

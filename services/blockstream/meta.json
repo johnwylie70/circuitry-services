@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "blockstream",
+    "label": "Blockstream Esplora",
+    "category": "Crypto",
+    "icon": "blockstream",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

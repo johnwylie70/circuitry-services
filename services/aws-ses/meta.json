@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "aws-ses",
+    "label": "Aws Ses",
+    "category": "Developer",
+    "icon": "aws-ses",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

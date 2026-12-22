@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "currencyapi",
+    "label": "CurrencyAPI",
+    "category": "Data",
+    "icon": "currencyapi",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "contentful",
+    "label": "Contentful",
+    "category": "Content",
+    "icon": "contentful",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

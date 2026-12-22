@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "mailjet",
+    "label": "Mailjet Email",
+    "category": "Communication",
+    "icon": "mailjet",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

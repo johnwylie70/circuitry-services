@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "helpscout",
+    "label": "Help Scout",
+    "category": "Support",
+    "icon": "helpscout",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

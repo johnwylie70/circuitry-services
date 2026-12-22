@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "bitmex",
+    "label": "Bitmex",
+    "category": "Crypto",
+    "icon": "bitmex",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

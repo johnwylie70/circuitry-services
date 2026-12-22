@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "google-bigquery",
+    "label": "Bigquery",
+    "category": "Data",
+    "icon": "google-bigquery",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

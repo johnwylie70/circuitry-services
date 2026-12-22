@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "docusign",
+    "label": "DocuSign",
+    "category": "Productivity",
+    "icon": "docusign",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

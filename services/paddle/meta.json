@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "paddle",
+    "label": "Paddle",
+    "category": "Finance",
+    "icon": "paddle",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

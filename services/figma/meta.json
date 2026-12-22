@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "figma",
+    "label": "Figma",
+    "category": "Productivity",
+    "icon": "figma",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

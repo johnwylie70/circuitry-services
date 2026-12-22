@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "docker",
+    "label": "Docker",
+    "category": "Developer",
+    "icon": "docker",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "ipinfo",
+    "label": "IPinfo",
+    "category": "Data",
+    "icon": "ipinfo",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

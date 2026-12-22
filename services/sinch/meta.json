@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "sinch",
+    "label": "Sms",
+    "category": "Communication",
+    "icon": "sinch",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

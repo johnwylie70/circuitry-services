@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "knock",
+    "label": "Knock",
+    "category": "Communication",
+    "icon": "knock",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

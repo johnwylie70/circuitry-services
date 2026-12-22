@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "msg91",
+    "label": "Msg91",
+    "category": "Communication",
+    "icon": "msg91",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

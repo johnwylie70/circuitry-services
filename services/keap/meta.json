@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "keap",
+    "label": "Keap",
+    "category": "CRM",
+    "icon": "keap",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

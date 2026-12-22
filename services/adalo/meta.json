@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "adalo",
+    "label": "Adalo",
+    "category": "Developer",
+    "icon": "adalo",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

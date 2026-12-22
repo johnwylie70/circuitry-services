@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "amberdata",
+    "label": "Market",
+    "category": "Crypto",
+    "icon": "amberdata",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

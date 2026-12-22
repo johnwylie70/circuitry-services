@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "aws-iam",
+    "label": "Aws Iam",
+    "category": "Developer",
+    "icon": "aws-iam",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

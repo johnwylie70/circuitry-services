@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "freshworkscrm",
+    "label": "Freshworks Crm",
+    "category": "CRM",
+    "icon": "freshworkscrm",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

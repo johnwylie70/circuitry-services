@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "firecrawl",
+    "label": "Firecrawl",
+    "category": "Data",
+    "icon": "firecrawl",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

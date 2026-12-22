@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "mailersend",
+    "label": "MailerSend",
+    "category": "Communication",
+    "icon": "mailersend",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

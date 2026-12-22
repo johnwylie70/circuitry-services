@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "chargify",
+    "label": "Chargify",
+    "category": "Finance",
+    "icon": "chargify",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

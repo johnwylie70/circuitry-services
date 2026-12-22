@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "bamboohr",
+    "label": "BambooHR",
+    "category": "Productivity",
+    "icon": "bamboohr",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

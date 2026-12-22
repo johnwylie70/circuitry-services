@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "coincheck",
+    "label": "Coincheck Crypto Exchange",
+    "category": "Crypto",
+    "icon": "coincheck",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

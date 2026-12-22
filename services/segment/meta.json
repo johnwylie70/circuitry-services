@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "segment",
+    "label": "Segment",
+    "category": "Developer",
+    "icon": "segment",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "onesignal",
+    "label": "OneSignal",
+    "category": "Communication",
+    "icon": "onesignal",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

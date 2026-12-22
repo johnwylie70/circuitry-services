@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "mem0",
+    "label": "Mem0",
+    "category": "Developer",
+    "icon": "mem0",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

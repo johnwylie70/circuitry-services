@@ -1,0 +1,1160 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Travis CI",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.travis-ci.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "apiKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "Authorization",
+        "description": "Enter your Travis CI API token prefixed with \"token \" — e.g. \"token abc123\""
+      }
+    }
+  },
+  "security": [
+    {
+      "apiKey": []
+    }
+  ],
+  "paths": {
+    "/repos": {
+      "get": {
+        "operationId": "listRepos",
+        "summary": "List repositories for the authenticated user",
+        "tags": [
+          "Repositories"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "repositories": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "integer"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "slug": {
+                            "type": "string"
+                          },
+                          "active": {
+                            "type": "boolean"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/repo/{repository.slug}": {
+      "get": {
+        "operationId": "getRepo",
+        "summary": "Get repository details",
+        "tags": [
+          "Repositories"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "integer"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "slug": {
+                      "type": "string"
+                    },
+                    "active": {
+                      "type": "boolean"
+                    },
+                    "default_branch": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "repository.slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Owner/repo slug (URL-encoded), e.g. my-org%2Fmy-repo"
+          }
+        ]
+      },
+      "patch": {
+        "operationId": "updateRepo",
+        "summary": "Update repository settings",
+        "tags": [
+          "Repositories"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "repository.slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "repository": {
+                    "auto_cancel_pull_requests": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/repo/{repository.slug}/branches": {
+      "get": {
+        "operationId": "listRepoBranches",
+        "summary": "List branches for a repository",
+        "tags": [
+          "Branches"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "branches": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "exists_on_github": {
+                            "type": "boolean"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "repository.slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/repo/{repository.slug}/builds": {
+      "get": {
+        "operationId": "listBuilds",
+        "summary": "List builds for a repository",
+        "tags": [
+          "Builds"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "builds": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "integer"
+                          },
+                          "number": {
+                            "type": "string"
+                          },
+                          "state": {
+                            "type": "string"
+                          },
+                          "branch": {
+                            "type": "object"
+                          },
+                          "commit": {
+                            "type": "object"
+                          },
+                          "started_at": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "repository.slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "offset",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sort_by",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/build/{build.id}": {
+      "get": {
+        "operationId": "getBuild",
+        "summary": "Get details of a specific build",
+        "tags": [
+          "Builds"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "integer"
+                    },
+                    "number": {
+                      "type": "string"
+                    },
+                    "state": {
+                      "type": "string"
+                    },
+                    "duration": {
+                      "type": "integer"
+                    },
+                    "event_type": {
+                      "type": "string"
+                    },
+                    "commit": {
+                      "type": "object"
+                    },
+                    "jobs": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "build.id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "include",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/build/{build.id}/cancel": {
+      "post": {
+        "operationId": "cancelBuild",
+        "summary": "Cancel a running build",
+        "tags": [
+          "Builds"
+        ],
+        "responses": {
+          "200": {
+            "description": "Build cancelled"
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "build.id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/build/{build.id}/restart": {
+      "post": {
+        "operationId": "restartBuild",
+        "summary": "Restart a build",
+        "tags": [
+          "Builds"
+        ],
+        "responses": {
+          "200": {
+            "description": "Build restarted"
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "build.id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/job/{job.id}": {
+      "get": {
+        "operationId": "getJob",
+        "summary": "Get details of a specific job",
+        "tags": [
+          "Jobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "integer"
+                    },
+                    "state": {
+                      "type": "string"
+                    },
+                    "started_at": {
+                      "type": "string"
+                    },
+                    "finished_at": {
+                      "type": "string"
+                    },
+                    "build": {
+                      "type": "object"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "job.id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/job/{job.id}/cancel": {
+      "post": {
+        "operationId": "cancelJob",
+        "summary": "Cancel a running job",
+        "tags": [
+          "Jobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "Job cancelled"
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "job.id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/job/{job.id}/restart": {
+      "post": {
+        "operationId": "restartJob",
+        "summary": "Restart a job",
+        "tags": [
+          "Jobs"
+        ],
+        "responses": {
+          "200": {
+            "description": "Job restarted"
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "job.id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/repo/{repository.slug}/env_vars": {
+      "get": {
+        "operationId": "listEnvVars",
+        "summary": "List environment variables for a repository",
+        "tags": [
+          "Environment Variables"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "env_vars": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "public": {
+                            "type": "boolean"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "repository.slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "post": {
+        "operationId": "createEnvVar",
+        "summary": "Create an environment variable for a repository",
+        "tags": [
+          "Environment Variables"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "repository.slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "env_var": {
+                    "name": "MY_VAR",
+                    "value": "secret",
+                    "public": false
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/env_var/{env_var.id}": {
+      "patch": {
+        "operationId": "updateEnvVar",
+        "summary": "Update an environment variable",
+        "tags": [
+          "Environment Variables"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "env_var.id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "env_var": {
+                    "value": "new-secret",
+                    "public": false
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "operationId": "deleteEnvVar",
+        "summary": "Delete an environment variable",
+        "tags": [
+          "Environment Variables"
+        ],
+        "responses": {
+          "204": {
+            "description": "Deleted"
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "env_var.id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/repo/{repository.slug}/crons": {
+      "get": {
+        "operationId": "listCrons",
+        "summary": "List cron jobs for a repository",
+        "tags": [
+          "Crons"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "crons": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "integer"
+                          },
+                          "interval": {
+                            "type": "string"
+                          },
+                          "dont_run_if_recent_build_exists": {
+                            "type": "boolean"
+                          },
+                          "next_run": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "repository.slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/repo/{repository.slug}/branch/{branch.name}/cron": {
+      "post": {
+        "operationId": "createCron",
+        "summary": "Create a cron job for a branch",
+        "tags": [
+          "Crons"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "repository.slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "branch.name",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "cron": {
+                    "interval": "weekly",
+                    "dont_run_if_recent_build_exists": true
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/job/{job.id}/log": {
+      "get": {
+        "operationId": "getJobLog",
+        "summary": "Get log output for a job",
+        "tags": [
+          "Logs"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "integer"
+                    },
+                    "content": {
+                      "type": "string"
+                    },
+                    "log_parts": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          },
+          {
+            "name": "job.id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/user": {
+      "get": {
+        "operationId": "getUser",
+        "summary": "Get the current authenticated user",
+        "tags": [
+          "User"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "integer"
+                    },
+                    "login": {
+                      "type": "string"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "email": {
+                      "type": "string"
+                    },
+                    "is_syncing": {
+                      "type": "boolean"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          }
+        ]
+      }
+    },
+    "/lint": {
+      "post": {
+        "operationId": "lintConfig",
+        "summary": "Validate a .travis.yml configuration file",
+        "tags": [
+          "Config"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "warnings": {
+                      "type": "array",
+                      "items": {
+                        "type": "object"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "content": "language: node_js\nnode_js:\n  - \"18\"\n"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "Travis-API-Version",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "3"
+            },
+            "description": "API version (must be 3)"
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "travisci",
+    "label": "Travis Ci",
+    "category": "Developer",
+    "icon": "travisci",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

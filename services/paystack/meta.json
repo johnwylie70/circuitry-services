@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "paystack",
+    "label": "Paystack",
+    "category": "Finance",
+    "icon": "paystack",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "wrike",
+    "label": "Wrike",
+    "category": "Productivity",
+    "icon": "wrike",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

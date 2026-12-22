@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "defillama",
+    "label": "Defillama",
+    "category": "Crypto",
+    "icon": "defillama",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

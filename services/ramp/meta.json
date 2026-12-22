@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "ramp",
+    "label": "Ramp",
+    "category": "Finance",
+    "icon": "ramp",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

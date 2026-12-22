@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "ably",
+    "label": "Ably",
+    "category": "Communication",
+    "icon": "ably",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

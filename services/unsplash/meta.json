@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "unsplash",
+    "label": "Unsplash",
+    "category": "Media",
+    "icon": "unsplash",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

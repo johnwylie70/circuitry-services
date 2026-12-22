@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "dydx",
+    "label": "Indexer",
+    "category": "Crypto",
+    "icon": "dydx",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

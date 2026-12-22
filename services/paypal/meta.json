@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "paypal",
+    "label": "Paypal",
+    "category": "Finance",
+    "icon": "paypal",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

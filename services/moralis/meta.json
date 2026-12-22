@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "moralis",
+    "label": "Evm",
+    "category": "Crypto",
+    "icon": "moralis",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

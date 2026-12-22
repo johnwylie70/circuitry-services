@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "jina",
+    "label": "Jina Search Foundation",
+    "category": "Data",
+    "icon": "jina",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

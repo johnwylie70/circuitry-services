@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "replicate",
+    "label": "Replicate",
+    "category": "Data",
+    "icon": "replicate",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

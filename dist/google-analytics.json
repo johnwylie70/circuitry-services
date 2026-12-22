@@ -1,0 +1,917 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Google Analytics",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://analyticsdata.googleapis.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "oauth": {
+        "type": "oauth2",
+        "flows": {
+          "authorizationCode": {
+            "authorizationUrl": "https://accounts.google.com/o/oauth2/v2/auth",
+            "tokenUrl": "https://oauth2.googleapis.com/token",
+            "scopes": {
+              "https://www.googleapis.com/auth/analytics.readonly": "https://www.googleapis.com/auth/analytics.readonly"
+            }
+          }
+        }
+      }
+    }
+  },
+  "security": [
+    {
+      "oauth": []
+    }
+  ],
+  "paths": {
+    "/v1beta/{property}:runReport": {
+      "post": {
+        "operationId": "runReport",
+        "summary": "Run an analytics report",
+        "tags": [
+          "Reports"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "property",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "GA4 property resource name, e.g. \"properties/123\""
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "dimensions": [
+                    {
+                      "name": "date"
+                    },
+                    {
+                      "name": "country"
+                    }
+                  ],
+                  "metrics": [
+                    {
+                      "name": "sessions"
+                    },
+                    {
+                      "name": "activeUsers"
+                    }
+                  ],
+                  "dateRanges": [
+                    {
+                      "startDate": "30daysAgo",
+                      "endDate": "today"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1beta/{property}:runRealtimeReport": {
+      "post": {
+        "operationId": "runRealtimeReport",
+        "summary": "Run a realtime analytics report",
+        "tags": [
+          "Reports"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "property",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "GA4 property resource name, e.g. \"properties/123\""
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "dimensions": [
+                    {
+                      "name": "country"
+                    }
+                  ],
+                  "metrics": [
+                    {
+                      "name": "activeUsers"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1beta/{property}:runPivotReport": {
+      "post": {
+        "operationId": "runPivotReport",
+        "summary": "Run a pivot analytics report",
+        "tags": [
+          "Reports"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "property",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "GA4 property resource name, e.g. \"properties/123\""
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "dimensions": [
+                    {
+                      "name": "browser"
+                    },
+                    {
+                      "name": "country"
+                    }
+                  ],
+                  "metrics": [
+                    {
+                      "name": "sessions"
+                    }
+                  ],
+                  "pivots": [
+                    {
+                      "fieldNames": [
+                        "browser"
+                      ],
+                      "limit": 5
+                    },
+                    {
+                      "fieldNames": [
+                        "country"
+                      ],
+                      "limit": 250
+                    }
+                  ],
+                  "dateRanges": [
+                    {
+                      "startDate": "30daysAgo",
+                      "endDate": "today"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1beta/{property}:batchRunReports": {
+      "post": {
+        "operationId": "batchRunReports",
+        "summary": "Run multiple analytics reports in a single request",
+        "tags": [
+          "Reports"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "property",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "GA4 property resource name, e.g. \"properties/123\""
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "requests": [
+                    {
+                      "dimensions": [
+                        {
+                          "name": "date"
+                        }
+                      ],
+                      "metrics": [
+                        {
+                          "name": "sessions"
+                        }
+                      ],
+                      "dateRanges": [
+                        {
+                          "startDate": "7daysAgo",
+                          "endDate": "today"
+                        }
+                      ]
+                    },
+                    {
+                      "dimensions": [
+                        {
+                          "name": "country"
+                        }
+                      ],
+                      "metrics": [
+                        {
+                          "name": "activeUsers"
+                        }
+                      ],
+                      "dateRanges": [
+                        {
+                          "startDate": "7daysAgo",
+                          "endDate": "today"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1beta/properties/{propertyId}/metadata": {
+      "get": {
+        "operationId": "getMetadata",
+        "summary": "Get available dimensions and metrics for a property",
+        "tags": [
+          "Metadata"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "propertyId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "GA4 property ID (numeric), e.g. \"123456\""
+          }
+        ]
+      }
+    },
+    "/v1beta/{property}:checkCompatibility": {
+      "post": {
+        "operationId": "checkCompatibility",
+        "summary": "Check if dimensions and metrics are compatible in a report",
+        "tags": [
+          "Reports"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "property",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "GA4 property resource name, e.g. \"properties/123\""
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "dimensions": [
+                    {
+                      "name": "country"
+                    }
+                  ],
+                  "metrics": [
+                    {
+                      "name": "sessions"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1beta/accountSummaries": {
+      "get": {
+        "operationId": "listAccountSummaries",
+        "summary": "List accessible GA4 account and property summaries",
+        "tags": [
+          "Accounts"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "accountSummaries": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "displayName": {
+                            "type": "string"
+                          },
+                          "account": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pageToken",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/v1beta/properties": {
+      "get": {
+        "operationId": "listProperties",
+        "summary": "List GA4 properties under an account",
+        "tags": [
+          "Properties"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "properties": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "displayName": {
+                            "type": "string"
+                          },
+                          "industryCategory": {
+                            "type": "string"
+                          },
+                          "timeZone": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "filter",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Filter expression, e.g. \"ancestor:accounts/123\""
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "pageToken",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/v1beta/{parent}/dataStreams": {
+      "get": {
+        "operationId": "listDataStreams",
+        "summary": "List data streams on a GA4 property",
+        "tags": [
+          "DataStreams"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "dataStreams": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "displayName": {
+                            "type": "string"
+                          },
+                          "type": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "parent",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Parent property, e.g. \"properties/123\""
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/v1beta/{parent}/keyEvents": {
+      "get": {
+        "operationId": "listConversionEvents",
+        "summary": "List key events (conversions) on a GA4 property",
+        "tags": [
+          "KeyEvents"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "keyEvents": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "eventName": {
+                            "type": "string"
+                          },
+                          "deletable": {
+                            "type": "boolean"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "parent",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Parent property, e.g. \"properties/123\""
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "post": {
+        "operationId": "createConversionEvent",
+        "summary": "Create a key event (conversion) on a GA4 property",
+        "tags": [
+          "KeyEvents"
+        ],
+        "responses": {
+          "200": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "parent",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Parent property, e.g. \"properties/123\""
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "eventName": "purchase",
+                  "countingMethod": "ONCE_PER_EVENT"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1beta/{parent}/customDimensions": {
+      "get": {
+        "operationId": "listCustomDimensions",
+        "summary": "List custom dimensions on a GA4 property",
+        "tags": [
+          "CustomDimensions"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "customDimensions": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "parameterName": {
+                            "type": "string"
+                          },
+                          "displayName": {
+                            "type": "string"
+                          },
+                          "scope": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "parent",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Parent property, e.g. \"properties/123\""
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "post": {
+        "operationId": "createCustomDimension",
+        "summary": "Create a custom dimension on a GA4 property",
+        "tags": [
+          "CustomDimensions"
+        ],
+        "responses": {
+          "200": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "parent",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Parent property, e.g. \"properties/123\""
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "parameterName": "my_custom_param",
+                  "displayName": "My Custom Dimension",
+                  "scope": "EVENT"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1beta/{parent}/customMetrics": {
+      "get": {
+        "operationId": "listCustomMetrics",
+        "summary": "List custom metrics on a GA4 property",
+        "tags": [
+          "CustomMetrics"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "customMetrics": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "name": {
+                            "type": "string"
+                          },
+                          "parameterName": {
+                            "type": "string"
+                          },
+                          "displayName": {
+                            "type": "string"
+                          },
+                          "measurementUnit": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "parent",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Parent property, e.g. \"properties/123\""
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      },
+      "post": {
+        "operationId": "createCustomMetric",
+        "summary": "Create a custom metric on a GA4 property",
+        "tags": [
+          "CustomMetrics"
+        ],
+        "responses": {
+          "200": {
+            "description": "Created",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "parent",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Parent property, e.g. \"properties/123\""
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "parameterName": "my_custom_metric",
+                  "displayName": "My Custom Metric",
+                  "scope": "EVENT",
+                  "measurementUnit": "STANDARD"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "google-analytics",
+    "label": "Google Analytics",
+    "category": "Marketing",
+    "icon": "google-analytics",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

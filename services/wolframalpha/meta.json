@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "wolframalpha",
+    "label": "Wolfram Alpha",
+    "category": "Data",
+    "icon": "wolframalpha",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

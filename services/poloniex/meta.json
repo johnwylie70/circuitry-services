@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "poloniex",
+    "label": "Poloniex",
+    "category": "Crypto",
+    "icon": "poloniex",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

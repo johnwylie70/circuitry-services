@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "cryptocompare",
+    "label": "Cryptocompare",
+    "category": "Crypto",
+    "icon": "cryptocompare",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

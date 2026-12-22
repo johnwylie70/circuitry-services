@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "cockpit",
+    "label": "Cockpit",
+    "category": "Developer",
+    "icon": "cockpit",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

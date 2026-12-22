@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "zohocrm",
+    "label": "Records",
+    "category": "CRM",
+    "icon": "zohocrm",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

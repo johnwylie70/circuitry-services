@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "sentry",
+    "label": "Sentry",
+    "category": "Developer",
+    "icon": "sentry",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

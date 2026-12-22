@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "invoiceninja",
+    "label": "Invoice Ninja",
+    "category": "Finance",
+    "icon": "invoiceninja",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

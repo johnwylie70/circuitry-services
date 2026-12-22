@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "misp",
+    "label": "Misp",
+    "category": "Developer",
+    "icon": "misp",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

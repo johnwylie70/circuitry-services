@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "smtp2go",
+    "label": "SMTP2GO",
+    "category": "Communication",
+    "icon": "smtp2go",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

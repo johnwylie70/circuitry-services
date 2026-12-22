@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "etherscan",
+    "label": "Etherscan",
+    "category": "Crypto",
+    "icon": "etherscan",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

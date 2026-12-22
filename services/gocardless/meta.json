@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "gocardless",
+    "label": "GoCardless",
+    "category": "Finance",
+    "icon": "gocardless",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

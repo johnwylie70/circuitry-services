@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "cowswap",
+    "label": "Order Book",
+    "category": "Crypto",
+    "icon": "cowswap",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

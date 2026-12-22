@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "raydium",
+    "label": "Raydium",
+    "category": "Crypto",
+    "icon": "raydium",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

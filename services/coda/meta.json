@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "coda",
+    "label": "Coda",
+    "category": "Productivity",
+    "icon": "coda",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

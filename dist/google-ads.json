@@ -1,0 +1,1180 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Google Ads",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://googleads.googleapis.com/v25"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "oauth": {
+        "type": "oauth2",
+        "flows": {
+          "authorizationCode": {
+            "authorizationUrl": "https://accounts.google.com/o/oauth2/v2/auth",
+            "tokenUrl": "https://oauth2.googleapis.com/token",
+            "scopes": {
+              "https://www.googleapis.com/auth/adwords": "https://www.googleapis.com/auth/adwords"
+            }
+          }
+        }
+      }
+    }
+  },
+  "security": [
+    {
+      "oauth": []
+    }
+  ],
+  "paths": {
+    "/customers/{customer_id}/googleAds:search": {
+      "post": {
+        "operationId": "searchAds",
+        "summary": "Query campaigns, ads, and metrics using GAQL",
+        "tags": [
+          "Query"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "query": "SELECT campaign.id, campaign.name, campaign.status, metrics.impressions, metrics.clicks FROM campaign WHERE campaign.status = 'ENABLED'"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers/{customer_id}/googleAds:searchStream": {
+      "post": {
+        "operationId": "searchAdsStream",
+        "summary": "Stream large query results without pagination",
+        "tags": [
+          "Query"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "query": "SELECT ad_group.id, ad_group.name, metrics.cost_micros FROM ad_group"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers:listAccessibleCustomers": {
+      "get": {
+        "operationId": "listAccessibleCustomers",
+        "summary": "List all customer accounts accessible to the authenticated user",
+        "tags": [
+          "Customers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "resourceNames": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          }
+        ]
+      }
+    },
+    "/customers/{customer_id}:mutate": {
+      "post": {
+        "operationId": "updateCustomer",
+        "summary": "Update customer account settings",
+        "tags": [
+          "Customers"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "customer": {
+                    "descriptiveName": "My Account",
+                    "trackingUrlTemplate": ""
+                  },
+                  "updateMask": "descriptiveName"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers/{customer_id}/campaigns:mutate": {
+      "post": {
+        "operationId": "mutateCampaigns",
+        "summary": "Create, update, enable, or disable campaigns",
+        "tags": [
+          "Campaigns"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "operations": [
+                    {
+                      "create": {
+                        "name": "Summer Sale Campaign",
+                        "status": "PAUSED",
+                        "advertisingChannelType": "SEARCH",
+                        "campaignBudget": "customers/123456789/campaignBudgets/987654321",
+                        "manualCpc": {}
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers/{customer_id}/campaignBudgets:mutate": {
+      "post": {
+        "operationId": "mutateCampaignBudgets",
+        "summary": "Create or update campaign budgets and daily spending limits",
+        "tags": [
+          "Budgets"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "operations": [
+                    {
+                      "create": {
+                        "name": "Daily Budget $50",
+                        "amountMicros": "50000000",
+                        "deliveryMethod": "STANDARD"
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers/{customer_id}/adGroups:mutate": {
+      "post": {
+        "operationId": "mutateAdGroups",
+        "summary": "Create, update, enable, or disable ad groups",
+        "tags": [
+          "Ad Groups"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "operations": [
+                    {
+                      "create": {
+                        "name": "Branded Keywords",
+                        "status": "ENABLED",
+                        "campaign": "customers/123456789/campaigns/111222333",
+                        "type": "SEARCH_STANDARD"
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers/{customer_id}/ads:mutate": {
+      "post": {
+        "operationId": "mutateAds",
+        "summary": "Create, update, or remove individual ads",
+        "tags": [
+          "Ads"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "operations": [
+                    {
+                      "create": {
+                        "type": "RESPONSIVE_SEARCH_AD",
+                        "responsiveSearchAd": {
+                          "headlines": [
+                            {
+                              "text": "Best Deals Online"
+                            },
+                            {
+                              "text": "Shop Now"
+                            }
+                          ],
+                          "descriptions": [
+                            {
+                              "text": "Find great products at great prices."
+                            }
+                          ]
+                        },
+                        "finalUrls": [
+                          "https://example.com/sale"
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers/{customer_id}/googleAds:mutate": {
+      "post": {
+        "operationId": "mutateResources",
+        "summary": "Create, update, or remove ads and related resources in bulk",
+        "tags": [
+          "Bulk"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "mutateOperations": [
+                    {
+                      "campaignOperation": {
+                        "create": {
+                          "name": "New Campaign",
+                          "status": "PAUSED"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers/{customer_id}/adGroupCriteria:mutate": {
+      "post": {
+        "operationId": "mutateAdGroupCriteria",
+        "summary": "Create, update, or remove targeting criteria and keywords",
+        "tags": [
+          "Targeting"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "operations": [
+                    {
+                      "create": {
+                        "adGroup": "customers/123456789/adGroups/111222333",
+                        "status": "ENABLED",
+                        "keyword": {
+                          "text": "running shoes",
+                          "matchType": "BROAD"
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers/{customer_id}:generateKeywordIdeas": {
+      "post": {
+        "operationId": "generateKeywordIdeas",
+        "summary": "Generate keyword ideas based on seed keywords or website",
+        "tags": [
+          "Keyword Planning"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "language": "languageConstants/1000",
+                  "geoTargetConstants": [
+                    "geoTargetConstants/2840"
+                  ],
+                  "keywordSeed": {
+                    "keywords": [
+                      "running shoes",
+                      "sneakers"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers/{customer_id}/biddingStrategies:mutate": {
+      "post": {
+        "operationId": "mutateBiddingStrategies",
+        "summary": "Create or update automated bidding strategies (CPC, CPL, ROAS)",
+        "tags": [
+          "Bidding"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "operations": [
+                    {
+                      "create": {
+                        "name": "Target ROAS 3x",
+                        "type": "TARGET_ROAS",
+                        "targetRoas": {
+                          "targetRoas": 3
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers/{customer_id}/conversionActions:mutate": {
+      "post": {
+        "operationId": "mutateConversionActions",
+        "summary": "Create, update, or remove conversion tracking actions",
+        "tags": [
+          "Conversions"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "operations": [
+                    {
+                      "create": {
+                        "name": "Purchase",
+                        "type": "WEBPAGE",
+                        "status": "ENABLED",
+                        "category": "PURCHASE",
+                        "valueSettings": {
+                          "defaultValue": 0,
+                          "alwaysUseDefaultValue": false
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers/{customer_id}:uploadClickConversions": {
+      "post": {
+        "operationId": "uploadClickConversions",
+        "summary": "Upload offline click-based conversions",
+        "tags": [
+          "Conversions"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "conversions": [
+                    {
+                      "gclid": "TeSter-123",
+                      "conversionAction": "customers/123456789/conversionActions/987654321",
+                      "conversionDateTime": "2026-06-11 12:00:00+00:00",
+                      "conversionValue": 49.99,
+                      "currencyCode": "USD"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers/{customer_id}/userLists:mutate": {
+      "post": {
+        "operationId": "mutateUserLists",
+        "summary": "Create, update, or remove remarketing lists",
+        "tags": [
+          "Audiences"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "operations": [
+                    {
+                      "create": {
+                        "name": "Website Visitors - 30 Days",
+                        "membershipLifeSpan": 30,
+                        "crmBasedUserList": {}
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/customers/{customer_id}:generateAudienceCompositionInsights": {
+      "post": {
+        "operationId": "searchAudienceInsights",
+        "summary": "Get audience composition insights for targeting optimization",
+        "tags": [
+          "Audiences"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "customer_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads customer account ID (without hyphens)"
+          },
+          {
+            "name": "developer-token",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Google Ads developer token"
+          },
+          {
+            "name": "login-customer-id",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Manager account ID (for MCC access)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "audience": {
+                    "topicAudienceCombinations": [
+                      {
+                        "topics": [
+                          {
+                            "userInterest": {
+                              "userInterestCategory": "userInterests/92"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  "dimensions": [
+                    "AGE_RANGE",
+                    "GENDER",
+                    "AFFINITY_USER_INTEREST"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "google-ads",
+    "label": "Google Ads",
+    "category": "Marketing",
+    "icon": "google-ads",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

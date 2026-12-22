@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "nasa",
+    "label": "Nasa",
+    "category": "Data",
+    "icon": "nasa",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

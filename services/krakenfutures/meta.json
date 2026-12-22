@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "krakenfutures",
+    "label": "Kraken",
+    "category": "Crypto",
+    "icon": "krakenfutures",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

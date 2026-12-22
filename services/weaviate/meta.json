@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "weaviate",
+    "label": "Weaviate",
+    "category": "Data",
+    "icon": "weaviate",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

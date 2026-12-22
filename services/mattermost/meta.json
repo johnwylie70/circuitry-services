@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "mattermost",
+    "label": "Mattermost",
+    "category": "Communication",
+    "icon": "mattermost",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

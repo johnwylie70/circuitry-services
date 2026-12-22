@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "supabase",
+    "label": "Supabase",
+    "category": "Developer",
+    "icon": "supabase",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

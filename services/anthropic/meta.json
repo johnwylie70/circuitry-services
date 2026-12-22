@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "anthropic",
+    "label": "Anthropic",
+    "category": "Data",
+    "icon": "anthropic",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

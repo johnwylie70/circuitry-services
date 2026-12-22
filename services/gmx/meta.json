@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "gmx",
+    "label": "Gmx Io Gmx",
+    "category": "Crypto",
+    "icon": "gmx",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

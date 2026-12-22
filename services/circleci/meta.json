@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "circleci",
+    "label": "CircleCI",
+    "category": "Developer",
+    "icon": "circleci",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

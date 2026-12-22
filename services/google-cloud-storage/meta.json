@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "google-cloud-storage",
+    "label": "Google Cloud Storage",
+    "category": "Developer",
+    "icon": "google-cloud-storage",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

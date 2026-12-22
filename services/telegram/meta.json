@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "telegram",
+    "label": "Telegram",
+    "category": "Communication",
+    "icon": "telegram",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

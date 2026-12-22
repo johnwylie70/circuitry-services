@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "alchemy",
+    "label": "Prices",
+    "category": "Crypto",
+    "icon": "alchemy",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

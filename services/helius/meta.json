@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "helius",
+    "label": "Photon Indexer",
+    "category": "Crypto",
+    "icon": "helius",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

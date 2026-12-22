@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "thehive",
+    "label": "Thehive",
+    "category": "Developer",
+    "icon": "thehive",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

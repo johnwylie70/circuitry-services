@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "orca",
+    "label": "Orca",
+    "category": "Crypto",
+    "icon": "orca",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

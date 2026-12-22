@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "posthog",
+    "label": "PostHog",
+    "category": "Developer",
+    "icon": "posthog",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

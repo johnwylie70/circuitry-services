@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "teamwork",
+    "label": "Teamwork Connector",
+    "category": "Productivity",
+    "icon": "teamwork",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "honeycomb",
+    "label": "Honeycomb",
+    "category": "Developer",
+    "icon": "honeycomb",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

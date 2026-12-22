@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "aws-lambda",
+    "label": "Aws Lambda",
+    "category": "Developer",
+    "icon": "aws-lambda",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

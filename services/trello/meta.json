@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "trello",
+    "label": "Trello",
+    "category": "Productivity",
+    "icon": "trello",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

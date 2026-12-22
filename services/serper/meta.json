@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "serper",
+    "label": "Serper Dev Openapi",
+    "category": "Data",
+    "icon": "serper",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "yourls",
+    "label": "Yourls",
+    "category": "Developer",
+    "icon": "yourls",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

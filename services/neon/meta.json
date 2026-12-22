@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "neon",
+    "label": "Neon",
+    "category": "Developer",
+    "icon": "neon",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

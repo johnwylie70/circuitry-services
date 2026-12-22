@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "deepgram",
+    "label": "Deepgram",
+    "category": "Data",
+    "icon": "deepgram",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

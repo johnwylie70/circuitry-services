@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "qdrant",
+    "label": "Qdrant",
+    "category": "Data",
+    "icon": "qdrant",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

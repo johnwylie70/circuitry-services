@@ -1,0 +1,937 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "DHL",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api-eu.dhl.com"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "apiKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "DHL-API-Key"
+      }
+    }
+  },
+  "security": [
+    {
+      "apiKey": []
+    }
+  ],
+  "paths": {
+    "/track/shipments": {
+      "get": {
+        "operationId": "trackShipment",
+        "summary": "Track a DHL shipment by tracking number",
+        "tags": [
+          "Tracking"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "shipments": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "service": {
+                            "type": "string"
+                          },
+                          "status": {
+                            "type": "object",
+                            "properties": {
+                              "timestamp": {
+                                "type": "string"
+                              },
+                              "status": {
+                                "type": "string"
+                              },
+                              "description": {
+                                "type": "string"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "trackingNumber",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "service",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "originCountryCode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "destinationCountryCode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "language",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/tracking/push/v1/subscriptions": {
+      "post": {
+        "operationId": "createTrackingSubscription",
+        "summary": "Subscribe to real-time DHL shipment tracking updates via webhook",
+        "tags": [
+          "Tracking Webhooks"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "trackingNumbers": [
+                    "1234567890"
+                  ],
+                  "webhookUrl": "https://your-app.example.com/webhooks/dhl",
+                  "secret": "your-webhook-secret"
+                }
+              }
+            }
+          }
+        }
+      },
+      "get": {
+        "operationId": "listTrackingSubscriptions",
+        "summary": "List all active DHL tracking webhook subscriptions",
+        "tags": [
+          "Tracking Webhooks"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "subscriptions": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "subscriptionId": {
+                            "type": "string"
+                          },
+                          "trackingNumber": {
+                            "type": "string"
+                          },
+                          "webhookUrl": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tracking/push/v1/subscriptions/{subscriptionId}": {
+      "delete": {
+        "operationId": "deleteTrackingSubscription",
+        "summary": "Delete a DHL tracking webhook subscription",
+        "tags": [
+          "Tracking Webhooks"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "subscriptionId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/mydhlapi/shipments": {
+      "post": {
+        "operationId": "createExpressShipment",
+        "summary": "Create a DHL Express shipment and generate label",
+        "tags": [
+          "Express Shipments"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "plannedShippingDateAndTime": "2026-01-15T14:00:31GMT+01:00",
+                  "pickup": {
+                    "isRequested": false
+                  },
+                  "productCode": "P",
+                  "accounts": [
+                    {
+                      "typeCode": "shipper",
+                      "number": "123456789"
+                    }
+                  ],
+                  "shipper": {
+                    "postalAddress": {
+                      "postalCode": "14800",
+                      "cityName": "Prague",
+                      "countryCode": "CZ",
+                      "addressLine1": "1 My Street"
+                    },
+                    "contactInformation": {
+                      "email": "shipper@example.com",
+                      "phone": "+1234567890",
+                      "companyName": "Shipper Co",
+                      "fullName": "John Doe"
+                    }
+                  },
+                  "recipient": {
+                    "postalAddress": {
+                      "postalCode": "10001",
+                      "cityName": "New York",
+                      "countryCode": "US",
+                      "addressLine1": "123 Main St"
+                    },
+                    "contactInformation": {
+                      "email": "recipient@example.com",
+                      "phone": "+19876543210",
+                      "fullName": "Jane Smith"
+                    }
+                  },
+                  "content": {
+                    "packages": [
+                      {
+                        "weight": 1,
+                        "dimensions": {
+                          "length": 20,
+                          "width": 15,
+                          "height": 10
+                        }
+                      }
+                    ],
+                    "description": "Documents",
+                    "incoterm": "DAP",
+                    "isCustomsDeclarable": false
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mydhlapi/tracking": {
+      "get": {
+        "operationId": "trackExpressShipment",
+        "summary": "Track a DHL Express shipment (MyDHL API)",
+        "tags": [
+          "Express Shipments"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "shipmentTrackingNumber",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "trackingView",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "levelOfDetail",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/mydhlapi/rates": {
+      "post": {
+        "operationId": "getExpressRates",
+        "summary": "Get DHL Express shipping rates for an origin-destination pair",
+        "tags": [
+          "Express Pricing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "products": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "productCode": {
+                            "type": "string"
+                          },
+                          "productName": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "customerDetails": {
+                    "shipperDetails": {
+                      "postalCode": "14800",
+                      "cityName": "Prague",
+                      "countryCode": "CZ",
+                      "addressLine1": "1 My Street"
+                    },
+                    "receiverDetails": {
+                      "postalCode": "10001",
+                      "cityName": "New York",
+                      "countryCode": "US",
+                      "addressLine1": "123 Main St"
+                    }
+                  },
+                  "accounts": [
+                    {
+                      "typeCode": "shipper",
+                      "number": "123456789"
+                    }
+                  ],
+                  "plannedShippingDateAndTime": "2026-01-15T14:00:31GMT+01:00",
+                  "unitOfMeasurement": "metric",
+                  "packages": [
+                    {
+                      "weight": 1,
+                      "dimensions": {
+                        "length": 20,
+                        "width": 15,
+                        "height": 10
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mydhlapi/products": {
+      "post": {
+        "operationId": "getExpressProducts",
+        "summary": "Retrieve available DHL Express products for a shipment route",
+        "tags": [
+          "Express Pricing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "products": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "productCode": {
+                            "type": "string"
+                          },
+                          "productName": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "customerDetails": {
+                    "shipperDetails": {
+                      "postalCode": "14800",
+                      "countryCode": "CZ"
+                    },
+                    "receiverDetails": {
+                      "postalCode": "10001",
+                      "countryCode": "US"
+                    }
+                  },
+                  "plannedShippingDateAndTime": "2026-01-15T14:00:31GMT+01:00",
+                  "packages": [
+                    {
+                      "weight": 1,
+                      "dimensions": {
+                        "length": 20,
+                        "width": 15,
+                        "height": 10
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mydhlapi/pickups": {
+      "post": {
+        "operationId": "bookExpressPickup",
+        "summary": "Book a DHL Express pickup at origin address",
+        "tags": [
+          "Express Pickups"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "plannedPickupDateAndTime": "2026-01-15T14:00:31GMT+01:00",
+                  "accounts": [
+                    {
+                      "typeCode": "shipper",
+                      "number": "123456789"
+                    }
+                  ],
+                  "pickupDetails": {
+                    "postalAddress": {
+                      "postalCode": "14800",
+                      "cityName": "Prague",
+                      "countryCode": "CZ",
+                      "addressLine1": "1 My Street"
+                    },
+                    "contactInformation": {
+                      "phone": "+1234567890",
+                      "fullName": "John Doe",
+                      "companyName": "Shipper Co",
+                      "email": "shipper@example.com"
+                    }
+                  },
+                  "pickupLocationDetails": {
+                    "closingTime": "18:00",
+                    "weight": {
+                      "provided": 2,
+                      "unitOfMeasurement": "metric"
+                    },
+                    "quantity": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mydhlapi/pickups/{dispatchConfirmationNumber}": {
+      "patch": {
+        "operationId": "updateExpressPickup",
+        "summary": "Update a DHL Express pickup booking",
+        "tags": [
+          "Express Pickups"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "dispatchConfirmationNumber",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "plannedPickupDateAndTime": "2026-01-16T14:00:31GMT+01:00"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "operationId": "cancelExpressPickup",
+        "summary": "Cancel a DHL Express pickup booking",
+        "tags": [
+          "Express Pickups"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "dispatchConfirmationNumber",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/mydhlapi/address-validate": {
+      "post": {
+        "operationId": "validateAddress",
+        "summary": "Validate DHL pickup and delivery capabilities at an address",
+        "tags": [
+          "Address"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "type": "delivery",
+                  "countryCode": "US",
+                  "postalCode": "10001",
+                  "cityName": "New York",
+                  "streetAddress": "123 Main St"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mydhlapi/landed-cost": {
+      "post": {
+        "operationId": "calculateLandedCost",
+        "summary": "Calculate duties and taxes (landed cost) for a DHL shipment",
+        "tags": [
+          "Express Pricing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "accounts": [
+                    {
+                      "typeCode": "shipper",
+                      "number": "123456789"
+                    }
+                  ],
+                  "customerDetails": {
+                    "shipperDetails": {
+                      "postalCode": "14800",
+                      "countryCode": "CZ"
+                    },
+                    "receiverDetails": {
+                      "postalCode": "10001",
+                      "countryCode": "US"
+                    }
+                  },
+                  "commodities": [
+                    {
+                      "description": "Electronics",
+                      "quantity": 1,
+                      "price": 100,
+                      "priceCurrency": "USD",
+                      "quantityType": "PCS",
+                      "classificationCode": "8471"
+                    }
+                  ],
+                  "shipmentPurpose": "commercial"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/location-finder/v1/find-by-address": {
+      "get": {
+        "operationId": "findLocationsByAddress",
+        "summary": "Find DHL service points near an address",
+        "tags": [
+          "Locations"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "locations": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "distance": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "countryCode",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "addressLocality",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "postalCode",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "streetAddress",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "radius",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "serviceType",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/location-finder/v1/find-by-geo": {
+      "get": {
+        "operationId": "findLocationsByGeo",
+        "summary": "Find DHL service points near GPS coordinates",
+        "tags": [
+          "Locations"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "locations": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "distance": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "latitude",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "longitude",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "radius",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "serviceType",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "dhl",
+    "label": "DHL",
+    "category": "E-commerce",
+    "icon": "dhl",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

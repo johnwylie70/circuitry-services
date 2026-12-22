@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "commercetools",
+    "label": "commercetools",
+    "category": "E-commerce",
+    "icon": "commercetools",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

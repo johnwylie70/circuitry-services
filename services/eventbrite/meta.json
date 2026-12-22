@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "eventbrite",
+    "label": "Eventbrite",
+    "category": "Marketing",
+    "icon": "eventbrite",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

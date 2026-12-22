@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "whitebit",
+    "label": "Whitebit",
+    "category": "Crypto",
+    "icon": "whitebit",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

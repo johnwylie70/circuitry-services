@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "pushover",
+    "label": "Pushover",
+    "category": "Communication",
+    "icon": "pushover",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

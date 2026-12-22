@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "woocommerce",
+    "label": "WooCommerce",
+    "category": "E-commerce",
+    "icon": "woocommerce",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

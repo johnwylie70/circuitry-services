@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "doppler",
+    "label": "Doppler",
+    "category": "Developer",
+    "icon": "doppler",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

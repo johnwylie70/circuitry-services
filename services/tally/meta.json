@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "tally",
+    "label": "Tally",
+    "category": "Productivity",
+    "icon": "tally",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

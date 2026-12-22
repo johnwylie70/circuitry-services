@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "aws-comprehend",
+    "label": "Aws Comprehend",
+    "category": "Developer",
+    "icon": "aws-comprehend",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

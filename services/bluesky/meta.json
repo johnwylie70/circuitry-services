@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "bluesky",
+    "label": "At Protocol Xrpc",
+    "category": "Content",
+    "icon": "bluesky",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

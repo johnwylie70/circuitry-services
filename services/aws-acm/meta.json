@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "aws-acm",
+    "label": "Aws Certificate Manager",
+    "category": "Developer",
+    "icon": "aws-acm",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

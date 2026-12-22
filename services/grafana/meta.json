@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "grafana",
+    "label": "Grafana",
+    "category": "Developer",
+    "icon": "grafana",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

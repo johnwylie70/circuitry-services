@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "uniswap",
+    "label": "Uniswapx",
+    "category": "Crypto",
+    "icon": "uniswap",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

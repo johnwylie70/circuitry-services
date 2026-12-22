@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "amplitude",
+    "label": "Amplitude Taxonomy",
+    "category": "Developer",
+    "icon": "amplitude",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

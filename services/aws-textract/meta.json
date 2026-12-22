@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "aws-textract",
+    "label": "Aws Textract",
+    "category": "Developer",
+    "icon": "aws-textract",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

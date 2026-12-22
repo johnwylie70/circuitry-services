@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "medusa",
+    "label": "Medusa Storefront",
+    "category": "E-commerce",
+    "icon": "medusa",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

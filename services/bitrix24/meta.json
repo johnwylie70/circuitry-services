@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "bitrix24",
+    "label": "Bitrix24",
+    "category": "CRM",
+    "icon": "bitrix24",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

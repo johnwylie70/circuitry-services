@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "covalent",
+    "label": "Covalent Unified",
+    "category": "Crypto",
+    "icon": "covalent",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

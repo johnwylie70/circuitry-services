@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "pusher",
+    "label": "Pusher",
+    "category": "Communication",
+    "icon": "pusher",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

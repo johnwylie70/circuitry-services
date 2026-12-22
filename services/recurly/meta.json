@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "recurly",
+    "label": "Recurly",
+    "category": "Finance",
+    "icon": "recurly",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "linode",
+    "label": "Linode",
+    "category": "Developer",
+    "icon": "linode",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

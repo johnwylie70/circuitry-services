@@ -1,0 +1,762 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Wufoo",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://{subdomain}.wufoo.com/api/v3",
+      "variables": {
+        "subdomain": {
+          "description": "Your Wufoo account subdomain (the part before .wufoo.com, e.g. mycompany)"
+        }
+      }
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "basic": {
+        "type": "http",
+        "scheme": "basic"
+      }
+    }
+  },
+  "security": [
+    {
+      "basic": []
+    }
+  ],
+  "paths": {
+    "/forms.json": {
+      "get": {
+        "operationId": "listForms",
+        "summary": "List all forms",
+        "tags": [
+          "Forms"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "Forms": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Hash": {
+                            "type": "string"
+                          },
+                          "Name": {
+                            "type": "string"
+                          },
+                          "Description": {
+                            "type": "string"
+                          },
+                          "Url": {
+                            "type": "string"
+                          },
+                          "Email": {
+                            "type": "string"
+                          },
+                          "IsPublic": {
+                            "type": "string"
+                          },
+                          "StartDate": {
+                            "type": "string"
+                          },
+                          "EndDate": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/forms/{formIdentifier}.json": {
+      "get": {
+        "operationId": "getForm",
+        "summary": "Get a form",
+        "tags": [
+          "Forms"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "formIdentifier",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Form hash or title URL slug"
+          }
+        ]
+      }
+    },
+    "/forms/{formIdentifier}/fields.json": {
+      "get": {
+        "operationId": "listFormFields",
+        "summary": "List fields in a form",
+        "tags": [
+          "Forms"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "Fields": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "ID": {
+                            "type": "string"
+                          },
+                          "Title": {
+                            "type": "string"
+                          },
+                          "Type": {
+                            "type": "string"
+                          },
+                          "IsRequired": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "formIdentifier",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Form hash or title URL slug"
+          }
+        ]
+      }
+    },
+    "/forms/{formIdentifier}/entries.json": {
+      "get": {
+        "operationId": "listFormEntries",
+        "summary": "List entries submitted to a form",
+        "tags": [
+          "Entries"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "Entries": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "EntryId": {
+                            "type": "string"
+                          },
+                          "DateCreated": {
+                            "type": "string"
+                          },
+                          "CreatedBy": {
+                            "type": "string"
+                          },
+                          "DateUpdated": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "formIdentifier",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Form hash or title URL slug"
+          },
+          {
+            "name": "pageStart",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Zero-based offset for pagination"
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Number of entries to return (max 100)"
+          },
+          {
+            "name": "sort",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Field ID to sort by"
+          },
+          {
+            "name": "sortDirection",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "ASC or DESC"
+          }
+        ]
+      },
+      "post": {
+        "operationId": "submitFormEntry",
+        "summary": "Submit an entry to a form",
+        "tags": [
+          "Entries"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "formIdentifier",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Form hash or title URL slug"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "description": "Field values keyed by field ID (e.g. Field1, Field2). Get field IDs from listFormFields.",
+                "example": {
+                  "Field1": "John",
+                  "Field2": "Doe",
+                  "Field3": "john@example.com"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/forms/{formIdentifier}/entries/count.json": {
+      "get": {
+        "operationId": "countFormEntries",
+        "summary": "Get count of entries for a form",
+        "tags": [
+          "Entries"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "formIdentifier",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Form hash or title URL slug"
+          }
+        ]
+      }
+    },
+    "/forms/{formIdentifier}/comments.json": {
+      "get": {
+        "operationId": "listFormComments",
+        "summary": "List comments on form entries",
+        "tags": [
+          "Comments"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "Comments": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "CommentId": {
+                            "type": "string"
+                          },
+                          "EntryId": {
+                            "type": "string"
+                          },
+                          "Text": {
+                            "type": "string"
+                          },
+                          "CreatedBy": {
+                            "type": "string"
+                          },
+                          "DateCreated": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "formIdentifier",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Form hash or title URL slug"
+          },
+          {
+            "name": "entryId",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Filter by specific entry ID"
+          }
+        ]
+      }
+    },
+    "/reports.json": {
+      "get": {
+        "operationId": "listReports",
+        "summary": "List all reports",
+        "tags": [
+          "Reports"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "Reports": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Hash": {
+                            "type": "string"
+                          },
+                          "Name": {
+                            "type": "string"
+                          },
+                          "Description": {
+                            "type": "string"
+                          },
+                          "Url": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/reports/{reportIdentifier}.json": {
+      "get": {
+        "operationId": "getReport",
+        "summary": "Get a report",
+        "tags": [
+          "Reports"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "reportIdentifier",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Report hash"
+          }
+        ]
+      }
+    },
+    "/reports/{reportIdentifier}/entries.json": {
+      "get": {
+        "operationId": "listReportEntries",
+        "summary": "List entries in a report",
+        "tags": [
+          "Reports"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "Entries": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "EntryId": {
+                            "type": "string"
+                          },
+                          "DateCreated": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "reportIdentifier",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Report hash"
+          },
+          {
+            "name": "pageStart",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Zero-based offset for pagination"
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Number of entries to return (max 100)"
+          }
+        ]
+      }
+    },
+    "/reports/{reportIdentifier}/widgets.json": {
+      "get": {
+        "operationId": "listReportWidgets",
+        "summary": "List widgets in a report",
+        "tags": [
+          "Reports"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "Widgets": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Hash": {
+                            "type": "string"
+                          },
+                          "Name": {
+                            "type": "string"
+                          },
+                          "Type": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "reportIdentifier",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Report hash"
+          }
+        ]
+      }
+    },
+    "/users.json": {
+      "get": {
+        "operationId": "listUsers",
+        "summary": "List users in the account",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "Users": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "Hash": {
+                            "type": "string"
+                          },
+                          "Name": {
+                            "type": "string"
+                          },
+                          "Email": {
+                            "type": "string"
+                          },
+                          "User": {
+                            "type": "string"
+                          },
+                          "IsActive": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/forms/{formIdentifier}/webhooks.json": {
+      "put": {
+        "operationId": "createWebhook",
+        "summary": "Create or update a webhook on a form",
+        "tags": [
+          "Webhooks"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "formIdentifier",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Form hash or title identifier"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/x-www-form-urlencoded": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "url": {
+                    "type": "string",
+                    "description": "The URL to POST entry data to"
+                  },
+                  "handshakeKey": {
+                    "type": "string",
+                    "description": "Optional secret for HMAC signature validation"
+                  },
+                  "metadata": {
+                    "type": "string",
+                    "description": "Set to true to include field metadata in the payload"
+                  }
+                },
+                "required": [
+                  "url"
+                ],
+                "example": {
+                  "url": "https://example.com/webhook",
+                  "handshakeKey": "mysecret",
+                  "metadata": "true"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/forms/{formIdentifier}/webhooks/{webhookHash}.json": {
+      "delete": {
+        "operationId": "deleteWebhook",
+        "summary": "Delete a webhook from a form",
+        "tags": [
+          "Webhooks"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "formIdentifier",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Form hash or title identifier"
+          },
+          {
+            "name": "webhookHash",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Webhook hash returned when the webhook was created"
+          }
+        ]
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "wufoo",
+    "label": "Wufoo",
+    "category": "Marketing",
+    "icon": "wufoo",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

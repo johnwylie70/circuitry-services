@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "jupiter",
+    "label": "Swap",
+    "category": "Crypto",
+    "icon": "jupiter",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

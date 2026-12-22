@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "sparkpost",
+    "label": "SparkPost",
+    "category": "Communication",
+    "icon": "sparkpost",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

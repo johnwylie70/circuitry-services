@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "gohighlevel",
+    "label": "GoHighLevel",
+    "category": "CRM",
+    "icon": "gohighlevel",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

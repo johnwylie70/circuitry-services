@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "elastic",
+    "label": "Elasticsearch",
+    "category": "Data",
+    "icon": "elastic",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "dune",
+    "label": "Sim",
+    "category": "Crypto",
+    "icon": "dune",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "monicacrm",
+    "label": "Monica Crm",
+    "category": "CRM",
+    "icon": "monicacrm",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

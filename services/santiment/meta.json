@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "santiment",
+    "label": "Sanr",
+    "category": "Crypto",
+    "icon": "santiment",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

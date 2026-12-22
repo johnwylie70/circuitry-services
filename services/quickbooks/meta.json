@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "quickbooks",
+    "label": "QuickBooks",
+    "category": "Finance",
+    "icon": "quickbooks",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

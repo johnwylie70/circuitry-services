@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "mastodon",
+    "label": "Mastodon",
+    "category": "Content",
+    "icon": "mastodon",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

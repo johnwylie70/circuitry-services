@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "coingecko",
+    "label": "Coingecko Demo",
+    "category": "Crypto",
+    "icon": "coingecko",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

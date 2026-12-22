@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "onfleet",
+    "label": "Onfleet",
+    "category": "Productivity",
+    "icon": "onfleet",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

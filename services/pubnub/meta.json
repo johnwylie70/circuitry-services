@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "pubnub",
+    "label": "PubNub",
+    "category": "Communication",
+    "icon": "pubnub",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "google-natural-language",
+    "label": "Cloud Natural Language",
+    "category": "Data",
+    "icon": "google-natural-language",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

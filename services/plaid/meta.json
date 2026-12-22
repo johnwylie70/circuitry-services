@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "plaid",
+    "label": "Plaid",
+    "category": "Finance",
+    "icon": "plaid",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

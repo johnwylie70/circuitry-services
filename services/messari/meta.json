@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "messari",
+    "label": "Messari Metrics",
+    "category": "Crypto",
+    "icon": "messari",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

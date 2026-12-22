@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "gorgias",
+    "label": "Gorgias",
+    "category": "Support",
+    "icon": "gorgias",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

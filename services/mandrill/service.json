@@ -1,0 +1,1220 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Mandrill",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://mandrillapp.com/api/1.0"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "apiKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-Mandrill-Key"
+      }
+    }
+  },
+  "security": [
+    {
+      "apiKey": []
+    }
+  ],
+  "paths": {
+    "/messages/send.json": {
+      "post": {
+        "operationId": "sendMessage",
+        "summary": "Send a transactional message",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "_id": {
+                        "type": "string"
+                      },
+                      "email": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "message": {
+                    "to": [
+                      {
+                        "email": "recipient@example.com",
+                        "name": "Recipient",
+                        "type": "to"
+                      }
+                    ],
+                    "from_email": "sender@example.com",
+                    "from_name": "Sender Name",
+                    "subject": "Hello from Mandrill",
+                    "html": "<p>Hello World!</p>",
+                    "text": "Hello World!",
+                    "tags": [
+                      "example"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/messages/send-template.json": {
+      "post": {
+        "operationId": "sendTemplate",
+        "summary": "Send a message using a template",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "_id": {
+                        "type": "string"
+                      },
+                      "email": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "template_name": "my-template",
+                  "template_content": [
+                    {
+                      "name": "header",
+                      "content": "Hello!"
+                    }
+                  ],
+                  "message": {
+                    "to": [
+                      {
+                        "email": "recipient@example.com",
+                        "name": "Recipient",
+                        "type": "to"
+                      }
+                    ],
+                    "from_email": "sender@example.com",
+                    "subject": "Hello from a template",
+                    "global_merge_vars": [
+                      {
+                        "name": "first_name",
+                        "content": "Jane"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/messages/send-raw.json": {
+      "post": {
+        "operationId": "sendRaw",
+        "summary": "Send a message from a raw MIME document",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "_id": {
+                        "type": "string"
+                      },
+                      "email": {
+                        "type": "string"
+                      },
+                      "status": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "raw_message": "From: sender@example.com\nTo: recipient@example.com\nSubject: Raw test\n\nHello!",
+                  "from_email": "sender@example.com",
+                  "to": [
+                    "recipient@example.com"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/messages/search.json": {
+      "post": {
+        "operationId": "searchMessages",
+        "summary": "Search message history by content, date range, tags, or senders",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "_id": {
+                        "type": "string"
+                      },
+                      "ts": {
+                        "type": "integer"
+                      },
+                      "email": {
+                        "type": "string"
+                      },
+                      "subject": {
+                        "type": "string"
+                      },
+                      "state": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "query": "email:recipient@example.com",
+                  "date_from": "2024-01-01",
+                  "date_to": "2024-12-31",
+                  "tags": [
+                    "example"
+                  ],
+                  "limit": 25
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/messages/info.json": {
+      "post": {
+        "operationId": "getMessageInfo",
+        "summary": "Get metadata for a recently sent message",
+        "tags": [
+          "Messages"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "_id": {
+                      "type": "string"
+                    },
+                    "email": {
+                      "type": "string"
+                    },
+                    "subject": {
+                      "type": "string"
+                    },
+                    "status": {
+                      "type": "string"
+                    },
+                    "opens": {
+                      "type": "integer"
+                    },
+                    "clicks": {
+                      "type": "integer"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "id": "abc123def456"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/messages/list-scheduled.json": {
+      "post": {
+        "operationId": "listScheduledMessages",
+        "summary": "List scheduled emails",
+        "tags": [
+          "Scheduled"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "_id": {
+                        "type": "string"
+                      },
+                      "to": {
+                        "type": "string"
+                      },
+                      "subject": {
+                        "type": "string"
+                      },
+                      "send_at": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "to": "recipient@example.com"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/messages/reschedule.json": {
+      "post": {
+        "operationId": "rescheduleMessage",
+        "summary": "Reschedule a scheduled email",
+        "tags": [
+          "Scheduled"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "id": "abc123def456",
+                  "send_at": "2024-12-01 10:00:00"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/messages/cancel-scheduled.json": {
+      "post": {
+        "operationId": "cancelScheduledMessage",
+        "summary": "Cancel a scheduled email",
+        "tags": [
+          "Scheduled"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "id": "abc123def456"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/templates/list.json": {
+      "post": {
+        "operationId": "listTemplates",
+        "summary": "List email templates",
+        "tags": [
+          "Templates"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "slug": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "type": "string"
+                      },
+                      "labels": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "label": ""
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/templates/add.json": {
+      "post": {
+        "operationId": "createTemplate",
+        "summary": "Create a new email template",
+        "tags": [
+          "Templates"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "name": "My Template",
+                  "from_email": "sender@example.com",
+                  "from_name": "Sender Name",
+                  "subject": "Your subject here",
+                  "code": "<p>Hello *|FNAME|*!</p>",
+                  "text": "Hello *|FNAME|*!",
+                  "publish": true,
+                  "labels": [
+                    "marketing"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/templates/update.json": {
+      "post": {
+        "operationId": "updateTemplate",
+        "summary": "Update an existing email template",
+        "tags": [
+          "Templates"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "name": "My Template",
+                  "subject": "Updated subject",
+                  "code": "<p>Updated content for *|FNAME|*!</p>"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/templates/delete.json": {
+      "post": {
+        "operationId": "deleteTemplate",
+        "summary": "Delete an email template",
+        "tags": [
+          "Templates"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "name": "My Template"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/templates/publish.json": {
+      "post": {
+        "operationId": "publishTemplate",
+        "summary": "Publish the draft version of a template",
+        "tags": [
+          "Templates"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "name": "My Template"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/rejects/list.json": {
+      "post": {
+        "operationId": "listRejects",
+        "summary": "List rejection blacklist entries",
+        "tags": [
+          "Rejects"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "email": {
+                        "type": "string"
+                      },
+                      "reason": {
+                        "type": "string"
+                      },
+                      "detail": {
+                        "type": "string"
+                      },
+                      "created_at": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "email": "",
+                  "include_expired": false
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/rejects/add.json": {
+      "post": {
+        "operationId": "addReject",
+        "summary": "Add an email to the rejection blacklist",
+        "tags": [
+          "Rejects"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "email": "blocked@example.com",
+                  "comment": "Spam complaint"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/rejects/delete.json": {
+      "post": {
+        "operationId": "deleteReject",
+        "summary": "Remove an email from the rejection blacklist",
+        "tags": [
+          "Rejects"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "email": "blocked@example.com"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tags/list.json": {
+      "post": {
+        "operationId": "listTags",
+        "summary": "List all message tags",
+        "tags": [
+          "Tags"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "tag": {
+                        "type": "string"
+                      },
+                      "reputation": {
+                        "type": "integer"
+                      },
+                      "sent": {
+                        "type": "integer"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/tags/delete.json": {
+      "post": {
+        "operationId": "deleteTag",
+        "summary": "Delete a tag and all related stats",
+        "tags": [
+          "Tags"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "tag": "example-tag"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/senders/list.json": {
+      "post": {
+        "operationId": "listSenders",
+        "summary": "List all approved sender addresses",
+        "tags": [
+          "Senders"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "address": {
+                        "type": "string"
+                      },
+                      "created_at": {
+                        "type": "string"
+                      },
+                      "sent": {
+                        "type": "integer"
+                      },
+                      "hard_bounces": {
+                        "type": "integer"
+                      },
+                      "soft_bounces": {
+                        "type": "integer"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/senders/info.json": {
+      "post": {
+        "operationId": "getSenderInfo",
+        "summary": "Get information about a specific sender",
+        "tags": [
+          "Senders"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "address": "sender@example.com"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/senders/add-domain.json": {
+      "post": {
+        "operationId": "addSenderDomain",
+        "summary": "Add a sending domain",
+        "tags": [
+          "Senders"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "domain": "example.com"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/inbound/domains.json": {
+      "post": {
+        "operationId": "listInboundDomains",
+        "summary": "List inbound domains configured for mail delivery",
+        "tags": [
+          "Inbound"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "domain": {
+                        "type": "string"
+                      },
+                      "created_at": {
+                        "type": "string"
+                      },
+                      "valid_mx": {
+                        "type": "boolean"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/inbound/add-domain.json": {
+      "post": {
+        "operationId": "addInboundDomain",
+        "summary": "Add an inbound domain",
+        "tags": [
+          "Inbound"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "domain": "inbound.example.com"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/inbound/routes.json": {
+      "post": {
+        "operationId": "listInboundRoutes",
+        "summary": "List mailbox routes for an inbound domain",
+        "tags": [
+          "Inbound"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "id": {
+                        "type": "string"
+                      },
+                      "pattern": {
+                        "type": "string"
+                      },
+                      "url": {
+                        "type": "string"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "domain": "inbound.example.com"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/inbound/add-route.json": {
+      "post": {
+        "operationId": "addInboundRoute",
+        "summary": "Add a mailbox route to an inbound domain",
+        "tags": [
+          "Inbound"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY",
+                  "domain": "inbound.example.com",
+                  "pattern": "mailbox-*",
+                  "url": "https://example.com/hook"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/users/info.json": {
+      "post": {
+        "operationId": "getUserInfo",
+        "summary": "Get account information and usage stats",
+        "tags": [
+          "Account"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "username": {
+                      "type": "string"
+                    },
+                    "created_at": {
+                      "type": "string"
+                    },
+                    "reputation": {
+                      "type": "integer"
+                    },
+                    "hourly_quota": {
+                      "type": "integer"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "key": "YOUR_API_KEY"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "mandrill",
+    "label": "Mandrill",
+    "category": "Communication",
+    "icon": "mandrill",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

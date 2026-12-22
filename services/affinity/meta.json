@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "affinity",
+    "label": "Affinity",
+    "category": "CRM",
+    "icon": "affinity",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

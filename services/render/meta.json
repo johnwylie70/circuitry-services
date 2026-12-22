@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "render",
+    "label": "Render",
+    "category": "Developer",
+    "icon": "render",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,1113 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Odoo",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://{instanceUrl}",
+      "variables": {
+        "instanceUrl": {
+          "description": "Your Odoo instance hostname (e.g. mycompany.odoo.com or a self-hosted domain)"
+        }
+      }
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "basic": {
+        "type": "http",
+        "scheme": "basic"
+      }
+    }
+  },
+  "security": [
+    {
+      "basic": []
+    }
+  ],
+  "paths": {
+    "/web/session/authenticate": {
+      "post": {
+        "operationId": "authenticate",
+        "summary": "Authenticate and open a session",
+        "tags": [
+          "Auth"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "result": {
+                      "type": "object",
+                      "properties": {
+                        "uid": {
+                          "type": "integer"
+                        },
+                        "name": {
+                          "type": "string"
+                        },
+                        "username": {
+                          "type": "string"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "db": "mydb",
+                    "login": "admin@example.com",
+                    "password": "secret"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/res.partner/search_read": {
+      "post": {
+        "operationId": "searchContacts",
+        "summary": "Search and read contacts",
+        "tags": [
+          "Contacts"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "result": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "integer"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "email": {
+                            "type": "string"
+                          },
+                          "phone": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "res.partner",
+                      "search_read",
+                      [
+                        [
+                          [
+                            "is_company",
+                            "=",
+                            true
+                          ]
+                        ]
+                      ],
+                      {
+                        "fields": [
+                          "id",
+                          "name",
+                          "email",
+                          "phone",
+                          "city"
+                        ],
+                        "limit": 100
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/res.partner/create": {
+      "post": {
+        "operationId": "createContact",
+        "summary": "Create a contact or company",
+        "tags": [
+          "Contacts"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "res.partner",
+                      "create",
+                      [
+                        {
+                          "name": "Acme Corp",
+                          "email": "info@acme.com",
+                          "phone": "+1 555 000 1234",
+                          "is_company": true
+                        }
+                      ],
+                      {}
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/res.partner/write": {
+      "post": {
+        "operationId": "updateContact",
+        "summary": "Update one or more contacts",
+        "tags": [
+          "Contacts"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "res.partner",
+                      "write",
+                      [
+                        [
+                          42
+                        ],
+                        {
+                          "email": "new@acme.com"
+                        }
+                      ],
+                      {}
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/sale.order/search_read": {
+      "post": {
+        "operationId": "searchSalesOrders",
+        "summary": "Search and read sales orders",
+        "tags": [
+          "Sales"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "result": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "integer"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "amount_total": {
+                            "type": "number"
+                          },
+                          "state": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "sale.order",
+                      "search_read",
+                      [
+                        [
+                          [
+                            "state",
+                            "in",
+                            [
+                              "sale",
+                              "done"
+                            ]
+                          ]
+                        ]
+                      ],
+                      {
+                        "fields": [
+                          "id",
+                          "name",
+                          "partner_id",
+                          "amount_total",
+                          "state",
+                          "date_order"
+                        ],
+                        "limit": 50
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/sale.order/create": {
+      "post": {
+        "operationId": "createSalesOrder",
+        "summary": "Create a sales order",
+        "tags": [
+          "Sales"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "sale.order",
+                      "create",
+                      [
+                        {
+                          "partner_id": 42,
+                          "order_line": [
+                            [
+                              0,
+                              0,
+                              {
+                                "product_id": 7,
+                                "product_uom_qty": 3,
+                                "price_unit": 150
+                              }
+                            ]
+                          ]
+                        }
+                      ],
+                      {}
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/sale.order/action_confirm": {
+      "post": {
+        "operationId": "confirmSalesOrder",
+        "summary": "Confirm a draft sales order",
+        "tags": [
+          "Sales"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "sale.order",
+                      "action_confirm",
+                      [
+                        [
+                          123
+                        ]
+                      ],
+                      {}
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/account.move/search_read": {
+      "post": {
+        "operationId": "searchInvoices",
+        "summary": "Search and read invoices",
+        "tags": [
+          "Invoicing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "result": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "integer"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "amount_total": {
+                            "type": "number"
+                          },
+                          "state": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "account.move",
+                      "search_read",
+                      [
+                        [
+                          [
+                            "move_type",
+                            "=",
+                            "out_invoice"
+                          ],
+                          [
+                            "state",
+                            "=",
+                            "posted"
+                          ]
+                        ]
+                      ],
+                      {
+                        "fields": [
+                          "id",
+                          "name",
+                          "partner_id",
+                          "amount_total",
+                          "state",
+                          "invoice_date_due"
+                        ],
+                        "limit": 50
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/account.move/create": {
+      "post": {
+        "operationId": "createInvoice",
+        "summary": "Create a customer invoice",
+        "tags": [
+          "Invoicing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "account.move",
+                      "create",
+                      [
+                        {
+                          "move_type": "out_invoice",
+                          "partner_id": 42,
+                          "invoice_line_ids": [
+                            [
+                              0,
+                              0,
+                              {
+                                "name": "Consulting",
+                                "quantity": 10,
+                                "price_unit": 200
+                              }
+                            ]
+                          ]
+                        }
+                      ],
+                      {}
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/account.move/action_post": {
+      "post": {
+        "operationId": "postInvoice",
+        "summary": "Post (confirm) a draft invoice",
+        "tags": [
+          "Invoicing"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "account.move",
+                      "action_post",
+                      [
+                        [
+                          88
+                        ]
+                      ],
+                      {}
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/crm.lead/search_read": {
+      "post": {
+        "operationId": "searchLeads",
+        "summary": "Search and read CRM leads or opportunities",
+        "tags": [
+          "CRM"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "result": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "integer"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "expected_revenue": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "crm.lead",
+                      "search_read",
+                      [
+                        [
+                          [
+                            "type",
+                            "=",
+                            "opportunity"
+                          ]
+                        ]
+                      ],
+                      {
+                        "fields": [
+                          "id",
+                          "name",
+                          "partner_id",
+                          "stage_id",
+                          "expected_revenue"
+                        ],
+                        "limit": 50
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/crm.lead/create": {
+      "post": {
+        "operationId": "createLead",
+        "summary": "Create a CRM lead or opportunity",
+        "tags": [
+          "CRM"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "crm.lead",
+                      "create",
+                      [
+                        {
+                          "name": "New deal with Acme",
+                          "partner_id": 42,
+                          "type": "opportunity",
+                          "expected_revenue": 5000
+                        }
+                      ],
+                      {}
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/crm.lead/write": {
+      "post": {
+        "operationId": "updateLead",
+        "summary": "Update a CRM lead or opportunity",
+        "tags": [
+          "CRM"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "crm.lead",
+                      "write",
+                      [
+                        [
+                          17
+                        ],
+                        {
+                          "stage_id": 3,
+                          "expected_revenue": 7500
+                        }
+                      ],
+                      {}
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/product.product/search_read": {
+      "post": {
+        "operationId": "searchProducts",
+        "summary": "Search and read products",
+        "tags": [
+          "Products"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "result": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "integer"
+                          },
+                          "name": {
+                            "type": "string"
+                          },
+                          "list_price": {
+                            "type": "number"
+                          },
+                          "qty_available": {
+                            "type": "number"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "product.product",
+                      "search_read",
+                      [
+                        [
+                          [
+                            "active",
+                            "=",
+                            true
+                          ]
+                        ]
+                      ],
+                      {
+                        "fields": [
+                          "id",
+                          "name",
+                          "list_price",
+                          "qty_available",
+                          "type"
+                        ],
+                        "limit": 100
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw/product.product/write": {
+      "post": {
+        "operationId": "updateProduct",
+        "summary": "Update a product price or details",
+        "tags": [
+          "Products"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "product.product",
+                      "write",
+                      [
+                        [
+                          7
+                        ],
+                        {
+                          "list_price": 299.99
+                        }
+                      ],
+                      {}
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/web/dataset/call_kw": {
+      "post": {
+        "operationId": "executeKw",
+        "summary": "Call any model method via execute_kw",
+        "tags": [
+          "Generic"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "jsonrpc": "2.0",
+                  "method": "call",
+                  "id": 1,
+                  "params": {
+                    "service": "object",
+                    "method": "execute_kw",
+                    "args": [
+                      "{database}",
+                      "{uid}",
+                      "{api_key}",
+                      "{model}",
+                      "{method}",
+                      [],
+                      {}
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "odoo",
+    "label": "Odoo",
+    "category": "Finance",
+    "icon": "odoo",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

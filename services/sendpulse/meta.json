@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "sendpulse",
+    "label": "SendPulse",
+    "category": "Communication",
+    "icon": "sendpulse",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

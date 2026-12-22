@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "instantly",
+    "label": "Explorer",
+    "category": "CRM",
+    "icon": "instantly",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

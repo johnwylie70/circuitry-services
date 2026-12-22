@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "voyageai",
+    "label": "Voyage AI",
+    "category": "Data",
+    "icon": "voyageai",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

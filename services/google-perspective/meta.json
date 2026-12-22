@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "google-perspective",
+    "label": "Google Perspective",
+    "category": "Content",
+    "icon": "google-perspective",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

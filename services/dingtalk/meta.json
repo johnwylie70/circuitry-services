@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "dingtalk",
+    "label": "Dingtalk",
+    "category": "Communication",
+    "icon": "dingtalk",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

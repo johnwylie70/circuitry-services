@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "phantombuster",
+    "label": "Phantombuster",
+    "category": "Marketing",
+    "icon": "phantombuster",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

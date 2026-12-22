@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "digitalocean",
+    "label": "DigitalOcean",
+    "category": "Developer",
+    "icon": "digitalocean",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

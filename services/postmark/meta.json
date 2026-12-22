@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "postmark",
+    "label": "Postmark",
+    "category": "Communication",
+    "icon": "postmark",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

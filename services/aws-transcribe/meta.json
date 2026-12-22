@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "aws-transcribe",
+    "label": "Aws Transcribe",
+    "category": "Developer",
+    "icon": "aws-transcribe",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

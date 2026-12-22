@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "elasticemail",
+    "label": "Elastic Email",
+    "category": "Communication",
+    "icon": "elasticemail",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

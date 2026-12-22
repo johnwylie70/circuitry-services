@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "databricks",
+    "label": "Databricks",
+    "category": "Data",
+    "icon": "databricks",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

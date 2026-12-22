@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "documenso",
+    "label": "Documenso",
+    "category": "Productivity",
+    "icon": "documenso",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

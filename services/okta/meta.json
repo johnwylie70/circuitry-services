@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "okta",
+    "label": "Okta",
+    "category": "Developer",
+    "icon": "okta",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

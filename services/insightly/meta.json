@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "insightly",
+    "label": "Insightly",
+    "category": "CRM",
+    "icon": "insightly",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

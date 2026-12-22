@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "gotowebinar",
+    "label": "Gotowebinar",
+    "category": "Marketing",
+    "icon": "gotowebinar",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

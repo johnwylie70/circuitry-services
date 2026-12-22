@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "facebook-leadads",
+    "label": "Facebook Lead Ads",
+    "category": "Marketing",
+    "icon": "facebook-leadads",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "demio",
+    "label": "Demio",
+    "category": "Marketing",
+    "icon": "demio",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "pushcut",
+    "label": "Pushcut",
+    "category": "Productivity",
+    "icon": "pushcut",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

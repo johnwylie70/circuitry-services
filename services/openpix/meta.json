@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "openpix",
+    "label": "Openpix",
+    "category": "Finance",
+    "icon": "openpix",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

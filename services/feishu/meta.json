@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "feishu",
+    "label": "Feishu",
+    "category": "Communication",
+    "icon": "feishu",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

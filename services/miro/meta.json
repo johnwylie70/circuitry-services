@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "miro",
+    "label": "Miro",
+    "category": "Productivity",
+    "icon": "miro",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

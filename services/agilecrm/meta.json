@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "agilecrm",
+    "label": "Agile Crm",
+    "category": "CRM",
+    "icon": "agilecrm",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

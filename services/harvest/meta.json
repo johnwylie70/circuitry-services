@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "harvest",
+    "label": "Harvest",
+    "category": "Productivity",
+    "icon": "harvest",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

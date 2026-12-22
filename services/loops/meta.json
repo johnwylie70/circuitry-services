@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "loops",
+    "label": "Loops Openapi",
+    "category": "Communication",
+    "icon": "loops",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

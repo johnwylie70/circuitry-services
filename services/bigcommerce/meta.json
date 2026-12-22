@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "bigcommerce",
+    "label": "BigCommerce",
+    "category": "E-commerce",
+    "icon": "bigcommerce",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

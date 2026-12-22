@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "httpbin",
+    "label": "httpbin.org",
+    "category": "Testing",
+    "icon": "httpbin",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

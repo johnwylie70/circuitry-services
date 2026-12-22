@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "apify",
+    "label": "Apify",
+    "category": "Data",
+    "icon": "apify",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

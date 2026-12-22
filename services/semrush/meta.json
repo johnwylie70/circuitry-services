@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "semrush",
+    "label": "Semrush Appcenter",
+    "category": "Marketing",
+    "icon": "semrush",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

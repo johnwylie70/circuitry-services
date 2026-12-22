@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "hyperliquid",
+    "label": "Hyperliquid",
+    "category": "Crypto",
+    "icon": "hyperliquid",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

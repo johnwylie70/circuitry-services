@@ -1,0 +1,300 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Vero",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://api.getvero.com/api/v2"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "apiKey": {
+        "apiKey": {
+          "type": "apiKey",
+          "in": "query",
+          "name": "auth_token"
+        }
+      }
+    }
+  },
+  "security": [
+    {
+      "apiKey": []
+    }
+  ],
+  "paths": {
+    "/users/track": {
+      "post": {
+        "operationId": "trackUser",
+        "summary": "Create or update a user profile",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "id": "user_123",
+                  "email": "user@example.com",
+                  "data": {
+                    "first_name": "Jane",
+                    "plan": "pro"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/users/unsubscribe": {
+      "post": {
+        "operationId": "unsubscribeUser",
+        "summary": "Unsubscribe a user from all messages",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "id": "user_123"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/users/resubscribe": {
+      "post": {
+        "operationId": "resubscribeUser",
+        "summary": "Resubscribe a user to all messages",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "id": "user_123"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/users/delete": {
+      "post": {
+        "operationId": "deleteUser",
+        "summary": "Delete a user profile",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "id": "user_123"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/users/reidentify": {
+      "put": {
+        "operationId": "reidentifyUser",
+        "summary": "Change a user's unique identifier",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "id": "old_user_id",
+                  "new_id": "new_user_id"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/users/tags/edit": {
+      "put": {
+        "operationId": "updateUserTags",
+        "summary": "Add or remove tags on a user profile",
+        "tags": [
+          "Users"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "id": "user_id",
+                  "add": [
+                    "vip"
+                  ],
+                  "remove": [
+                    "trial"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/events/track": {
+      "post": {
+        "operationId": "trackEvent",
+        "summary": "Track an event for a user",
+        "tags": [
+          "Events"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "identity": {
+                    "id": "user_123",
+                    "email": "user@example.com"
+                  },
+                  "event_name": "Completed onboarding",
+                  "data": {
+                    "step": "setup_profile",
+                    "duration_seconds": 120
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "vero",
+    "label": "Vero",
+    "category": "Marketing",
+    "icon": "vero",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

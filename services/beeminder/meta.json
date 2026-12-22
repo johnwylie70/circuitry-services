@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "beeminder",
+    "label": "Beeminder",
+    "category": "Productivity",
+    "icon": "beeminder",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

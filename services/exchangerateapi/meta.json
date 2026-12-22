@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "exchangerateapi",
+    "label": "ExchangeRate-API",
+    "category": "Data",
+    "icon": "exchangerateapi",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

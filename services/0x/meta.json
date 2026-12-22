@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "0x",
+    "label": "Evm",
+    "category": "Crypto",
+    "icon": "0x",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

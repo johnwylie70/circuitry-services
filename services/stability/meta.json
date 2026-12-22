@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "stability",
+    "label": "Stability Ai",
+    "category": "Data",
+    "icon": "stability",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

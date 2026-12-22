@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "plausible",
+    "label": "Plausible Plugins",
+    "category": "Marketing",
+    "icon": "plausible",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

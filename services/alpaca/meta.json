@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "alpaca",
+    "label": "Trader",
+    "category": "Finance",
+    "icon": "alpaca",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

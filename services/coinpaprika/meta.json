@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "coinpaprika",
+    "label": "Coinpaprika",
+    "category": "Crypto",
+    "icon": "coinpaprika",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

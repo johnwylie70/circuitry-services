@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "telnyx",
+    "label": "Telnyx",
+    "category": "Communication",
+    "icon": "telnyx",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

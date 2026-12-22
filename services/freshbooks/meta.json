@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "freshbooks",
+    "label": "FreshBooks",
+    "category": "Finance",
+    "icon": "freshbooks",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

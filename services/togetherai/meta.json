@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "togetherai",
+    "label": "Together AI",
+    "category": "Data",
+    "icon": "togetherai",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

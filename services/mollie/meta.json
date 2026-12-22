@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "mollie",
+    "label": "Mollie",
+    "category": "Finance",
+    "icon": "mollie",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

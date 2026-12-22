@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "activecampaign",
+    "label": "ActiveCampaign",
+    "category": "CRM",
+    "icon": "activecampaign",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

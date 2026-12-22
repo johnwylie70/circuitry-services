@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "newsapi",
+    "label": "NewsAPI",
+    "category": "Data",
+    "icon": "newsapi",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "chainbase",
+    "label": "Token",
+    "category": "Crypto",
+    "icon": "chainbase",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

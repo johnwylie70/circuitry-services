@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "square",
+    "label": "Square",
+    "category": "Finance",
+    "icon": "square",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

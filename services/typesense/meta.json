@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "typesense",
+    "label": "Typesense",
+    "category": "Data",
+    "icon": "typesense",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

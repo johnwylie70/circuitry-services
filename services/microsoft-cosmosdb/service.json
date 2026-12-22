@@ -1,0 +1,1307 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Azure Cosmos DB",
+    "version": "1.0.0"
+  },
+  "servers": [
+    {
+      "url": "https://{accountName}.documents.azure.com",
+      "variables": {
+        "accountName": {
+          "description": "Azure Cosmos DB account name (e.g. myaccount)"
+        }
+      }
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "masterKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "Authorization"
+      }
+    }
+  },
+  "security": [
+    {
+      "masterKey": []
+    }
+  ],
+  "paths": {
+    "/dbs": {
+      "get": {
+        "operationId": "listDatabases",
+        "summary": "List all databases",
+        "tags": [
+          "Databases"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "Databases": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "_rid": {
+                            "type": "string"
+                          },
+                          "_self": {
+                            "type": "string"
+                          },
+                          "_ts": {
+                            "type": "integer"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          }
+        ]
+      },
+      "post": {
+        "operationId": "createDatabase",
+        "summary": "Create a database",
+        "tags": [
+          "Databases"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "id": "my-database"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dbs/{db}": {
+      "get": {
+        "operationId": "getDatabase",
+        "summary": "Get a database",
+        "tags": [
+          "Databases"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "deleteDatabase",
+        "summary": "Delete a database",
+        "tags": [
+          "Databases"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          }
+        ]
+      }
+    },
+    "/dbs/{db}/colls": {
+      "get": {
+        "operationId": "listCollections",
+        "summary": "List all collections in a database",
+        "tags": [
+          "Collections"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "DocumentCollections": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "_rid": {
+                            "type": "string"
+                          },
+                          "_self": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          }
+        ]
+      },
+      "post": {
+        "operationId": "createCollection",
+        "summary": "Create a collection in a database",
+        "tags": [
+          "Collections"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "id": "my-collection",
+                  "partitionKey": {
+                    "paths": [
+                      "/partitionKey"
+                    ],
+                    "kind": "Hash"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dbs/{db}/colls/{coll}": {
+      "get": {
+        "operationId": "getCollection",
+        "summary": "Get a collection",
+        "tags": [
+          "Collections"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "coll",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Collection (container) ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          }
+        ]
+      },
+      "delete": {
+        "operationId": "deleteCollection",
+        "summary": "Delete a collection",
+        "tags": [
+          "Collections"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "coll",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Collection (container) ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          }
+        ]
+      }
+    },
+    "/dbs/{db}/colls/{coll}/docs": {
+      "get": {
+        "operationId": "listDocuments",
+        "summary": "List documents in a collection",
+        "tags": [
+          "Documents"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "Documents": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          },
+                          "_rid": {
+                            "type": "string"
+                          },
+                          "_self": {
+                            "type": "string"
+                          },
+                          "_ts": {
+                            "type": "integer"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "coll",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Collection (container) ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          },
+          {
+            "name": "x-ms-max-item-count",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Max items to return"
+          },
+          {
+            "name": "x-ms-continuation",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Continuation token for pagination"
+          }
+        ]
+      },
+      "post": {
+        "operationId": "createDocument",
+        "summary": "Create a document in a collection",
+        "tags": [
+          "Documents"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "coll",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Collection (container) ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          },
+          {
+            "name": "x-ms-documentdb-partitionkey",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Partition key value as a JSON array (e.g. [\"myPartitionValue\"])"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "id": "document-1",
+                  "partitionKey": "myPartitionValue",
+                  "name": "Alice",
+                  "email": "alice@example.com"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dbs/{db}/colls/{coll}/docs/{doc}": {
+      "get": {
+        "operationId": "getDocument",
+        "summary": "Get a document by ID",
+        "tags": [
+          "Documents"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "coll",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Collection (container) ID"
+          },
+          {
+            "name": "doc",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Document ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          },
+          {
+            "name": "x-ms-documentdb-partitionkey",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Partition key value as a JSON array (e.g. [\"myPartitionValue\"])"
+          }
+        ]
+      },
+      "put": {
+        "operationId": "replaceDocument",
+        "summary": "Replace (upsert) a document",
+        "tags": [
+          "Documents"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "coll",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Collection (container) ID"
+          },
+          {
+            "name": "doc",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Document ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          },
+          {
+            "name": "x-ms-documentdb-partitionkey",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Partition key value as a JSON array (e.g. [\"myPartitionValue\"])"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "id": "document-1",
+                  "partitionKey": "myPartitionValue",
+                  "name": "Alice Updated"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patch": {
+        "operationId": "patchDocument",
+        "summary": "Partially update a document",
+        "tags": [
+          "Documents"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "coll",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Collection (container) ID"
+          },
+          {
+            "name": "doc",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Document ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          },
+          {
+            "name": "x-ms-documentdb-partitionkey",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Partition key value as a JSON array (e.g. [\"myPartitionValue\"])"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json_patch+json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "operations": [
+                    {
+                      "op": "replace",
+                      "path": "/name",
+                      "value": "Bob"
+                    },
+                    {
+                      "op": "add",
+                      "path": "/status",
+                      "value": "active"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "operationId": "deleteDocument",
+        "summary": "Delete a document",
+        "tags": [
+          "Documents"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "coll",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Collection (container) ID"
+          },
+          {
+            "name": "doc",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Document ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          },
+          {
+            "name": "x-ms-documentdb-partitionkey",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Partition key value as a JSON array (e.g. [\"myPartitionValue\"])"
+          }
+        ]
+      }
+    },
+    "/dbs/{db}/colls/{coll}/docs?": {
+      "post": {
+        "operationId": "queryDocuments",
+        "summary": "Query documents with a SQL statement",
+        "tags": [
+          "Documents"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "Documents": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": {
+                            "type": "string"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "coll",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Collection (container) ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          },
+          {
+            "name": "x-ms-documentdb-isquery",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "default": "True"
+            },
+            "description": "Must be True for SQL queries"
+          },
+          {
+            "name": "x-ms-documentdb-query-enablecrosspartition",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "default": "True"
+            },
+            "description": "Set to True for cross-partition queries"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/query+json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "query": "SELECT * FROM c WHERE c.status = @status ORDER BY c._ts DESC",
+                  "parameters": [
+                    {
+                      "name": "@status",
+                      "value": "active"
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dbs/{db}/colls/{coll}/sprocs": {
+      "post": {
+        "operationId": "createStoredProcedure",
+        "summary": "Create a stored procedure",
+        "tags": [
+          "Stored Procedures"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "coll",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Collection (container) ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": {
+                  "id": "myStoredProcedure",
+                  "body": "function() { var context = getContext(); var response = context.getResponse(); response.setBody('Hello World'); }"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dbs/{db}/colls/{coll}/sprocs/{sproc}": {
+      "post": {
+        "operationId": "executeStoredProcedure",
+        "summary": "Execute a stored procedure",
+        "tags": [
+          "Stored Procedures"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "db",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Database ID"
+          },
+          {
+            "name": "coll",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Collection (container) ID"
+          },
+          {
+            "name": "sproc",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Stored procedure ID"
+          },
+          {
+            "name": "x-ms-date",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "UTC datetime in RFC 7231 format (e.g. Thu, 01 Jan 2015 12:00:00 GMT)"
+          },
+          {
+            "name": "x-ms-version",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Cosmos DB API version (default: 2018-12-31)"
+          },
+          {
+            "name": "x-ms-documentdb-partitionkey",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Partition key value as a JSON array (e.g. [\"myPartitionValue\"])"
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "example": [
+                  "arg1",
+                  "arg2"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-catalog": {
+    "id": "microsoft-cosmosdb",
+    "label": "Azure Cosmos Db",
+    "category": "Data",
+    "icon": "microsoft-cosmosdb",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "verified",
+    "featured": false,
+    "specSource": "scripts/seed-specs.ts (Circuitry)",
+    "lastVerified": "2026-12-22"
+  }
+}

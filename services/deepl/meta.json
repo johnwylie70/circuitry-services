@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "deepl",
+    "label": "DeepL",
+    "category": "Data",
+    "icon": "deepl",
+    "aliases": [],
+    "needsConnection": true,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}

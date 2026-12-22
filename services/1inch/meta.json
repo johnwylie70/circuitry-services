@@ -1,0 +1,13 @@
+{
+  "x-catalog": {
+    "id": "1inch",
+    "label": "1inch",
+    "category": "Crypto",
+    "icon": "1inch",
+    "aliases": [],
+    "needsConnection": false,
+    "scope": "stub",
+    "featured": false,
+    "specSource": null
+  }
+}
