@@ -36,18 +36,23 @@ async function gh(path) {
   return r.json();
 }
 
-// Resolve the openapi.json URL for a domain (main/ or events/, newest version).
+// Resolve the openapi.json URL for a domain. Layouts seen in Jentic:
+//   {domain}/main/{ver}/openapi.json   ·  {domain}/events/{ver}/openapi.json
+//   {domain}/{product}/{ver}/openapi.json   (e.g. atlassian.com/jira/...)
 async function resolveSpec(domain) {
   const top = await gh(`apis/openapi/${domain}`);
   if (!Array.isArray(top)) return null;
-  const specRoot = top.find((x) => x.type === 'dir' && ['main', 'events'].includes(x.name));
+  const hasLogo = top.some((x) => x.name === 'logo.png');
+  const dirs = top.filter((x) => x.type === 'dir');
+  const specRoot = dirs.find((x) => ['main', 'events'].includes(x.name)) || dirs[0];
   if (!specRoot) return null;
+  const product = ['main', 'events'].includes(specRoot.name) ? null : specRoot.name;
   const versions = await gh(`apis/openapi/${domain}/${specRoot.name}`);
   if (!Array.isArray(versions)) return null;
   const verDirs = versions.filter((x) => x.type === 'dir').map((x) => x.name).sort();
   const ver = verDirs[verDirs.length - 1];
   if (!ver) return null;
-  return { url: `${RAW}/apis/openapi/${domain}/${specRoot.name}/${ver}/openapi.json`, version: ver, logo: `${RAW}/apis/openapi/${domain}/logo.png` };
+  return { url: `${RAW}/apis/openapi/${domain}/${specRoot.name}/${ver}/openapi.json`, version: ver, hasLogo, logo: `${RAW}/apis/openapi/${domain}/logo.png`, product };
 }
 
 // Jentic emits hyphenated operationIds (get-security-...) and OpenAPI 3.1.
@@ -85,10 +90,10 @@ function validate(spec) {
 
 let added = 0, skipped = 0, failed = 0;
 for (const domain of domains) {
-  const id = idFromDomain(domain);
-  if (existsSync(join(servicesDir, id, 'service.json'))) { console.log(`  = ${id} (already have it)`); skipped++; continue; }
   const spec0 = await resolveSpec(domain);
   if (!spec0) { console.log(`  ! ${domain}: no spec found on jentic`); failed++; continue; }
+  const id = spec0.product || idFromDomain(domain);
+  if (existsSync(join(servicesDir, id, 'service.json'))) { console.log(`  = ${id} (already have it)`); skipped++; continue; }
   let spec;
   try { spec = normalise(JSON.parse(await (await fetch(spec0.url)).text())); }
   catch (e) { console.log(`  ! ${domain}: fetch/parse failed`); failed++; continue; }
@@ -100,6 +105,7 @@ for (const domain of domains) {
     id, label: spec.info?.title || domain, category: 'Other', icon: id, aliases: [],
     needsConnection: true, scope: 'verified', featured: false,
     specSource: `jentic: ${spec0.url}`,
+    ...(spec0.hasLogo ? { xLogo: spec0.logo } : {}),
     ...(serverUrl.includes('{') ? { needsHost: true } : {}),
   };
   const out = { ...spec, 'x-catalog': cat };
