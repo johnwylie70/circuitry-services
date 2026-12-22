@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22T12:14:55.263Z",
-  "count": 435,
-  "specCount": 435,
+  "generated": "2026-12-22T12:39:03.917Z",
+  "count": 438,
+  "specCount": 438,
   "services": [
     {
       "id": "0x",
@@ -883,6 +883,20 @@
       "spec": true
     },
     {
+      "id": "brandfetch",
+      "label": "Brandfetch API",
+      "category": "Other",
+      "icon": "brandfetch",
+      "aliases": [],
+      "needsConnection": true,
+      "scope": "verified",
+      "featured": false,
+      "specSource": "jentic: https://raw.githubusercontent.com/jentic/jentic-public-apis/main/apis/openapi/brandfetch.com/main/1.0.0/openapi.json",
+      "ops": 14,
+      "hash": "8a86b548510199ba0ac5448ee3e3c0a38e92ba0fd8414497d698c9c39b8c8cfd",
+      "spec": true
+    },
+    {
       "id": "brevo",
       "label": "Brevo",
       "category": "Communication",
@@ -1064,6 +1078,20 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
       "hash": "d3d8ca6f73eadedd949ff8232a3e0388d87e30d157c0330f5167a9495dc10a20",
+      "spec": true
+    },
+    {
+      "id": "cisco",
+      "label": "Cisco PSIRT openVuln API",
+      "category": "Other",
+      "icon": "cisco",
+      "aliases": [],
+      "needsConnection": true,
+      "scope": "verified",
+      "featured": false,
+      "specSource": "jentic: https://raw.githubusercontent.com/jentic/jentic-public-apis/main/apis/openapi/cisco.com/main/0.0.3/openapi.json",
+      "ops": 19,
+      "hash": "b11a046b82df7f26558bb9f2f96e35bcb2019de565a508a2f7afdbd8b7d02e6f",
       "spec": true
     },
     {
@@ -4690,6 +4718,20 @@
       "needsHost": true,
       "ops": 8,
       "hash": "f459f39c913d8b2deb4296a461e0fe07e5384187352e9d820c4775bd19cda945",
+      "spec": true
+    },
+    {
+      "id": "quickbase",
+      "label": "Quick Base API",
+      "category": "Other",
+      "icon": "quickbase",
+      "aliases": [],
+      "needsConnection": true,
+      "scope": "verified",
+      "featured": false,
+      "specSource": "jentic: https://raw.githubusercontent.com/jentic/jentic-public-apis/main/apis/openapi/quickbase.com/main/1.0.0/openapi.json",
+      "ops": 66,
+      "hash": "89b1f15e2ca4c1817b043c24111ae07fbe7909d684e50945adfef9bc45ee74d9",
       "spec": true
     },
     {

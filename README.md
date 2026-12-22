@@ -1,13 +1,13 @@
-# CircuitFlow services catalogue
+# CircuitFlow provider catalogue
 
-![services](https://img.shields.io/badge/services-435-2563eb)
+![providers](https://img.shields.io/badge/providers-435-2563eb)
 ![operations](https://img.shields.io/badge/operations-5%2C428-16a34a)
 ![code: MIT](https://img.shields.io/badge/code-MIT-blue)
 ![data: CC0](https://img.shields.io/badge/data-CC0-lightgrey)
 
-The open service catalogue behind [CircuitFlow](https://github.com/johnwylie70/CircuitFlow)'s
-`api("service")` — **435 services, 5,428 operations, every one with a full
-OpenAPI spec.** One folder per service: a compact OpenAPI manifest, its auth
+The open provider catalogue behind [CircuitFlow](https://github.com/johnwylie70/CircuitFlow)'s
+`api("service")` — **435 providers, 5,428 operations, every one with a full
+OpenAPI spec.** One folder per provider: a compact OpenAPI manifest, its auth
 scheme, and metadata.
 Plain data, no code — CI checks every manifest, and `api()` generates the callable
 from the file alone.
@@ -46,19 +46,19 @@ Or let the resolver fetch from a CDN (set `CIRCUITFLOW_SERVICES_CDN` to the
 raw-github base). Manifests are content-addressed: a pinned `name@version` never
 silently changes.
 
-## Add a service
+## Add a provider
 
 A 15-minute PR — one `service.json`, CI checks it. Full guide in
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Status
 
-- 435 services, 5,428 operations — every service ships a full spec.
+- 435 providers, 5,428 operations — every provider ships a full spec.
 - Every manifest: https + public host (or templated — `needsHost` for
   user-supplied hosts like `{subdomain}.myshopify.com`), unique `operationId`s,
   `x-catalog` metadata with provenance.
 - `lastVerified` is stamped by CI on merge.
-- New services land by PR — see CONTRIBUTING.
+- New providers land by PR — see CONTRIBUTING.
 
 ## License
 

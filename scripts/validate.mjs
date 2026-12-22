@@ -62,7 +62,7 @@ for (const id of ids) {
     continue;
   }
   if (cat.scope !== 'verified') err(id, 'service.json must be scope verified');
-  if (doc.openapi !== '3.0.0') err(id, 'openapi must be "3.0.0"');
+  if (!String(doc.openapi || '').startsWith('3.')) err(id, 'openapi must be 3.x');
   if (!doc.info?.title) err(id, 'info.title missing');
   const serverUrl = doc.servers?.[0]?.url ?? '';
   if (!serverUrl) err(id, 'servers[0].url missing');
