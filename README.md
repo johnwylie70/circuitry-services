@@ -1,9 +1,14 @@
 # Circuitry services catalogue
 
-The open catalogue behind CircuitFlow's `api("service")` — **435 services,
-126 with specs, the rest awaiting a spec PR.** One folder per service: a compact
-OpenAPI manifest, its auth scheme, and metadata. Plain data, no code — CI checks
-every manifest, and `api()` generates the callable from the file alone.
+The open service catalogue behind [CircuitFlow](https://github.com/johnwylie70/CircuitFlow)'s
+`api("service")` — **435 services, 126 with specs, the rest awaiting a spec PR.**
+One folder per service: a compact OpenAPI manifest, its auth scheme, and metadata.
+Plain data, no code — CI checks every manifest, and `api()` generates the callable
+from the file alone.
+
+Part of the [Circuitry](https://github.com/johnwylie70/Circuitry) ecosystem —
+the same catalogue feeds [Circuitry Studio's integrations gallery](https://www.circuitry.dev/docs/plugins)
+and the [Service Connectors docs](https://www.circuitry.dev/docs/circuitflow/services).
 
 ```python
 from circuitflow import api
@@ -35,7 +40,7 @@ Point CircuitFlow at the published manifests — no network, no cache warm-up:
 export CIRCUITFLOW_SERVICES_DIR=/path/to/circuitry-services/dist
 ```
 
-Or let the resolver fetch from the CDN (set `CIRCUITFLOW_SERVICES_CDN` to the
+Or let the resolver fetch from a CDN (set `CIRCUITFLOW_SERVICES_CDN` to the
 raw-github base). Manifests are content-addressed: a pinned `name@version` never
 silently changes.
 
@@ -51,3 +56,9 @@ A 15-minute PR — one `service.json`, CI checks it. Full guide in
 - Every manifest: https + public host (or templated), unique `operationId`s,
   `x-catalog` metadata with provenance.
 - `lastVerified` is stamped by CI on merge.
+
+## License
+
+Specs and metadata (`services/`, `dist/`, `index.html`) are **CC0-1.0** — they
+describe public REST APIs and carry no vendor code. Scripts and CI are
+**MIT** (see [LICENSE](LICENSE)).
