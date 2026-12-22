@@ -29,7 +29,20 @@ const countOps = (doc) => {
   return n;
 };
 
+const opsList = (doc) => {
+  const out = [];
+  for (const [path, item] of Object.entries(doc.paths ?? {})) {
+    if (!item || typeof item !== 'object') continue;
+    for (const [method, op] of Object.entries(item)) {
+      if (!METHODS.has(method) || !op || typeof op !== 'object') continue;
+      out.push([method.toUpperCase(), op.operationId || '', path, op.summary || '']);
+    }
+  }
+  return out;
+};
+
 const services = [];
+const OPS = {};
 for (const id of readdirSync(servicesDir).sort()) {
   const dir = join(servicesDir, id);
   const specPath = join(dir, 'service.json');
@@ -38,10 +51,14 @@ for (const id of readdirSync(servicesDir).sort()) {
     const raw = readFileSync(specPath, 'utf8');
     const doc = JSON.parse(raw);
     writeFileSync(join(distDir, `${id}.json`), raw);
-    services.push({ ...doc['x-catalog'], ops: countOps(doc), hash: sha(raw), spec: true });
+    const su = doc.servers?.[0]?.url || '';
+    let domain = '';
+    if (su && !su.includes('{')) { try { domain = new URL(su).hostname.replace(/^www\./, ''); } catch {} }
+    OPS[id] = opsList(doc);
+    services.push({ ...doc['x-catalog'], ops: countOps(doc), hash: sha(raw), spec: true, domain });
   } else if (existsSync(metaPath)) {
     const doc = JSON.parse(readFileSync(metaPath, 'utf8'));
-    services.push({ ...doc['x-catalog'], ops: 0, hash: null, spec: false });
+    services.push({ ...doc['x-catalog'], ops: 0, hash: null, spec: false, domain: '' });
   }
 }
 
@@ -57,14 +74,15 @@ writeFileSync(join(distDir, 'index.json'), JSON.stringify(index, null, 2) + '\n'
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const cards = services.map((s) => {
   const initial = esc((s.label || '?').charAt(0).toUpperCase());
+  const iconSrc = s.xLogo ? esc(s.xLogo) : `https://cdn.simpleicons.org/${encodeURIComponent(s.icon || s.id)}`;
   return `    <article class="card${s.spec ? '' : ' stub'}" data-search="${esc(`${s.id} ${s.label} ${(s.aliases || []).join(' ')} ${s.category}`.toLowerCase())}">
-      <img src="https://cdn.simpleicons.org/${encodeURIComponent(s.icon || s.id)}" alt="" loading="lazy"
-           onerror="this.replaceWith(Object.assign(document.createElement('span'), { className: 'ph', textContent: '${initial}' }))">
+      <img src="${iconSrc}" alt="" loading="lazy" data-dom="${esc(s.domain || '')}" data-ph="${initial}" onerror="iconFail(this)">
       <div class="meta">
         <h3>${esc(s.label)}${s.featured ? ' <span class="star" title="Featured">★</span>' : ''}</h3>
         ${s.spec ? `<code>api("${esc(s.id)}")</code>` : ''}
-        <p class="meta-line">${s.spec ? `${s.ops} operation${s.ops === 1 ? '' : 's'} · ${esc(s.category)}` : esc(s.category)}</p>
+        <p class="meta-line">${s.spec ? `<button class="ops-toggle" data-id="${esc(s.id)}" aria-expanded="false">▸ ${s.ops} operation${s.ops === 1 ? '' : 's'}</button> · ${esc(s.category)}` : esc(s.category)}</p>
         ${s.spec ? '<span class="badge ok">verified</span>' : ''}
+        ${s.spec ? `<div class="ops" id="ops-${esc(s.id)}" hidden></div>` : ''}
       </div>
     </article>`;
 }).join('\n');
@@ -98,6 +116,15 @@ const html = `<!doctype html>
   .badge.stub { background:#fef9c3; color:#854d0e; }
   @media (prefers-color-scheme: dark) { .badge.ok { background:#14532d; color:#bbf7d0; } .badge.stub { background:#713f12; color:#fef08a; } }
   .card.stub { opacity:.75; }
+  .ops-toggle { background:none; border:none; color:var(--accent); font:inherit; font-size:12px; cursor:pointer; padding:0; }
+  .ops-toggle:hover { text-decoration:underline; }
+  .ops { margin-top:8px; border-top:1px solid var(--line); padding-top:8px; display:flex; flex-direction:column; gap:4px; max-height:260px; overflow:auto; }
+  .op { display:flex; gap:6px; align-items:baseline; font-size:11.5px; flex-wrap:wrap; }
+  .op .m { font-weight:700; font-size:9px; padding:1px 4px; border-radius:4px; background:var(--line); flex:none; }
+  .op .m-get { color:#166534; } .op .m-post { color:#1d4ed8; } .op .m-delete { color:#b91c1c; } .op .m-put, .op .m-patch { color:#854d0e; }
+  .op code { font-size:11.5px; color:var(--accent); }
+  .op .p { color:var(--mut); font-family:ui-monospace,monospace; font-size:10.5px; }
+  .op .s { color:var(--mut); font-size:10.5px; }
   footer { max-width:1080px; margin:0 auto; padding:0 20px 40px; color:var(--mut); font-size:13px; }
   footer a { color:var(--accent); }
 </style>
@@ -118,11 +145,41 @@ ${cards}
   <a href="CONTRIBUTING.md">CONTRIBUTING.md</a>.
 </footer>
 <script>
+  const OPS = ${JSON.stringify(OPS)};
+  const escHtml = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const q = document.getElementById('q');
   q.addEventListener('input', () => {
     const t = q.value.trim().toLowerCase();
     for (const el of document.querySelectorAll('.card')) el.classList.toggle('hide', t && !el.dataset.search.includes(t));
   });
+  document.querySelectorAll('.ops-toggle').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.id;
+      const panel = document.getElementById('ops-' + id);
+      const open = !panel.hasAttribute('hidden');
+      if (open) { panel.setAttribute('hidden', ''); btn.setAttribute('aria-expanded', 'false'); btn.textContent = btn.textContent.replace('▾', '▸'); }
+      else {
+        if (!panel.dataset.loaded) {
+          panel.innerHTML = (OPS[id] || []).map((o) => '<div class="op"><span class="m m-' + o[0].toLowerCase() + '">' + o[0] + '</span><code>' + escHtml(o[1]) + '</code><span class="p">' + escHtml(o[2]) + '</span>' + (o[3] ? '<span class="s">' + escHtml(o[3]) + '</span>' : '') + '</div>').join('') || '<div class="op">no operations</div>';
+          panel.dataset.loaded = '1';
+        }
+        panel.removeAttribute('hidden'); btn.setAttribute('aria-expanded', 'true'); btn.textContent = btn.textContent.replace('▸', '▾');
+      }
+    });
+  });
+  // Icon cascade (mirrors provider-icon.ts): x-logo/simple-icons -> domain favicon -> letter
+  function iconFail(img) {
+    const dom = img.dataset.dom;
+    if (dom && !img.dataset.fav) {
+      img.dataset.fav = '1';
+      img.src = 'https://icons.duckduckgo.com/ip3/' + encodeURIComponent(dom) + '.ico';
+      return;
+    }
+    const ph = document.createElement('span');
+    ph.className = 'ph';
+    ph.textContent = img.dataset.ph;
+    img.replaceWith(ph);
+  }
 </script>
 </body>
 </html>

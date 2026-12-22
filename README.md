@@ -52,9 +52,14 @@ describe public REST APIs and carry no vendor code. Scripts and CI are
 
 ## CircuitFlow & Circuitry
 
-- **[CircuitFlow](https://github.com/johnwylie70/CircuitFlow)** — plain-Python
-  workflows & agents; `api("service")` resolves a provider here to a Plugin whose
-  operations are attribute calls.
+This catalogue is the endpoint library for a visual-to-code agent toolchain:
+
+- **[CircuitFlow](https://github.com/johnwylie70/CircuitFlow)** — the plain-Python
+  workflow & agent runtime. `api("service")` resolves a provider here into a Plugin
+  whose operations are attribute calls — no per-endpoint glue code.
 - **[Circuitry](https://github.com/johnwylie70/Circuitry)** — the visual studio /
-  IDE ([circuitry.dev](https://www.circuitry.dev)); its plugin nodes and
-  integrations gallery use the same catalogue.
+  IDE ([circuitry.dev](https://www.circuitry.dev)) where you design agentic
+  workflows by dragging providers and API-call nodes onto a canvas. Circuitry
+  generates the Python for you: CircuitFlow code that makes `api(...)` calls to any
+  endpoint in this library, by name. Design the agent visually; run it as plain
+  Python against these providers.
