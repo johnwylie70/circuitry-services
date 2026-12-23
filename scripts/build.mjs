@@ -174,6 +174,10 @@ ${cards}
       const panel = document.getElementById('ops-' + id);
       const card = btn.closest('.card');
       const open = !panel.hasAttribute('hidden');
+      // Expanding a card to full width re-flows the grid and can move the card
+      // (and the ops panel) away from the cursor or off-screen. Anchor the
+      // clicked toggle back under the mouse with a smooth scroll after layout.
+      const beforeTop = btn.getBoundingClientRect().top;
       if (open) {
         panel.setAttribute('hidden', '');
         card?.classList.remove('expanded');
@@ -192,6 +196,10 @@ ${cards}
         btn.setAttribute('aria-expanded', 'true');
         btn.textContent = btn.textContent.replace('▸', '▾');
       }
+      requestAnimationFrame(() => {
+        const delta = btn.getBoundingClientRect().top - beforeTop;
+        if (Math.abs(delta) > 1) window.scrollBy({ top: delta, behavior: 'smooth' });
+      });
     });
   });
   // Copy an operation's api("service").operationId call; works from the expanded card.
