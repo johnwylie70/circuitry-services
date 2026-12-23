@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Aws S3",
+    "title": "AWS S3",
     "version": "1.0.0"
   },
   "servers": [
@@ -363,7 +363,7 @@
   },
   "x-catalog": {
     "id": "aws-s3",
-    "label": "Aws S3",
+    "label": "AWS S3",
     "category": "Developer",
     "icon": "aws-s3",
     "aliases": [],

@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Sim",
+    "title": "Dune.Sim",
     "version": "1.0.0"
   },
   "servers": [
@@ -498,7 +498,7 @@
   },
   "x-catalog": {
     "id": "dune",
-    "label": "Sim",
+    "label": "Dune.Sim",
     "category": "Crypto",
     "icon": "dune",
     "aliases": [],

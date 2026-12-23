@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Binance Spot",
+    "title": "Binance.Spot",
     "version": "1.0.0"
   },
   "servers": [
@@ -347,7 +347,7 @@
   },
   "x-catalog": {
     "id": "binance",
-    "label": "Binance Spot",
+    "label": "Binance.Spot",
     "category": "Crypto",
     "icon": "binance",
     "aliases": [],

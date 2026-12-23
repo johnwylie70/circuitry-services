@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Records",
+    "title": "Zoho CRM.Records",
     "version": "1.0.0"
   },
   "servers": [
@@ -400,7 +400,7 @@
   },
   "x-catalog": {
     "id": "zohocrm",
-    "label": "Records",
+    "label": "Zoho CRM.Records",
     "category": "CRM",
     "icon": "zohocrm",
     "aliases": [],

@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Exchange",
+    "title": "Upbit.Exchange",
     "version": "1.0.0"
   },
   "servers": [
@@ -278,7 +278,7 @@
   },
   "x-catalog": {
     "id": "upbit",
-    "label": "Exchange",
+    "label": "Upbit.Exchange",
     "category": "Crypto",
     "icon": "upbit",
     "aliases": [],

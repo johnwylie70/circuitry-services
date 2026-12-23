@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Evm",
+    "title": "Moralis.Evm",
     "version": "1.0.0"
   },
   "servers": [
@@ -437,7 +437,7 @@
   },
   "x-catalog": {
     "id": "moralis",
-    "label": "Evm",
+    "label": "Moralis.Evm",
     "category": "Crypto",
     "icon": "moralis",
     "aliases": [],

@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Ankr Advanced",
+    "title": "Ankr.Advanced",
     "version": "1.0.0"
   },
   "servers": [
@@ -193,7 +193,7 @@
   },
   "x-catalog": {
     "id": "ankr",
-    "label": "Ankr Advanced",
+    "label": "Ankr.Advanced",
     "category": "Crypto",
     "icon": "ankr",
     "aliases": [],

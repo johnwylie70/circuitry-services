@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Firebase Management",
+    "title": "Google Firebase Management",
     "version": "1.0.0"
   },
   "servers": [
@@ -648,7 +648,7 @@
   },
   "x-catalog": {
     "id": "google-firebase",
-    "label": "Firebase Management",
+    "label": "Google Firebase Management",
     "category": "Developer",
     "icon": "google-firebase",
     "aliases": [],

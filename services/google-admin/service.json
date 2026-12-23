@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Google Workspace",
+    "title": "Google Workspace Admin",
     "version": "1.0.0"
   },
   "servers": [
@@ -634,7 +634,7 @@
   },
   "x-catalog": {
     "id": "google-admin",
-    "label": "Google Workspace",
+    "label": "Google Workspace Admin",
     "category": "Productivity",
     "icon": "google-admin",
     "aliases": [],

@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Aws Dynamodb",
+    "title": "AWS DynamoDB",
     "version": "1.0.0"
   },
   "servers": [
@@ -485,7 +485,7 @@
   },
   "x-catalog": {
     "id": "aws-dynamodb",
-    "label": "Aws Dynamodb",
+    "label": "AWS DynamoDB",
     "category": "Developer",
     "icon": "aws-dynamodb",
     "aliases": [],

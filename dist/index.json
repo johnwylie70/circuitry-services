@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-22T13:24:11.171Z",
+  "generated": "2026-12-23T13:33:51.977Z",
   "count": 438,
   "specCount": 438,
   "services": [
     {
       "id": "0x",
-      "label": "Evm",
+      "label": "0x.Evm",
       "category": "Crypto",
       "icon": "0x",
       "aliases": [],
@@ -14,7 +14,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "bf824585d744cd2a3f280c9ee436c885ce666a6867d53ad85cbddf167c8b2969",
+      "hash": "33591e58ff934b503369abc9eb830a745639d78a42c2985cf4de272bc860e4e4",
       "spec": true,
       "domain": "0x.org"
     },
@@ -189,7 +189,7 @@
     },
     {
       "id": "alchemy",
-      "label": "Prices",
+      "label": "Alchemy.Prices",
       "category": "Crypto",
       "icon": "alchemy",
       "aliases": [],
@@ -198,7 +198,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 3,
-      "hash": "02810b58962d963446c3a63dd1cb3dc541c6204195215c0ab21eaae3127fd224",
+      "hash": "835330359cdb023b5a9b0fdcde68f2a95d55cfea1428e3de8a3bc009f45ae4fc",
       "spec": true,
       "domain": "alchemy.com"
     },
@@ -220,7 +220,7 @@
     },
     {
       "id": "alpaca",
-      "label": "Trader",
+      "label": "Alpaca.Trader",
       "category": "Finance",
       "icon": "alpaca",
       "aliases": [],
@@ -229,13 +229,13 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "1956501efb94bd14630e968eee82062dc290186f28a960e22f3a9a12cae59895",
+      "hash": "6e044d94951144134ede8bdb2314bca0f1096a97c71ad24a9eea4a0c93339047",
       "spec": true,
       "domain": "alpaca.markets"
     },
     {
       "id": "amberdata",
-      "label": "Market",
+      "label": "Amberdata.Market",
       "category": "Crypto",
       "icon": "amberdata",
       "aliases": [],
@@ -244,7 +244,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "779edc1ebcdc7d66aa285c5893e9a22cfd3d04d5e30131a72a249ca005edd477",
+      "hash": "b1bbd6d19cf00fb9cfe79f86885fd745b645dfe9c932c9df4e1764bbb0b02a64",
       "spec": true,
       "domain": "amberdata.com"
     },
@@ -265,7 +265,7 @@
     },
     {
       "id": "ankr",
-      "label": "Ankr Advanced",
+      "label": "Ankr.Advanced",
       "category": "Crypto",
       "icon": "ankr",
       "aliases": [],
@@ -274,7 +274,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "52a759392a0092bb5c7431cd52b41fa10e904aaf2a9bf8b9aa56817708246698",
+      "hash": "fd8f470fcee58f112fc35d38858950499b1a78eb43fa9b8d5bab6708650ebe73",
       "spec": true,
       "domain": "ankr.com"
     },
@@ -419,7 +419,7 @@
     },
     {
       "id": "aws-acm",
-      "label": "Aws Certificate Manager",
+      "label": "AWS Certificate Manager",
       "category": "Developer",
       "icon": "aws-acm",
       "aliases": [],
@@ -429,13 +429,13 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 11,
-      "hash": "5ab9d7203a815e7868ef56ff149504a68f0318b94325eb27c47e530803e42917",
+      "hash": "f4f162c432d757a6ded2d34c0ec555a78a506241220d4257a6df86ebac7a397a",
       "spec": true,
       "domain": ""
     },
     {
       "id": "aws-cognito",
-      "label": "Aws Cognito",
+      "label": "AWS Cognito",
       "category": "Developer",
       "icon": "aws-cognito",
       "aliases": [],
@@ -445,13 +445,13 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 12,
-      "hash": "45eb6cec3c89f1fd6fde549300c3190f41c97716e4bf07d02277328f3ae81bf4",
+      "hash": "58a29fd96bb6108fad6d99f932bb5c3cfea90fe49182ac48909f66a9d3665611",
       "spec": true,
       "domain": ""
     },
     {
       "id": "aws-comprehend",
-      "label": "Aws Comprehend",
+      "label": "AWS Comprehend",
       "category": "Developer",
       "icon": "aws-comprehend",
       "aliases": [],
@@ -461,13 +461,13 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 10,
-      "hash": "2970c972052cd114f4cc25068909627d45df5bf8610e7664234f9ba376bd8c54",
+      "hash": "bec7d40fd69a9087370194136ef558a22ee5ccc263b2dc4176ee88e56b430604",
       "spec": true,
       "domain": ""
     },
     {
       "id": "aws-dynamodb",
-      "label": "Aws Dynamodb",
+      "label": "AWS DynamoDB",
       "category": "Developer",
       "icon": "aws-dynamodb",
       "aliases": [],
@@ -477,13 +477,13 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 12,
-      "hash": "dd951aabad984d3793fa32550b8c0a8bbc78952ef92fcd92491bbae979f879ef",
+      "hash": "824757f0827b22ef265b790199f0ad04cd9593f88c7c7ab7ea337fc2e18a599b",
       "spec": true,
       "domain": ""
     },
     {
       "id": "aws-iam",
-      "label": "Aws Iam",
+      "label": "AWS IAM",
       "category": "Developer",
       "icon": "aws-iam",
       "aliases": [],
@@ -492,13 +492,13 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 12,
-      "hash": "3c4a74272d428234a37626ef91706e8a928956d69457c099dabc2267eeee455a",
+      "hash": "60536b57158da5c03e4f52a194078c64487d9c1744a5e9b9fbae1898310a74a4",
       "spec": true,
       "domain": "amazonaws.com"
     },
     {
       "id": "aws-lambda",
-      "label": "Aws Lambda",
+      "label": "AWS Lambda",
       "category": "Developer",
       "icon": "aws-lambda",
       "aliases": [],
@@ -508,13 +508,13 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 10,
-      "hash": "a898913ec9a8c5c970a7bea5dd674ba48a4b489aa7b6f831e0d86270bf615b6b",
+      "hash": "1f775efacb4f2a7234bb362e089ca9aa5938c94f7d21eb1f12505fd20bb8263d",
       "spec": true,
       "domain": ""
     },
     {
       "id": "aws-rekognition",
-      "label": "Aws Rekognition",
+      "label": "AWS Rekognition",
       "category": "Developer",
       "icon": "aws-rekognition",
       "aliases": [],
@@ -524,13 +524,13 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 11,
-      "hash": "d52e42719194af109ef83fc1458c1750a1651dd14f2aadbbab8e2e537daf0088",
+      "hash": "b5b4a7a6674cddfa475e2ef940d9c8d8183aa7fc585f1f09c2b763696c61706b",
       "spec": true,
       "domain": ""
     },
     {
       "id": "aws-s3",
-      "label": "Aws S3",
+      "label": "AWS S3",
       "category": "Developer",
       "icon": "aws-s3",
       "aliases": [],
@@ -540,13 +540,13 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 11,
-      "hash": "94a432bd2159730b6c7202edccc4e9aec1f20e2dd73d10e7a898348af64ab9fc",
+      "hash": "404c9db837d0e426747cf3e87d91678768b65ec9bb10e98a2fab271ced290415",
       "spec": true,
       "domain": ""
     },
     {
       "id": "aws-ses",
-      "label": "Aws Ses",
+      "label": "AWS SES",
       "category": "Developer",
       "icon": "aws-ses",
       "aliases": [],
@@ -556,13 +556,13 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 12,
-      "hash": "2b05b3c84fdc1a1d0ef5a11469f291bc46a229de4614910794022371ea1e870f",
+      "hash": "3caf36b9767186fb98928c86d8984fad43e7d25ca226c233534a112313364478",
       "spec": true,
       "domain": ""
     },
     {
       "id": "aws-sqs",
-      "label": "Aws Sqs",
+      "label": "AWS SQS",
       "category": "Developer",
       "icon": "aws-sqs",
       "aliases": [],
@@ -572,13 +572,13 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 12,
-      "hash": "b3837deb4aa35f77deadd85539c79bf147f888743d39303d79c537bdac7a5790",
+      "hash": "3d1f21f7e9d0246c24b9065d71261371274aee60726e584562f90e3386494dda",
       "spec": true,
       "domain": ""
     },
     {
       "id": "aws-textract",
-      "label": "Aws Textract",
+      "label": "AWS Textract",
       "category": "Developer",
       "icon": "aws-textract",
       "aliases": [],
@@ -588,13 +588,13 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 12,
-      "hash": "50df5989cdaf9d3b16dbbee459b321c013c000677231e70b4b45bc18e5d066a5",
+      "hash": "7d847a504639f6eeedcf42cb07342b24801f378ab932ff51db6b24f6b99f7476",
       "spec": true,
       "domain": ""
     },
     {
       "id": "aws-transcribe",
-      "label": "Aws Transcribe",
+      "label": "AWS Transcribe",
       "category": "Developer",
       "icon": "aws-transcribe",
       "aliases": [],
@@ -604,7 +604,7 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 9,
-      "hash": "097e234ea05948e8b48b4ed91ea5cfbe262d7cacb7ac6744b2297c71e4eeb863",
+      "hash": "18aaf278243532157c72bc179dea5b26ee3819543a8088c35774e2aeaf1f0a8b",
       "spec": true,
       "domain": ""
     },
@@ -731,7 +731,7 @@
     },
     {
       "id": "binance",
-      "label": "Binance Spot",
+      "label": "Binance.Spot",
       "category": "Crypto",
       "icon": "binance",
       "aliases": [],
@@ -740,7 +740,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "6658ac9b5a0812d39b19cdf635a9d1f282e919da739d04bb4697b4074fee6eda",
+      "hash": "7e25566e3958b17efbaf9a3b90c43bddbf2a9ce72b5094d4c7e4acb9c326517a",
       "spec": true,
       "domain": "binance.com"
     },
@@ -776,7 +776,7 @@
     },
     {
       "id": "bitflyer",
-      "label": "Bitflyer Lightning",
+      "label": "bitFlyer.Lightning",
       "category": "Crypto",
       "icon": "bitflyer",
       "aliases": [],
@@ -785,7 +785,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "c18add3adc19ed5b79065e8cf830c469099bd2293918317f6d7792606a0d9c44",
+      "hash": "dee8d0258f239ef30b8b580d027e54c6610f7369f01ef1b12a6d856d68b50d44",
       "spec": true,
       "domain": "bitflyer.com"
     },
@@ -883,7 +883,7 @@
     },
     {
       "id": "blockchair",
-      "label": "Ton",
+      "label": "Blockchair.Ton",
       "category": "Crypto",
       "icon": "blockchair",
       "aliases": [],
@@ -893,13 +893,13 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 8,
-      "hash": "0720b108616a43e62dbbf1a0ffded95974cdcd666e4cc404e333f248a0a6fb50",
+      "hash": "ff717b1e97a4d07c7d2ebc92a300b1486af439afb8e661f8eee0bba2f980e0fe",
       "spec": true,
       "domain": ""
     },
     {
       "id": "blockstream",
-      "label": "Blockstream Esplora",
+      "label": "Blockstream.Esplora",
       "category": "Crypto",
       "icon": "blockstream",
       "aliases": [],
@@ -908,13 +908,13 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "0abe14160698c4b0e4a393d5e931092f4eb84d27c045696e5a5284c60bf511cc",
+      "hash": "93481d50fa4aff55d37c753adb6a11ceb22c9cc7a3b5bd0de4c816261a631071",
       "spec": true,
       "domain": "blockstream.info"
     },
     {
       "id": "bluesky",
-      "label": "At Protocol Xrpc",
+      "label": "Bluesky.AT Protocol XRPC",
       "category": "Content",
       "icon": "bluesky",
       "aliases": [],
@@ -923,7 +923,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "46af898def387a12749384cf91efc58e98f3204261b67b5c8460542f97e6452a",
+      "hash": "f147ac6e0e5cb6529be26c7744bf75062be5a722e094b8fbac1b16e8b6d69b83",
       "spec": true,
       "domain": "example.invalid"
     },
@@ -945,7 +945,7 @@
     },
     {
       "id": "brandfetch",
-      "label": "Brandfetch API",
+      "label": "Brandfetch",
       "category": "Other",
       "icon": "brandfetch",
       "aliases": [],
@@ -954,7 +954,7 @@
       "featured": false,
       "specSource": "jentic: https://raw.githubusercontent.com/jentic/jentic-public-apis/main/apis/openapi/brandfetch.com/main/1.0.0/openapi.json",
       "ops": 14,
-      "hash": "8a86b548510199ba0ac5448ee3e3c0a38e92ba0fd8414497d698c9c39b8c8cfd",
+      "hash": "4b7dba0a4536a16b4f6f46f536e895c28fe9d0b63946a1298cdfe1eea16a3fbf",
       "spec": true,
       "domain": "brandfetch.io"
     },
@@ -975,7 +975,7 @@
     },
     {
       "id": "brightdata",
-      "label": "Bright",
+      "label": "Bright Data",
       "category": "Data",
       "icon": "brightdata",
       "aliases": [],
@@ -984,7 +984,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 16,
-      "hash": "b1d5ee76c9039b8738aaa267ce988b393ba8c10bf94b6e248a5abc02b1b52a94",
+      "hash": "a3c814101cfe516e2b4b523182ca11fe4fb15e881e009baa82fdff8db9b0183a",
       "spec": true,
       "domain": "brightdata.com"
     },
@@ -1082,7 +1082,7 @@
     },
     {
       "id": "chainbase",
-      "label": "Token",
+      "label": "Chainbase.Token",
       "category": "Crypto",
       "icon": "chainbase",
       "aliases": [],
@@ -1091,7 +1091,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 6,
-      "hash": "a87a64b19be40c2c0a8061766f40c015559a78b28975eca07ad0c05a0dfd5c34",
+      "hash": "880d36fb83222ef04a7c7fb268ed97b9e638957ccf29a7167b575492f7699504",
       "spec": true,
       "domain": "chainbase.online"
     },
@@ -1157,7 +1157,7 @@
     },
     {
       "id": "cisco",
-      "label": "Cisco PSIRT openVuln API",
+      "label": "Cisco PSIRT openVuln",
       "category": "Other",
       "icon": "cisco",
       "aliases": [],
@@ -1166,7 +1166,7 @@
       "featured": false,
       "specSource": "jentic: https://raw.githubusercontent.com/jentic/jentic-public-apis/main/apis/openapi/cisco.com/main/0.0.3/openapi.json",
       "ops": 19,
-      "hash": "b11a046b82df7f26558bb9f2f96e35bcb2019de565a508a2f7afdbd8b7d02e6f",
+      "hash": "e4f6e9bbd6c43465fd4bf9410d96c4870d7101e1056d454b351529995ee419dd",
       "spec": true,
       "domain": "cisco.com"
     },
@@ -1324,7 +1324,7 @@
     },
     {
       "id": "coinapi",
-      "label": "Coinapi Market",
+      "label": "CoinAPI.Market",
       "category": "Crypto",
       "icon": "coinapi",
       "aliases": [],
@@ -1333,7 +1333,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "503c8a71ee9272c961e5e948d3ee9053bf0c8e1c0cfb72a6c61c1559ff951ae8",
+      "hash": "b4c445703c49c663fa752bf3551ce6a9e20bc19ae9197252162d3d96de0f09c3",
       "spec": true,
       "domain": "coinapi.io"
     },
@@ -1369,7 +1369,7 @@
     },
     {
       "id": "coinbaseexchange",
-      "label": "Coinbase Exchange",
+      "label": "Coinbase Exchange.Market Data",
       "category": "Crypto",
       "icon": "coinbaseexchange",
       "aliases": [],
@@ -1378,13 +1378,13 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "21ee8766df480f46b65365b18923362ed52d81058ea4e64753c4fb4c59c7eaeb",
+      "hash": "e452832489663ea8a61cdb911662911037a6e64d6497f1a032d40cb1608aec54",
       "spec": true,
       "domain": "coinbase.com"
     },
     {
       "id": "coincheck",
-      "label": "Coincheck Crypto Exchange",
+      "label": "Coincheck.Exchange",
       "category": "Crypto",
       "icon": "coincheck",
       "aliases": [],
@@ -1393,13 +1393,13 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "8bda0110732d9f53a99a2eab3056c9a6bc178da713a858d72dbe831384c6b625",
+      "hash": "6339168dd7a224820b0a124a104efaf2929e940dccd955dc17493e911d1c2514",
       "spec": true,
       "domain": "coincheck.com"
     },
     {
       "id": "coingecko",
-      "label": "Coingecko Demo",
+      "label": "CoinGecko.Demo",
       "category": "Crypto",
       "icon": "coingecko",
       "aliases": [],
@@ -1408,13 +1408,13 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "f64a472cf9830421d2f30c5001ef8af7764dfe4cad45bdc5e2179aa69d00cce3",
+      "hash": "88921c334fcdd6b6e3fdfa9a38c4283652d6c0e850f2f9b231ce49b73a40a459",
       "spec": true,
       "domain": "coingecko.com"
     },
     {
       "id": "coinmarketcap",
-      "label": "Coinmarketcap Cryptocurrency",
+      "label": "CoinMarketCap.Cryptocurrency",
       "category": "Crypto",
       "icon": "coinmarketcap",
       "aliases": [],
@@ -1423,7 +1423,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "ea1a15748bd5884f941df1020f9abd8aba79b295a248022cf4d76c22fd733879",
+      "hash": "9010a63b7c99dc3539690de5a8ddab82096f597e19212bab80eaf69af6971437",
       "spec": true,
       "domain": "coinmarketcap.com"
     },
@@ -1474,7 +1474,7 @@
     },
     {
       "id": "convertkit",
-      "label": "Kit",
+      "label": "Kit (ConvertKit)",
       "category": "Marketing",
       "icon": "convertkit",
       "aliases": [],
@@ -1483,7 +1483,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 20,
-      "hash": "07d7dd9e77c6cdb445b6e2b398d675f20d143b03cb1d8304412dd4440656022f",
+      "hash": "44a169dfa9d5ded48f8ba18d720d98aa79adde93cd4283c74788bbf7b0bc77ea",
       "spec": true,
       "domain": "kit.com"
     },
@@ -1520,7 +1520,7 @@
     },
     {
       "id": "covalent",
-      "label": "Covalent Unified",
+      "label": "Covalent.Unified",
       "category": "Crypto",
       "icon": "covalent",
       "aliases": [],
@@ -1529,13 +1529,13 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "286ecfcb41c1749302532cc4efa00664c4e3739d45093ac79dd7b30d9e2fe23a",
+      "hash": "2f0fc59f7d0102d3e839f2daa164d14545cb9ef7cda119273eebae9881404b7b",
       "spec": true,
       "domain": "covalenthq.com"
     },
     {
       "id": "cowswap",
-      "label": "Order Book",
+      "label": "CoW Swap.Order Book",
       "category": "Crypto",
       "icon": "cowswap",
       "aliases": [],
@@ -1544,7 +1544,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "f14630a22f62a5051a67a3334b2f62cc3b3191b89c2e5756e5f9848f64b94c78",
+      "hash": "7ea4f50cf3d084de20c2f37c8053e47d834d4397e481cdeb3b8393c49c29db65",
       "spec": true,
       "domain": "cow.fi"
     },
@@ -1932,7 +1932,7 @@
     },
     {
       "id": "dune",
-      "label": "Sim",
+      "label": "Dune.Sim",
       "category": "Crypto",
       "icon": "dune",
       "aliases": [],
@@ -1941,13 +1941,13 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "051265951c0055fe1aee763ddc708e53c168906f6165a6b921dc428fd4cb4b40",
+      "hash": "a12a352e00fb327573006ae77a936934129690142c44abe153442e341e465e5a",
       "spec": true,
       "domain": "dune.com"
     },
     {
       "id": "dydx",
-      "label": "Indexer",
+      "label": "dYdX.Indexer",
       "category": "Crypto",
       "icon": "dydx",
       "aliases": [],
@@ -1956,7 +1956,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "b3e2f10e6f23d61dbf1132cf645beea54d7f920df47f2f6d800db8747ab72d48",
+      "hash": "e44c4586ec4486dbfa589f1fb8c144c3ecfa134ef06ef1d3666784d9bdc99dcb",
       "spec": true,
       "domain": "example.invalid"
     },
@@ -2101,7 +2101,7 @@
     },
     {
       "id": "evolutionapi",
-      "label": "Evolution",
+      "label": "Evolution API",
       "category": "Communication",
       "icon": "evolutionapi",
       "aliases": [],
@@ -2112,7 +2112,7 @@
       "needsHost": true,
       "lastVerified": "2026-12-22",
       "ops": 17,
-      "hash": "e39cbe6da092bb7e29032d3762b52106fd09ed1d22b8acb2ced0fff45af02cd9",
+      "hash": "3d842943c90d944f15ca1d7529a37bf78f20586ab9de4771c46698aff02025f4",
       "spec": true,
       "domain": ""
     },
@@ -2380,7 +2380,7 @@
     },
     {
       "id": "getstream",
-      "label": "Stream",
+      "label": "GetStream",
       "category": "Communication",
       "icon": "getstream",
       "aliases": [],
@@ -2389,7 +2389,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "af543d8c05789874dfe67b3b95d52ea1623e59341b9c9b2613a1a52d5f81bb03",
+      "hash": "f683a856e4aec174674a43904e97d9ede09dde0128e211534a8be56526f25ef9",
       "spec": true,
       "domain": "stream-io-api.com"
     },
@@ -2475,7 +2475,7 @@
     },
     {
       "id": "gmx",
-      "label": "Gmx Io Gmx",
+      "label": "GMX",
       "category": "Crypto",
       "icon": "gmx",
       "aliases": [],
@@ -2484,7 +2484,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "350a76ca767ef77c5d35815de0c6877800927771e4921eb591095f55ae16c38b",
+      "hash": "699cda2d4c75f11e272046ecbdaaf65f91f8766df28aa31b315f4833d112965b",
       "spec": true,
       "domain": "gmxapi.io"
     },
@@ -2551,7 +2551,7 @@
     },
     {
       "id": "google-admin",
-      "label": "Google Workspace",
+      "label": "Google Workspace Admin",
       "category": "Productivity",
       "icon": "google-admin",
       "aliases": [],
@@ -2560,7 +2560,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 18,
-      "hash": "99a8db96dab1a97b3aa6f92fae475d7f4ba16cdf078223d0dbd56630feee516b",
+      "hash": "6a0402c00651f0c26567734132c439da9f563601f731d032a46118e59c8c5b5b",
       "spec": true,
       "domain": "googleapis.com"
     },
@@ -2598,7 +2598,7 @@
     },
     {
       "id": "google-bigquery",
-      "label": "Bigquery",
+      "label": "Google BigQuery",
       "category": "Data",
       "icon": "google-bigquery",
       "aliases": [],
@@ -2607,7 +2607,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 15,
-      "hash": "bc99cd672296a45fdb5bd7aa4453642bc29027441becfa2234eb0f819170636e",
+      "hash": "c3f2b8163e5d0acd1caaad74e184827df00b705b19995828f84aed6d024ad1dd",
       "spec": true,
       "domain": "googleapis.com"
     },
@@ -2661,7 +2661,7 @@
     },
     {
       "id": "google-chat",
-      "label": "Google",
+      "label": "Google Chat",
       "category": "Communication",
       "icon": "google-chat",
       "aliases": [],
@@ -2671,7 +2671,7 @@
       "specSource": "scripts/seed-specs.ts (Circuitry)",
       "lastVerified": "2026-12-22",
       "ops": 19,
-      "hash": "c58320fe9de6563a516be8058dcee47cd801e2af92b5e92f73fc2edf5c8806c5",
+      "hash": "95d962ffd113664319bedb41fd558a0d99e5159bc699650747b404e525951023",
       "spec": true,
       "domain": "googleapis.com"
     },
@@ -2692,7 +2692,7 @@
     },
     {
       "id": "google-contacts",
-      "label": "Google",
+      "label": "Google Contacts",
       "category": "Productivity",
       "icon": "google-contacts",
       "aliases": [],
@@ -2701,7 +2701,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 14,
-      "hash": "8a68805c9a50b6a78dfdb2164369e5bc0d5c4180c0d056657de692178e30693e",
+      "hash": "737dc464cb7ef8a38594a58cf609ec27bcda9be0f84335364edaff87610fc108",
       "spec": true,
       "domain": "googleapis.com"
     },
@@ -2739,7 +2739,7 @@
     },
     {
       "id": "google-firebase",
-      "label": "Firebase Management",
+      "label": "Google Firebase Management",
       "category": "Developer",
       "icon": "google-firebase",
       "aliases": [],
@@ -2748,7 +2748,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 15,
-      "hash": "91ef9bc3fe72f5bd1feb082169a2ec9c3f4c0c7fe2808c2fcb07968cd73a2032",
+      "hash": "07eac32a60d86b22effce4bd9ea41574980a2a9264382f4c1f01239d546e3447",
       "spec": true,
       "domain": "googleapis.com"
     },
@@ -2770,7 +2770,7 @@
     },
     {
       "id": "google-natural-language",
-      "label": "Cloud Natural Language",
+      "label": "Google Cloud Natural Language",
       "category": "Data",
       "icon": "google-natural-language",
       "aliases": [],
@@ -2779,7 +2779,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 4,
-      "hash": "29a918c56b6eb3e1d305e6cfe322696854d5d4a77579116dc29eeb04cbff52be",
+      "hash": "1c325cf8a3269d3bf3d13ec97700e14f27498943ee654f47ba8852a48e0cc60e",
       "spec": true,
       "domain": "googleapis.com"
     },
@@ -3033,7 +3033,7 @@
     },
     {
       "id": "helius",
-      "label": "Photon Indexer",
+      "label": "Helius.Photon Indexer",
       "category": "Crypto",
       "icon": "helius",
       "aliases": [],
@@ -3042,7 +3042,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "b841ddf9def2862d93dac97d36deb6391b50f91865ba1b29b784d67ba42402af",
+      "hash": "1a774054e8a228ca489a5117c02b092e832bf7600e2ea22c3f631e908c74eda1",
       "spec": true,
       "domain": "helius-rpc.com"
     },
@@ -3202,7 +3202,7 @@
     },
     {
       "id": "instantly",
-      "label": "Explorer",
+      "label": "Instantly.Explorer",
       "category": "CRM",
       "icon": "instantly",
       "aliases": [],
@@ -3211,7 +3211,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 7,
-      "hash": "99a2e597af20352d7701403576c18d309522f133fc8c928a2bfcb5726eca257c",
+      "hash": "b2dd6670d957ea27e6a6d9cd3ad33d87484cc418c645e03b4cd7c81ee31495d0",
       "spec": true,
       "domain": "instantly.ai"
     },
@@ -3342,7 +3342,7 @@
     },
     {
       "id": "jupiter",
-      "label": "Swap",
+      "label": "Jupiter.Swap",
       "category": "Crypto",
       "icon": "jupiter",
       "aliases": [],
@@ -3351,7 +3351,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 4,
-      "hash": "00b4eae9405017fd49b860b82a5bfd5c3ec346cff2dcb15823450d8e94759c9e",
+      "hash": "5b100720e4120f86ff9b72b0b5482a0489cb345149eeb523ec39e9489c0beff8",
       "spec": true,
       "domain": "jup.ag"
     },
@@ -3449,7 +3449,7 @@
     },
     {
       "id": "krakenfutures",
-      "label": "Kraken",
+      "label": "Kraken Futures",
       "category": "Crypto",
       "icon": "krakenfutures",
       "aliases": [],
@@ -3458,13 +3458,13 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "f11393b278b69eecc0e313d60d1cfedadb3afeff9924c2eaeb06d66dc5829139",
+      "hash": "82db723aa26a5f0c3e7347381f6d04c2f3c1e20b4e9f5e3d79a098c0a31ced67",
       "spec": true,
       "domain": "kraken.com"
     },
     {
       "id": "kucoin",
-      "label": "Spot",
+      "label": "KuCoin.Spot",
       "category": "Crypto",
       "icon": "kucoin",
       "aliases": [],
@@ -3473,13 +3473,13 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "f672fe772faa0833b159bac7bf70ffb27956b1e5550653a3d8076101b5d6c82c",
+      "hash": "313a500216c0c54d67d6a1601a70d12932db5f652f8672c567c77c330ff68e74",
       "spec": true,
       "domain": "example.invalid"
     },
     {
       "id": "kustomer",
-      "label": "Resources",
+      "label": "Kustomer.Resources",
       "category": "Support",
       "icon": "kustomer",
       "aliases": [],
@@ -3488,7 +3488,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "745f32426f82d9111f11d46be27564206591231dcc5ba7297127f61b08294a9e",
+      "hash": "c6942dafebd8beb4dd69e3c0bddb77e75b5c1b6a845733137c2f6587e707bf85",
       "spec": true,
       "domain": "kustomerapp.com"
     },
@@ -3633,7 +3633,7 @@
     },
     {
       "id": "loops",
-      "label": "Loops Openapi",
+      "label": "Loops",
       "category": "Communication",
       "icon": "loops",
       "aliases": [],
@@ -3642,7 +3642,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "c95af719612671f208ad306445cab9a1a16ac27f26ec53bc4120ca87838bc5b5",
+      "hash": "18b27856d1232bda0fb850315352b34a8309ff192e86605aa74f9b6f99bb2571",
       "spec": true,
       "domain": "loops.so"
     },
@@ -3927,7 +3927,7 @@
     },
     {
       "id": "messari",
-      "label": "Messari Metrics",
+      "label": "Messari.Metrics",
       "category": "Crypto",
       "icon": "messari",
       "aliases": [],
@@ -3936,7 +3936,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "81abbd2873a112876a674451529caf7eb4791012372974aa4d0c6e0436982ff5",
+      "hash": "f12cdccbb42213e736bd975515388c9268139b1623b5fea88a09333bbc2a8d26",
       "spec": true,
       "domain": "messari.io"
     },
@@ -3958,7 +3958,7 @@
     },
     {
       "id": "microsoft-cosmosdb",
-      "label": "Azure Cosmos Db",
+      "label": "Azure Cosmos DB",
       "category": "Data",
       "icon": "microsoft-cosmosdb",
       "aliases": [],
@@ -3968,7 +3968,7 @@
       "specSource": "scripts/seed-specs.ts (Circuitry)",
       "lastVerified": "2026-12-22",
       "ops": 17,
-      "hash": "1e491bc1fed3c5698c3bda0ab5e7042b3c12690647406719130f842924796d15",
+      "hash": "8311f4cf711108899649f646e2dae66ce5debff0ea52e0457a8a183f1e83cc1e",
       "spec": true,
       "domain": ""
     },
@@ -4038,7 +4038,7 @@
     },
     {
       "id": "microsoft-onedrive",
-      "label": "OneDrive",
+      "label": "Microsoft OneDrive",
       "category": "Productivity",
       "icon": "microsoft-onedrive",
       "aliases": [],
@@ -4048,13 +4048,13 @@
       "specSource": "scripts/seed-specs.ts (Circuitry)",
       "lastVerified": "2026-12-22",
       "ops": 2,
-      "hash": "9700ed0b613145788a6e83f7940d3403abf51af58fa880f58baab8af8ae6258a",
+      "hash": "2db82ce0c903284a72e1b2e131c1a208267b2b74deabb8d98aebbc44e35de087",
       "spec": true,
       "domain": "microsoft.com"
     },
     {
       "id": "microsoft-outlook",
-      "label": "Outlook",
+      "label": "Microsoft Outlook",
       "category": "Communication",
       "icon": "microsoft-outlook",
       "aliases": [],
@@ -4064,13 +4064,13 @@
       "specSource": "scripts/seed-specs.ts (Circuitry)",
       "lastVerified": "2026-12-22",
       "ops": 3,
-      "hash": "7c835a49c642af8c178ca7607c003183996acd77696eca7d01c119da257d9d46",
+      "hash": "f0dbbdbea515146db3184d2781ccf44a878c15e9ed82fab7937c02369feefc6f",
       "spec": true,
       "domain": "microsoft.com"
     },
     {
       "id": "microsoft-sharepoint",
-      "label": "Microsoft Sharepoint",
+      "label": "Microsoft SharePoint",
       "category": "Productivity",
       "icon": "microsoft-sharepoint",
       "aliases": [],
@@ -4080,7 +4080,7 @@
       "specSource": "scripts/seed-specs.ts (Circuitry)",
       "lastVerified": "2026-12-22",
       "ops": 20,
-      "hash": "90e4b1c2ed20536ad955bd019fcdcac73f7b93e91a744ce42ffaad8f3eb30681",
+      "hash": "608396379017306c8d61fc49eebff0764c1e211f96ce4dd35259f5628337b42c",
       "spec": true,
       "domain": "microsoft.com"
     },
@@ -4102,7 +4102,7 @@
     },
     {
       "id": "microsoft-teams",
-      "label": "Teams",
+      "label": "Microsoft Teams",
       "category": "Communication",
       "icon": "microsoft-teams",
       "aliases": [],
@@ -4112,7 +4112,7 @@
       "specSource": "scripts/seed-specs.ts (Circuitry)",
       "lastVerified": "2026-12-22",
       "ops": 23,
-      "hash": "15d71a0e0726a766da58bb9f098f9613fb2259da5bef99ab7decc3104409ed55",
+      "hash": "261e5b5bc7eeffe38b6f069c7cbe83eb636128277a4a07317b086cab12c5af2d",
       "spec": true,
       "domain": "microsoft.com"
     },
@@ -4257,7 +4257,7 @@
     },
     {
       "id": "moralis",
-      "label": "Evm",
+      "label": "Moralis.Evm",
       "category": "Crypto",
       "icon": "moralis",
       "aliases": [],
@@ -4266,7 +4266,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "db3273b51132369f5e7b04c447e91eb27c5ef9d46415b02905ce1ea1479ba1d4",
+      "hash": "369e88650456618379eb0e6dfe55e510c0614080d3a4755343eab1041e05a118",
       "spec": true,
       "domain": "moralis.io"
     },
@@ -4317,7 +4317,7 @@
     },
     {
       "id": "netlify",
-      "label": "Netlify S",
+      "label": "Netlify",
       "category": "Developer",
       "icon": "netlify",
       "aliases": [],
@@ -4326,7 +4326,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "efe63f2f0d3ca803beb99ca66e988c2ac2bdf210e81c2f4efdf14371081a9f25",
+      "hash": "71858030c2efbf525c278b7f378243d456edac4bb7e0731501b66253d72bdd47",
       "spec": true,
       "domain": "netlify.com"
     },
@@ -4378,7 +4378,7 @@
     },
     {
       "id": "ngrok",
-      "label": "Ngrok Openapi",
+      "label": "Ngrok",
       "category": "Developer",
       "icon": "ngrok",
       "aliases": [],
@@ -4387,7 +4387,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "c616930e12b3f004d65755e5c38a75198e036a9368cd0c39db70074097da22a2",
+      "hash": "53d3957a47816e8bbbef6384781b06d7ad3ffd60920971c69b8f9e069e163cef",
       "spec": true,
       "domain": "ngrok.com"
     },
@@ -4806,7 +4806,7 @@
     },
     {
       "id": "plausible",
-      "label": "Plausible Plugins",
+      "label": "Plausible",
       "category": "Marketing",
       "icon": "plausible",
       "aliases": [],
@@ -4815,13 +4815,13 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "9d2fad330638ce15d9a796841c4adee5e3859703253df5c23a2fac8778e36ecc",
+      "hash": "f35bc172f786d02b81e4ebcd432bb3d3360df5b06b82f74a31d13354c62e380d",
       "spec": true,
       "domain": "plausible.io"
     },
     {
       "id": "plivo",
-      "label": "Plivo Sms",
+      "label": "Plivo.SMS",
       "category": "Communication",
       "icon": "plivo",
       "aliases": [],
@@ -4830,7 +4830,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 3,
-      "hash": "c4c4caf8b77b14c05ae3826c155b89b9b951f3a9c59cfe174a75b6ff600b121e",
+      "hash": "34b398f6d64d1c18b51210e8cab6cbf916ce3cb885337a6cd0a026228b5ac3fc",
       "spec": true,
       "domain": "plivo.com"
     },
@@ -5050,7 +5050,7 @@
     },
     {
       "id": "quickbase",
-      "label": "Quick Base API",
+      "label": "Quickbase",
       "category": "Other",
       "icon": "quickbase",
       "aliases": [],
@@ -5059,7 +5059,7 @@
       "featured": false,
       "specSource": "jentic: https://raw.githubusercontent.com/jentic/jentic-public-apis/main/apis/openapi/quickbase.com/main/1.0.0/openapi.json",
       "ops": 66,
-      "hash": "89b1f15e2ca4c1817b043c24111ae07fbe7909d684e50945adfef9bc45ee74d9",
+      "hash": "fbe8d03151726e34f72734e92594ee95af258283a786ca086e8c3a92c346c699",
       "spec": true,
       "domain": "quickbase.com"
     },
@@ -5095,7 +5095,7 @@
     },
     {
       "id": "quicknode",
-      "label": "Streams",
+      "label": "QuickNode.Streams",
       "category": "Crypto",
       "icon": "quicknode",
       "aliases": [],
@@ -5104,7 +5104,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "d245c765954043bebcf8f334de68ee1371a0632291f809dc2b67351bacac13cb",
+      "hash": "019b5ab035d492ea4cc08d0e6aef2aaafb892b03d12d6039892229b04af315d5",
       "spec": true,
       "domain": "example.invalid"
     },
@@ -5262,7 +5262,7 @@
     },
     {
       "id": "rocketchat",
-      "label": "Rocket",
+      "label": "Rocket.Chat",
       "category": "Communication",
       "icon": "rocketchat",
       "aliases": [],
@@ -5272,7 +5272,7 @@
       "specSource": "scripts/seed-specs.ts (Circuitry)",
       "lastVerified": "2026-12-22",
       "ops": 16,
-      "hash": "562f2fe18e7b2bacbff2e72e02c0e10ab7de38db283135d438268e2bef326b70",
+      "hash": "4c5b6dd154809b93f4e61d2773e987973eb3925981accbe3845e383c024f69a2",
       "spec": true,
       "domain": ""
     },
@@ -5356,7 +5356,7 @@
     },
     {
       "id": "santiment",
-      "label": "Sanr",
+      "label": "Santiment.Sanr",
       "category": "Crypto",
       "icon": "santiment",
       "aliases": [],
@@ -5366,7 +5366,7 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 8,
-      "hash": "d5f0ba67e5363084db16c6a8d80e2bc44a3e226b81f77a4bad86030297771847",
+      "hash": "273f0efe0205f077e5fd862a94d8f2e13add8cbb33a91bae2df4ea732700d778",
       "spec": true,
       "domain": ""
     },
@@ -5540,7 +5540,7 @@
     },
     {
       "id": "serper",
-      "label": "Serper Dev Openapi",
+      "label": "Serper",
       "category": "Data",
       "icon": "serper",
       "aliases": [],
@@ -5549,7 +5549,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 7,
-      "hash": "412bcde2f55cba3c953e4739ab977624a181b5a0bd074021d30681842c90ed30",
+      "hash": "431489ef568e1b9ea0bbf33062fb5194e2c348ec6f126695be93a0b732794ec4",
       "spec": true,
       "domain": "serper.dev"
     },
@@ -5617,7 +5617,7 @@
     },
     {
       "id": "sinch",
-      "label": "Sms",
+      "label": "Sinch.SMS",
       "category": "Communication",
       "icon": "sinch",
       "aliases": [],
@@ -5626,7 +5626,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "683ae46570293423af2f70c42dc5fb9ab61fa44c5424fd82b2e58c5956074625",
+      "hash": "49c6ae276464731084463dc6dab857d89fe1ff1e6f335967b1e898ace7cb5109",
       "spec": true,
       "domain": "sinch.com"
     },
@@ -5648,7 +5648,7 @@
     },
     {
       "id": "smartsheet",
-      "label": "Smartsheet Openapi",
+      "label": "Smartsheet",
       "category": "Productivity",
       "icon": "smartsheet",
       "aliases": [],
@@ -5657,7 +5657,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "461a746b0df42e010a271426532c4344f14323556ad1770574425db8238e9351",
+      "hash": "d835f3fb0d6d25253507028934b7ce6cb126f833e7c2cbae4dcf208cd879fbf6",
       "spec": true,
       "domain": "smartsheet.com"
     },
@@ -6205,7 +6205,7 @@
     },
     {
       "id": "uniswap",
-      "label": "Uniswapx",
+      "label": "UniswapX",
       "category": "Crypto",
       "icon": "uniswap",
       "aliases": [],
@@ -6214,7 +6214,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 3,
-      "hash": "4cc005e58170ac976a2a7ae5d48bf329108cdbe8415904075ec21c19619ba392",
+      "hash": "211da25cbdd78ee2c9ccf42b332e78d945af5d13d1a4197e3fec5a4ec69c7eb1",
       "spec": true,
       "domain": "uniswap.org"
     },
@@ -6251,7 +6251,7 @@
     },
     {
       "id": "upbit",
-      "label": "Exchange",
+      "label": "Upbit.Exchange",
       "category": "Crypto",
       "icon": "upbit",
       "aliases": [],
@@ -6261,7 +6261,7 @@
       "specSource": "plugins table export (OperationDescriptors)",
       "needsHost": true,
       "ops": 8,
-      "hash": "e8b599a27e7b3161ab42e2aef41a4b4fc1a31cc541a980e94b94bef25658fd6e",
+      "hash": "849d7aa474c6b3e0600020eaa88d7f4bf1273dbda9328b6c2c63641853b94d2d",
       "spec": true,
       "domain": ""
     },
@@ -6373,7 +6373,7 @@
     },
     {
       "id": "vonage",
-      "label": "Numbers",
+      "label": "Vonage.Numbers",
       "category": "Communication",
       "icon": "vonage",
       "aliases": [],
@@ -6382,7 +6382,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 5,
-      "hash": "c5b07fb9b65e141becbe267b81347eacd1428985d578ecfedf8aeeb7392262f4",
+      "hash": "ee4ae29335ba3cadd84f73cd87673648437a593653fd8e4d55355ace1beb0ce6",
       "spec": true,
       "domain": "nexmo.com"
     },
@@ -6619,7 +6619,7 @@
     },
     {
       "id": "xero",
-      "label": "Xero Accounting",
+      "label": "Xero.Accounting",
       "category": "Finance",
       "icon": "xero",
       "aliases": [],
@@ -6628,7 +6628,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 9,
-      "hash": "999ea13813a8dfa72b57ce5b89ce593c40acadd8a038c7bfe6d1acbf8d44901c",
+      "hash": "4c14f7ffaea7ce529ad6ff5c0d7e98acab96899a4974cff5fd992133494c225e",
       "spec": true,
       "domain": "xero.com"
     },
@@ -6697,7 +6697,7 @@
     },
     {
       "id": "zohocrm",
-      "label": "Records",
+      "label": "Zoho CRM.Records",
       "category": "CRM",
       "icon": "zohocrm",
       "aliases": [],
@@ -6706,7 +6706,7 @@
       "featured": false,
       "specSource": "plugins table export (OperationDescriptors)",
       "ops": 8,
-      "hash": "b638e1575fb17e0e60993c552cbbc52974faa4db806a858fc2fe3224a3e789e4",
+      "hash": "57bb375619cdcf8a1a677e538d1ecfc5941f5f684e36b57bdf6c42cc9331b514",
       "spec": true,
       "domain": "zohoapis.com"
     },

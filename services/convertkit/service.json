@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Kit",
+    "title": "Kit (ConvertKit)",
     "version": "1.0.0"
   },
   "servers": [
@@ -813,7 +813,7 @@
   },
   "x-catalog": {
     "id": "convertkit",
-    "label": "Kit",
+    "label": "Kit (ConvertKit)",
     "category": "Marketing",
     "icon": "convertkit",
     "aliases": [],

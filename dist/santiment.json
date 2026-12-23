@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Sanr",
+    "title": "Santiment.Sanr",
     "version": "1.0.0"
   },
   "servers": [
@@ -255,7 +255,7 @@
   },
   "x-catalog": {
     "id": "santiment",
-    "label": "Sanr",
+    "label": "Santiment.Sanr",
     "category": "Crypto",
     "icon": "santiment",
     "aliases": [],

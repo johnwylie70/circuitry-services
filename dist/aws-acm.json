@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Aws Certificate Manager",
+    "title": "AWS Certificate Manager",
     "version": "1.0.0"
   },
   "servers": [
@@ -446,7 +446,7 @@
   },
   "x-catalog": {
     "id": "aws-acm",
-    "label": "Aws Certificate Manager",
+    "label": "AWS Certificate Manager",
     "category": "Developer",
     "icon": "aws-acm",
     "aliases": [],

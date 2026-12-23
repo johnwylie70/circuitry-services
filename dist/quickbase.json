@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.3",
   "info": {
-    "title": "Quick Base API",
+    "title": "Quickbase",
     "version": "1.0.0",
     "description": "QuickBase JSON RESTful API",
     "x-jentic-source-url": "https://raw.githubusercontent.com/sophie-jentic/openapi-specs/refs/heads/import-jentic-pr-specs/quickbase.com/quickbase-api/1.0.0/openapi.json"
@@ -12959,7 +12959,7 @@
   ],
   "x-catalog": {
     "id": "quickbase",
-    "label": "Quick Base API",
+    "label": "Quickbase",
     "category": "Other",
     "icon": "quickbase",
     "aliases": [],

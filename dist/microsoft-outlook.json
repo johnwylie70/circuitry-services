@@ -173,7 +173,7 @@
   },
   "x-catalog": {
     "id": "microsoft-outlook",
-    "label": "Outlook",
+    "label": "Microsoft Outlook",
     "category": "Communication",
     "icon": "microsoft-outlook",
     "aliases": [],

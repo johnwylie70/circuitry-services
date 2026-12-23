@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Indexer",
+    "title": "dYdX.Indexer",
     "version": "1.0.0"
   },
   "servers": [
@@ -239,7 +239,7 @@
   },
   "x-catalog": {
     "id": "dydx",
-    "label": "Indexer",
+    "label": "dYdX.Indexer",
     "category": "Crypto",
     "icon": "dydx",
     "aliases": [],

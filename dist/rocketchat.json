@@ -850,7 +850,7 @@
   },
   "x-catalog": {
     "id": "rocketchat",
-    "label": "Rocket",
+    "label": "Rocket.Chat",
     "category": "Communication",
     "icon": "rocketchat",
     "aliases": [],

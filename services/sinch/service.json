@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Sms",
+    "title": "Sinch.SMS",
     "version": "1.0.0"
   },
   "servers": [
@@ -302,7 +302,7 @@
   },
   "x-catalog": {
     "id": "sinch",
-    "label": "Sms",
+    "label": "Sinch.SMS",
     "category": "Communication",
     "icon": "sinch",
     "aliases": [],

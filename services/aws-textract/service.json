@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Aws Textract",
+    "title": "AWS Textract",
     "version": "1.0.0"
   },
   "servers": [
@@ -485,7 +485,7 @@
   },
   "x-catalog": {
     "id": "aws-textract",
-    "label": "Aws Textract",
+    "label": "AWS Textract",
     "category": "Developer",
     "icon": "aws-textract",
     "aliases": [],

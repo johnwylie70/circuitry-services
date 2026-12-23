@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Messari Metrics",
+    "title": "Messari.Metrics",
     "version": "1.0.0"
   },
   "servers": [
@@ -459,7 +459,7 @@
   },
   "x-catalog": {
     "id": "messari",
-    "label": "Messari Metrics",
+    "label": "Messari.Metrics",
     "category": "Crypto",
     "icon": "messari",
     "aliases": [],

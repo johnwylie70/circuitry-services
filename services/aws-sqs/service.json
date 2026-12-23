@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Aws Sqs",
+    "title": "AWS SQS",
     "version": "1.0.0"
   },
   "servers": [
@@ -389,7 +389,7 @@
   },
   "x-catalog": {
     "id": "aws-sqs",
-    "label": "Aws Sqs",
+    "label": "AWS SQS",
     "category": "Developer",
     "icon": "aws-sqs",
     "aliases": [],

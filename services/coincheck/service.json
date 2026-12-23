@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Coincheck Crypto Exchange",
+    "title": "Coincheck.Exchange",
     "version": "1.0.0"
   },
   "servers": [
@@ -242,7 +242,7 @@
   },
   "x-catalog": {
     "id": "coincheck",
-    "label": "Coincheck Crypto Exchange",
+    "label": "Coincheck.Exchange",
     "category": "Crypto",
     "icon": "coincheck",
     "aliases": [],

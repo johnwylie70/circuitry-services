@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Aws Comprehend",
+    "title": "AWS Comprehend",
     "version": "1.0.0"
   },
   "servers": [
@@ -327,7 +327,7 @@
   },
   "x-catalog": {
     "id": "aws-comprehend",
-    "label": "Aws Comprehend",
+    "label": "AWS Comprehend",
     "category": "Developer",
     "icon": "aws-comprehend",
     "aliases": [],

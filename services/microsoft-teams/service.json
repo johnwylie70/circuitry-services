@@ -1063,7 +1063,7 @@
   },
   "x-catalog": {
     "id": "microsoft-teams",
-    "label": "Teams",
+    "label": "Microsoft Teams",
     "category": "Communication",
     "icon": "microsoft-teams",
     "aliases": [],

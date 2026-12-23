@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Token",
+    "title": "Chainbase.Token",
     "version": "1.0.0"
   },
   "servers": [
@@ -343,7 +343,7 @@
   },
   "x-catalog": {
     "id": "chainbase",
-    "label": "Token",
+    "label": "Chainbase.Token",
     "category": "Crypto",
     "icon": "chainbase",
     "aliases": [],

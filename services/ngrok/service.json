@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Ngrok Openapi",
+    "title": "Ngrok",
     "version": "1.0.0"
   },
   "servers": [
@@ -378,7 +378,7 @@
   },
   "x-catalog": {
     "id": "ngrok",
-    "label": "Ngrok Openapi",
+    "label": "Ngrok",
     "category": "Developer",
     "icon": "ngrok",
     "aliases": [],

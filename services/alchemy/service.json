@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Prices",
+    "title": "Alchemy.Prices",
     "version": "1.0.0"
   },
   "servers": [
@@ -133,7 +133,7 @@
   },
   "x-catalog": {
     "id": "alchemy",
-    "label": "Prices",
+    "label": "Alchemy.Prices",
     "category": "Crypto",
     "icon": "alchemy",
     "aliases": [],

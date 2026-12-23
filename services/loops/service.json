@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Loops Openapi",
+    "title": "Loops",
     "version": "1.0.0"
   },
   "servers": [
@@ -257,7 +257,7 @@
   },
   "x-catalog": {
     "id": "loops",
-    "label": "Loops Openapi",
+    "label": "Loops",
     "category": "Communication",
     "icon": "loops",
     "aliases": [],

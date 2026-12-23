@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "At Protocol Xrpc",
+    "title": "Bluesky.AT Protocol XRPC",
     "version": "1.0.0"
   },
   "servers": [
@@ -434,7 +434,7 @@
   },
   "x-catalog": {
     "id": "bluesky",
-    "label": "At Protocol Xrpc",
+    "label": "Bluesky.AT Protocol XRPC",
     "category": "Content",
     "icon": "bluesky",
     "aliases": [],

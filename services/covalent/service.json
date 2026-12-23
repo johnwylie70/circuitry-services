@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Covalent Unified",
+    "title": "Covalent.Unified",
     "version": "1.0.0"
   },
   "servers": [
@@ -440,7 +440,7 @@
   },
   "x-catalog": {
     "id": "covalent",
-    "label": "Covalent Unified",
+    "label": "Covalent.Unified",
     "category": "Crypto",
     "icon": "covalent",
     "aliases": [],

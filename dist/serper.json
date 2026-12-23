@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Serper Dev Openapi",
+    "title": "Serper",
     "version": "1.0.0"
   },
   "servers": [
@@ -216,7 +216,7 @@
   },
   "x-catalog": {
     "id": "serper",
-    "label": "Serper Dev Openapi",
+    "label": "Serper",
     "category": "Data",
     "icon": "serper",
     "aliases": [],

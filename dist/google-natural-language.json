@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Cloud Natural Language",
+    "title": "Google Cloud Natural Language",
     "version": "1.0.0"
   },
   "servers": [
@@ -140,7 +140,7 @@
   },
   "x-catalog": {
     "id": "google-natural-language",
-    "label": "Cloud Natural Language",
+    "label": "Google Cloud Natural Language",
     "category": "Data",
     "icon": "google-natural-language",
     "aliases": [],

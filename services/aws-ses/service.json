@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Aws Ses",
+    "title": "AWS SES",
     "version": "1.0.0"
   },
   "servers": [
@@ -331,7 +331,7 @@
   },
   "x-catalog": {
     "id": "aws-ses",
-    "label": "Aws Ses",
+    "label": "AWS SES",
     "category": "Developer",
     "icon": "aws-ses",
     "aliases": [],

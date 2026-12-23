@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Bright",
+    "title": "Bright Data",
     "version": "1.0.0"
   },
   "servers": [
@@ -501,7 +501,7 @@
   },
   "x-catalog": {
     "id": "brightdata",
-    "label": "Bright",
+    "label": "Bright Data",
     "category": "Data",
     "icon": "brightdata",
     "aliases": [],

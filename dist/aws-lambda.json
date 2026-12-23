@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Aws Lambda",
+    "title": "AWS Lambda",
     "version": "1.0.0"
   },
   "servers": [
@@ -375,7 +375,7 @@
   },
   "x-catalog": {
     "id": "aws-lambda",
-    "label": "Aws Lambda",
+    "label": "AWS Lambda",
     "category": "Developer",
     "icon": "aws-lambda",
     "aliases": [],

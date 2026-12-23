@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Google",
+    "title": "Google Contacts",
     "version": "1.0.0"
   },
   "servers": [
@@ -534,7 +534,7 @@
   },
   "x-catalog": {
     "id": "google-contacts",
-    "label": "Google",
+    "label": "Google Contacts",
     "category": "Productivity",
     "icon": "google-contacts",
     "aliases": [],

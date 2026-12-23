@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Coinmarketcap Cryptocurrency",
+    "title": "CoinMarketCap.Cryptocurrency",
     "version": "1.0.0"
   },
   "servers": [
@@ -611,7 +611,7 @@
   },
   "x-catalog": {
     "id": "coinmarketcap",
-    "label": "Coinmarketcap Cryptocurrency",
+    "label": "CoinMarketCap.Cryptocurrency",
     "category": "Crypto",
     "icon": "coinmarketcap",
     "aliases": [],

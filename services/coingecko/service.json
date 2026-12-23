@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Coingecko Demo",
+    "title": "CoinGecko.Demo",
     "version": "1.0.0"
   },
   "servers": [
@@ -570,7 +570,7 @@
   },
   "x-catalog": {
     "id": "coingecko",
-    "label": "Coingecko Demo",
+    "label": "CoinGecko.Demo",
     "category": "Crypto",
     "icon": "coingecko",
     "aliases": [],

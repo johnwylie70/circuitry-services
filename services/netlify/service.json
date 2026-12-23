@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Netlify S",
+    "title": "Netlify",
     "version": "1.0.0"
   },
   "servers": [
@@ -261,7 +261,7 @@
   },
   "x-catalog": {
     "id": "netlify",
-    "label": "Netlify S",
+    "label": "Netlify",
     "category": "Developer",
     "icon": "netlify",
     "aliases": [],

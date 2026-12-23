@@ -981,7 +981,7 @@
   },
   "x-catalog": {
     "id": "microsoft-sharepoint",
-    "label": "Microsoft Sharepoint",
+    "label": "Microsoft SharePoint",
     "category": "Productivity",
     "icon": "microsoft-sharepoint",
     "aliases": [],

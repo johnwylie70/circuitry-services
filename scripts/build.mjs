@@ -130,13 +130,17 @@ const html = `<!doctype html>
   .card.stub { opacity:.75; }
   .ops-toggle { background:none; border:none; color:var(--accent); font:inherit; font-size:12px; cursor:pointer; padding:0; }
   .ops-toggle:hover { text-decoration:underline; }
-  .ops { margin-top:8px; border-top:1px solid var(--line); padding-top:8px; display:flex; flex-direction:column; gap:4px; max-height:260px; overflow:auto; }
-  .op { display:flex; gap:6px; align-items:baseline; font-size:11.5px; flex-wrap:wrap; }
+  .card.expanded { grid-column:1 / -1; }
+  .ops { margin-top:10px; border-top:1px solid var(--line); padding-top:10px; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap:8px 18px; max-height:440px; overflow:auto; }
+  .op { display:flex; flex-direction:column; gap:2px; min-width:0; font-size:11.5px; padding:6px 8px; border:1px solid var(--line); border-radius:7px; background:var(--bg); }
+  .op-head { display:flex; align-items:center; gap:6px; flex-wrap:wrap; min-width:0; }
   .op .m { font-weight:700; font-size:9px; padding:1px 4px; border-radius:4px; background:var(--line); flex:none; }
   .op .m-get { color:#166534; } .op .m-post { color:#1d4ed8; } .op .m-delete { color:#b91c1c; } .op .m-put, .op .m-patch { color:#854d0e; }
-  .op code { font-size:11.5px; color:var(--accent); }
-  .op .p { color:var(--mut); font-family:ui-monospace,monospace; font-size:10.5px; }
+  .op code { font-size:11.5px; color:var(--accent); overflow-wrap:anywhere; }
+  .op .p { color:var(--mut); font-family:ui-monospace,monospace; font-size:10.5px; overflow-wrap:anywhere; }
   .op .s { color:var(--mut); font-size:10.5px; }
+  .op .copy-op { margin-left:auto; background:none; border:1px solid var(--line); border-radius:5px; color:var(--mut); font:inherit; font-size:10px; padding:1px 6px; cursor:pointer; flex:none; }
+  .op .copy-op:hover { color:var(--fg); border-color:var(--mut); }
   footer { max-width:1080px; margin:0 auto; padding:0 20px 40px; color:var(--mut); font-size:13px; }
   footer a { color:var(--accent); }
 </style>
@@ -168,16 +172,36 @@ ${cards}
     btn.addEventListener('click', () => {
       const id = btn.dataset.id;
       const panel = document.getElementById('ops-' + id);
+      const card = btn.closest('.card');
       const open = !panel.hasAttribute('hidden');
-      if (open) { panel.setAttribute('hidden', ''); btn.setAttribute('aria-expanded', 'false'); btn.textContent = btn.textContent.replace('▾', '▸'); }
-      else {
+      if (open) {
+        panel.setAttribute('hidden', '');
+        card?.classList.remove('expanded');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.textContent = btn.textContent.replace('▾', '▸');
+      } else {
         if (!panel.dataset.loaded) {
-          panel.innerHTML = (OPS[id] || []).map((o) => '<div class="op"><span class="m m-' + o[0].toLowerCase() + '">' + o[0] + '</span><code>' + escHtml(o[1]) + '</code><span class="p">' + escHtml(o[2]) + '</span>' + (o[3] ? '<span class="s">' + escHtml(o[3]) + '</span>' : '') + '</div>').join('') || '<div class="op">no operations</div>';
+          panel.innerHTML = (OPS[id] || []).map((o) => {
+            const call = 'api("' + id + '").' + o[1];
+            return '<div class="op"><div class="op-head"><span class="m m-' + o[0].toLowerCase() + '">' + o[0] + '</span><code>' + escHtml(o[1]) + '</code><button type="button" class="copy-op" data-copy="' + escHtml(call) + '" title="Copy ' + escHtml(call) + '">Copy</button></div><span class="p">' + escHtml(o[2]) + '</span>' + (o[3] ? '<span class="s">' + escHtml(o[3]) + '</span>' : '') + '</div>';
+          }).join('') || '<div class="op">no operations</div>';
           panel.dataset.loaded = '1';
         }
-        panel.removeAttribute('hidden'); btn.setAttribute('aria-expanded', 'true'); btn.textContent = btn.textContent.replace('▸', '▾');
+        panel.removeAttribute('hidden');
+        card?.classList.add('expanded');
+        btn.setAttribute('aria-expanded', 'true');
+        btn.textContent = btn.textContent.replace('▸', '▾');
       }
     });
+  });
+  // Copy an operation's api("service").operationId call; works from the expanded card.
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest?.('.copy-op');
+    if (!btn) return;
+    const text = btn.dataset.copy || '';
+    const done = () => { const old = btn.textContent; btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = old; }, 1200); };
+    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(done).catch(() => {});
+    else { const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch {} ta.remove(); }
   });
   // Icon cascade (mirrors provider-icon.ts): x-logo/simple-icons -> domain favicon -> letter
   function iconFail(img) {

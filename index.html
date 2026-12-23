@@ -29,13 +29,17 @@
   .card.stub { opacity:.75; }
   .ops-toggle { background:none; border:none; color:var(--accent); font:inherit; font-size:12px; cursor:pointer; padding:0; }
   .ops-toggle:hover { text-decoration:underline; }
-  .ops { margin-top:8px; border-top:1px solid var(--line); padding-top:8px; display:flex; flex-direction:column; gap:4px; max-height:260px; overflow:auto; }
-  .op { display:flex; gap:6px; align-items:baseline; font-size:11.5px; flex-wrap:wrap; }
+  .card.expanded { grid-column:1 / -1; }
+  .ops { margin-top:10px; border-top:1px solid var(--line); padding-top:10px; display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap:8px 18px; max-height:440px; overflow:auto; }
+  .op { display:flex; flex-direction:column; gap:2px; min-width:0; font-size:11.5px; padding:6px 8px; border:1px solid var(--line); border-radius:7px; background:var(--bg); }
+  .op-head { display:flex; align-items:center; gap:6px; flex-wrap:wrap; min-width:0; }
   .op .m { font-weight:700; font-size:9px; padding:1px 4px; border-radius:4px; background:var(--line); flex:none; }
   .op .m-get { color:#166534; } .op .m-post { color:#1d4ed8; } .op .m-delete { color:#b91c1c; } .op .m-put, .op .m-patch { color:#854d0e; }
-  .op code { font-size:11.5px; color:var(--accent); }
-  .op .p { color:var(--mut); font-family:ui-monospace,monospace; font-size:10.5px; }
+  .op code { font-size:11.5px; color:var(--accent); overflow-wrap:anywhere; }
+  .op .p { color:var(--mut); font-family:ui-monospace,monospace; font-size:10.5px; overflow-wrap:anywhere; }
   .op .s { color:var(--mut); font-size:10.5px; }
+  .op .copy-op { margin-left:auto; background:none; border:1px solid var(--line); border-radius:5px; color:var(--mut); font:inherit; font-size:10px; padding:1px 6px; cursor:pointer; flex:none; }
+  .op .copy-op:hover { color:var(--fg); border-color:var(--mut); }
   footer { max-width:1080px; margin:0 auto; padding:0 20px 40px; color:var(--mut); font-size:13px; }
   footer a { color:var(--accent); }
 </style>
@@ -49,10 +53,10 @@
   <input id="q" type="search" placeholder="Search id, name, alias, category…" autofocus>
 </header>
 <main id="grid">
-    <article class="card" data-search="0x evm  crypto">
-      <img src="https://cdn.simpleicons.org/0x" alt="" loading="lazy" data-dom="0x.org" data-ph="E" onerror="iconFail(this)">
+    <article class="card" data-search="0x 0x.evm  crypto">
+      <img src="https://cdn.simpleicons.org/0x" alt="" loading="lazy" data-dom="0x.org" data-ph="0" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Evm</h3>
+        <h3>0x.Evm</h3>
         <code>api("0x")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="0x" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -169,10 +173,10 @@
         <div class="ops" id="ops-airtop" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="alchemy prices  crypto">
-      <img src="https://cdn.simpleicons.org/alchemy" alt="" loading="lazy" data-dom="alchemy.com" data-ph="P" onerror="iconFail(this)">
+    <article class="card" data-search="alchemy alchemy.prices  crypto">
+      <img src="https://cdn.simpleicons.org/alchemy" alt="" loading="lazy" data-dom="alchemy.com" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Prices</h3>
+        <h3>Alchemy.Prices</h3>
         <code>api("alchemy")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="alchemy" aria-expanded="false">▸ 3 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -189,20 +193,20 @@
         <div class="ops" id="ops-algolia" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="alpaca trader  finance">
-      <img src="https://cdn.simpleicons.org/alpaca" alt="" loading="lazy" data-dom="alpaca.markets" data-ph="T" onerror="iconFail(this)">
+    <article class="card" data-search="alpaca alpaca.trader  finance">
+      <img src="https://cdn.simpleicons.org/alpaca" alt="" loading="lazy" data-dom="alpaca.markets" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Trader</h3>
+        <h3>Alpaca.Trader</h3>
         <code>api("alpaca")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="alpaca" aria-expanded="false">▸ 8 operations</button> · Finance</p>
         <span class="badge ok">verified</span>
         <div class="ops" id="ops-alpaca" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="amberdata market  crypto">
-      <img src="https://cdn.simpleicons.org/amberdata" alt="" loading="lazy" data-dom="amberdata.com" data-ph="M" onerror="iconFail(this)">
+    <article class="card" data-search="amberdata amberdata.market  crypto">
+      <img src="https://cdn.simpleicons.org/amberdata" alt="" loading="lazy" data-dom="amberdata.com" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Market</h3>
+        <h3>Amberdata.Market</h3>
         <code>api("amberdata")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="amberdata" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -219,10 +223,10 @@
         <div class="ops" id="ops-amplitude" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="ankr ankr advanced  crypto">
+    <article class="card" data-search="ankr ankr.advanced  crypto">
       <img src="https://cdn.simpleicons.org/ankr" alt="" loading="lazy" data-dom="ankr.com" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Ankr Advanced</h3>
+        <h3>Ankr.Advanced</h3>
         <code>api("ankr")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="ankr" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -322,7 +326,7 @@
     <article class="card" data-search="aws-acm aws certificate manager  developer">
       <img src="https://cdn.simpleicons.org/aws-acm" alt="" loading="lazy" data-dom="" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Aws Certificate Manager</h3>
+        <h3>AWS Certificate Manager</h3>
         <code>api("aws-acm")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="aws-acm" aria-expanded="false">▸ 11 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -332,7 +336,7 @@
     <article class="card" data-search="aws-cognito aws cognito  developer">
       <img src="https://cdn.simpleicons.org/aws-cognito" alt="" loading="lazy" data-dom="" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Aws Cognito</h3>
+        <h3>AWS Cognito</h3>
         <code>api("aws-cognito")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="aws-cognito" aria-expanded="false">▸ 12 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -342,7 +346,7 @@
     <article class="card" data-search="aws-comprehend aws comprehend  developer">
       <img src="https://cdn.simpleicons.org/aws-comprehend" alt="" loading="lazy" data-dom="" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Aws Comprehend</h3>
+        <h3>AWS Comprehend</h3>
         <code>api("aws-comprehend")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="aws-comprehend" aria-expanded="false">▸ 10 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -352,7 +356,7 @@
     <article class="card" data-search="aws-dynamodb aws dynamodb  developer">
       <img src="https://cdn.simpleicons.org/aws-dynamodb" alt="" loading="lazy" data-dom="" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Aws Dynamodb</h3>
+        <h3>AWS DynamoDB</h3>
         <code>api("aws-dynamodb")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="aws-dynamodb" aria-expanded="false">▸ 12 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -362,7 +366,7 @@
     <article class="card" data-search="aws-iam aws iam  developer">
       <img src="https://cdn.simpleicons.org/aws-iam" alt="" loading="lazy" data-dom="amazonaws.com" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Aws Iam</h3>
+        <h3>AWS IAM</h3>
         <code>api("aws-iam")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="aws-iam" aria-expanded="false">▸ 12 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -372,7 +376,7 @@
     <article class="card" data-search="aws-lambda aws lambda  developer">
       <img src="https://cdn.simpleicons.org/aws-lambda" alt="" loading="lazy" data-dom="" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Aws Lambda</h3>
+        <h3>AWS Lambda</h3>
         <code>api("aws-lambda")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="aws-lambda" aria-expanded="false">▸ 10 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -382,7 +386,7 @@
     <article class="card" data-search="aws-rekognition aws rekognition  developer">
       <img src="https://cdn.simpleicons.org/aws-rekognition" alt="" loading="lazy" data-dom="" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Aws Rekognition</h3>
+        <h3>AWS Rekognition</h3>
         <code>api("aws-rekognition")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="aws-rekognition" aria-expanded="false">▸ 11 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -392,7 +396,7 @@
     <article class="card" data-search="aws-s3 aws s3  developer">
       <img src="https://cdn.simpleicons.org/aws-s3" alt="" loading="lazy" data-dom="" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Aws S3</h3>
+        <h3>AWS S3</h3>
         <code>api("aws-s3")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="aws-s3" aria-expanded="false">▸ 11 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -402,7 +406,7 @@
     <article class="card" data-search="aws-ses aws ses  developer">
       <img src="https://cdn.simpleicons.org/aws-ses" alt="" loading="lazy" data-dom="" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Aws Ses</h3>
+        <h3>AWS SES</h3>
         <code>api("aws-ses")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="aws-ses" aria-expanded="false">▸ 12 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -412,7 +416,7 @@
     <article class="card" data-search="aws-sqs aws sqs  developer">
       <img src="https://cdn.simpleicons.org/aws-sqs" alt="" loading="lazy" data-dom="" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Aws Sqs</h3>
+        <h3>AWS SQS</h3>
         <code>api("aws-sqs")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="aws-sqs" aria-expanded="false">▸ 12 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -422,7 +426,7 @@
     <article class="card" data-search="aws-textract aws textract  developer">
       <img src="https://cdn.simpleicons.org/aws-textract" alt="" loading="lazy" data-dom="" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Aws Textract</h3>
+        <h3>AWS Textract</h3>
         <code>api("aws-textract")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="aws-textract" aria-expanded="false">▸ 12 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -432,7 +436,7 @@
     <article class="card" data-search="aws-transcribe aws transcribe  developer">
       <img src="https://cdn.simpleicons.org/aws-transcribe" alt="" loading="lazy" data-dom="" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Aws Transcribe</h3>
+        <h3>AWS Transcribe</h3>
         <code>api("aws-transcribe")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="aws-transcribe" aria-expanded="false">▸ 9 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -519,10 +523,10 @@
         <div class="ops" id="ops-bigcommerce" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="binance binance spot  crypto">
+    <article class="card" data-search="binance binance.spot  crypto">
       <img src="https://cdn.simpleicons.org/binance" alt="" loading="lazy" data-dom="binance.com" data-ph="B" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Binance Spot</h3>
+        <h3>Binance.Spot</h3>
         <code>api("binance")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="binance" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -549,10 +553,10 @@
         <div class="ops" id="ops-bitbucket" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="bitflyer bitflyer lightning  crypto">
+    <article class="card" data-search="bitflyer bitflyer.lightning  crypto">
       <img src="https://cdn.simpleicons.org/bitflyer" alt="" loading="lazy" data-dom="bitflyer.com" data-ph="B" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Bitflyer Lightning</h3>
+        <h3>bitFlyer.Lightning</h3>
         <code>api("bitflyer")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="bitflyer" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -619,30 +623,30 @@
         <div class="ops" id="ops-bitwarden" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="blockchair ton  crypto">
-      <img src="https://cdn.simpleicons.org/blockchair" alt="" loading="lazy" data-dom="" data-ph="T" onerror="iconFail(this)">
+    <article class="card" data-search="blockchair blockchair.ton  crypto">
+      <img src="https://cdn.simpleicons.org/blockchair" alt="" loading="lazy" data-dom="" data-ph="B" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Ton</h3>
+        <h3>Blockchair.Ton</h3>
         <code>api("blockchair")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="blockchair" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
         <div class="ops" id="ops-blockchair" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="blockstream blockstream esplora  crypto">
+    <article class="card" data-search="blockstream blockstream.esplora  crypto">
       <img src="https://cdn.simpleicons.org/blockstream" alt="" loading="lazy" data-dom="blockstream.info" data-ph="B" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Blockstream Esplora</h3>
+        <h3>Blockstream.Esplora</h3>
         <code>api("blockstream")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="blockstream" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
         <div class="ops" id="ops-blockstream" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="bluesky at protocol xrpc  content">
-      <img src="https://cdn.simpleicons.org/bluesky" alt="" loading="lazy" data-dom="example.invalid" data-ph="A" onerror="iconFail(this)">
+    <article class="card" data-search="bluesky bluesky.at protocol xrpc  content">
+      <img src="https://cdn.simpleicons.org/bluesky" alt="" loading="lazy" data-dom="example.invalid" data-ph="B" onerror="iconFail(this)">
       <div class="meta">
-        <h3>At Protocol Xrpc</h3>
+        <h3>Bluesky.AT Protocol XRPC</h3>
         <code>api("bluesky")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="bluesky" aria-expanded="false">▸ 8 operations</button> · Content</p>
         <span class="badge ok">verified</span>
@@ -659,10 +663,10 @@
         <div class="ops" id="ops-box" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="brandfetch brandfetch api  other">
+    <article class="card" data-search="brandfetch brandfetch  other">
       <img src="https://cdn.simpleicons.org/brandfetch" alt="" loading="lazy" data-dom="brandfetch.io" data-ph="B" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Brandfetch API</h3>
+        <h3>Brandfetch</h3>
         <code>api("brandfetch")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="brandfetch" aria-expanded="false">▸ 14 operations</button> · Other</p>
         <span class="badge ok">verified</span>
@@ -679,10 +683,10 @@
         <div class="ops" id="ops-brevo" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="brightdata bright  data">
+    <article class="card" data-search="brightdata bright data  data">
       <img src="https://cdn.simpleicons.org/brightdata" alt="" loading="lazy" data-dom="brightdata.com" data-ph="B" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Bright</h3>
+        <h3>Bright Data</h3>
         <code>api("brightdata")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="brightdata" aria-expanded="false">▸ 16 operations</button> · Data</p>
         <span class="badge ok">verified</span>
@@ -749,10 +753,10 @@
         <div class="ops" id="ops-calendly" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="chainbase token  crypto">
-      <img src="https://cdn.simpleicons.org/chainbase" alt="" loading="lazy" data-dom="chainbase.online" data-ph="T" onerror="iconFail(this)">
+    <article class="card" data-search="chainbase chainbase.token  crypto">
+      <img src="https://cdn.simpleicons.org/chainbase" alt="" loading="lazy" data-dom="chainbase.online" data-ph="C" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Token</h3>
+        <h3>Chainbase.Token</h3>
         <code>api("chainbase")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="chainbase" aria-expanded="false">▸ 6 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -799,10 +803,10 @@
         <div class="ops" id="ops-circleci" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="cisco cisco psirt openvuln api  other">
+    <article class="card" data-search="cisco cisco psirt openvuln  other">
       <img src="https://cdn.simpleicons.org/cisco" alt="" loading="lazy" data-dom="cisco.com" data-ph="C" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Cisco PSIRT openVuln API</h3>
+        <h3>Cisco PSIRT openVuln</h3>
         <code>api("cisco")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="cisco" aria-expanded="false">▸ 19 operations</button> · Other</p>
         <span class="badge ok">verified</span>
@@ -909,10 +913,10 @@
         <div class="ops" id="ops-cohere" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="coinapi coinapi market  crypto">
+    <article class="card" data-search="coinapi coinapi.market  crypto">
       <img src="https://cdn.simpleicons.org/coinapi" alt="" loading="lazy" data-dom="coinapi.io" data-ph="C" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Coinapi Market</h3>
+        <h3>CoinAPI.Market</h3>
         <code>api("coinapi")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="coinapi" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -939,40 +943,40 @@
         <div class="ops" id="ops-coinbasecommerce" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="coinbaseexchange coinbase exchange  crypto">
+    <article class="card" data-search="coinbaseexchange coinbase exchange.market data  crypto">
       <img src="https://cdn.simpleicons.org/coinbaseexchange" alt="" loading="lazy" data-dom="coinbase.com" data-ph="C" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Coinbase Exchange</h3>
+        <h3>Coinbase Exchange.Market Data</h3>
         <code>api("coinbaseexchange")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="coinbaseexchange" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
         <div class="ops" id="ops-coinbaseexchange" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="coincheck coincheck crypto exchange  crypto">
+    <article class="card" data-search="coincheck coincheck.exchange  crypto">
       <img src="https://cdn.simpleicons.org/coincheck" alt="" loading="lazy" data-dom="coincheck.com" data-ph="C" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Coincheck Crypto Exchange</h3>
+        <h3>Coincheck.Exchange</h3>
         <code>api("coincheck")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="coincheck" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
         <div class="ops" id="ops-coincheck" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="coingecko coingecko demo  crypto">
+    <article class="card" data-search="coingecko coingecko.demo  crypto">
       <img src="https://cdn.simpleicons.org/coingecko" alt="" loading="lazy" data-dom="coingecko.com" data-ph="C" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Coingecko Demo</h3>
+        <h3>CoinGecko.Demo</h3>
         <code>api("coingecko")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="coingecko" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
         <div class="ops" id="ops-coingecko" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="coinmarketcap coinmarketcap cryptocurrency  crypto">
+    <article class="card" data-search="coinmarketcap coinmarketcap.cryptocurrency  crypto">
       <img src="https://cdn.simpleicons.org/coinmarketcap" alt="" loading="lazy" data-dom="coinmarketcap.com" data-ph="C" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Coinmarketcap Cryptocurrency</h3>
+        <h3>CoinMarketCap.Cryptocurrency</h3>
         <code>api("coinmarketcap")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="coinmarketcap" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -1009,10 +1013,10 @@
         <div class="ops" id="ops-contentful" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="convertkit kit  marketing">
+    <article class="card" data-search="convertkit kit (convertkit)  marketing">
       <img src="https://cdn.simpleicons.org/convertkit" alt="" loading="lazy" data-dom="kit.com" data-ph="K" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Kit</h3>
+        <h3>Kit (ConvertKit)</h3>
         <code>api("convertkit")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="convertkit" aria-expanded="false">▸ 20 operations</button> · Marketing</p>
         <span class="badge ok">verified</span>
@@ -1039,20 +1043,20 @@
         <div class="ops" id="ops-courier" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="covalent covalent unified  crypto">
+    <article class="card" data-search="covalent covalent.unified  crypto">
       <img src="https://cdn.simpleicons.org/covalent" alt="" loading="lazy" data-dom="covalenthq.com" data-ph="C" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Covalent Unified</h3>
+        <h3>Covalent.Unified</h3>
         <code>api("covalent")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="covalent" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
         <div class="ops" id="ops-covalent" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="cowswap order book  crypto">
-      <img src="https://cdn.simpleicons.org/cowswap" alt="" loading="lazy" data-dom="cow.fi" data-ph="O" onerror="iconFail(this)">
+    <article class="card" data-search="cowswap cow swap.order book  crypto">
+      <img src="https://cdn.simpleicons.org/cowswap" alt="" loading="lazy" data-dom="cow.fi" data-ph="C" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Order Book</h3>
+        <h3>CoW Swap.Order Book</h3>
         <code>api("cowswap")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="cowswap" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -1309,20 +1313,20 @@
         <div class="ops" id="ops-dropcontact" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="dune sim  crypto">
-      <img src="https://cdn.simpleicons.org/dune" alt="" loading="lazy" data-dom="dune.com" data-ph="S" onerror="iconFail(this)">
+    <article class="card" data-search="dune dune.sim  crypto">
+      <img src="https://cdn.simpleicons.org/dune" alt="" loading="lazy" data-dom="dune.com" data-ph="D" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Sim</h3>
+        <h3>Dune.Sim</h3>
         <code>api("dune")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="dune" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
         <div class="ops" id="ops-dune" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="dydx indexer  crypto">
-      <img src="https://cdn.simpleicons.org/dydx" alt="" loading="lazy" data-dom="example.invalid" data-ph="I" onerror="iconFail(this)">
+    <article class="card" data-search="dydx dydx.indexer  crypto">
+      <img src="https://cdn.simpleicons.org/dydx" alt="" loading="lazy" data-dom="example.invalid" data-ph="D" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Indexer</h3>
+        <h3>dYdX.Indexer</h3>
         <code>api("dydx")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="dydx" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -1419,10 +1423,10 @@
         <div class="ops" id="ops-eventbrite" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="evolutionapi evolution  communication">
+    <article class="card" data-search="evolutionapi evolution api  communication">
       <img src="https://cdn.simpleicons.org/evolutionapi" alt="" loading="lazy" data-dom="" data-ph="E" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Evolution</h3>
+        <h3>Evolution API</h3>
         <code>api("evolutionapi")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="evolutionapi" aria-expanded="false">▸ 17 operations</button> · Communication</p>
         <span class="badge ok">verified</span>
@@ -1599,10 +1603,10 @@
         <div class="ops" id="ops-getresponse" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="getstream stream  communication">
-      <img src="https://cdn.simpleicons.org/getstream" alt="" loading="lazy" data-dom="stream-io-api.com" data-ph="S" onerror="iconFail(this)">
+    <article class="card" data-search="getstream getstream  communication">
+      <img src="https://cdn.simpleicons.org/getstream" alt="" loading="lazy" data-dom="stream-io-api.com" data-ph="G" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Stream</h3>
+        <h3>GetStream</h3>
         <code>api("getstream")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="getstream" aria-expanded="false">▸ 8 operations</button> · Communication</p>
         <span class="badge ok">verified</span>
@@ -1659,10 +1663,10 @@
         <div class="ops" id="ops-gladly" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="gmx gmx io gmx  crypto">
+    <article class="card" data-search="gmx gmx  crypto">
       <img src="https://cdn.simpleicons.org/gmx" alt="" loading="lazy" data-dom="gmxapi.io" data-ph="G" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Gmx Io Gmx</h3>
+        <h3>GMX</h3>
         <code>api("gmx")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="gmx" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -1709,10 +1713,10 @@
         <div class="ops" id="ops-gong" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="google-admin google workspace  productivity">
+    <article class="card" data-search="google-admin google workspace admin  productivity">
       <img src="https://cdn.simpleicons.org/google-admin" alt="" loading="lazy" data-dom="googleapis.com" data-ph="G" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Google Workspace</h3>
+        <h3>Google Workspace Admin</h3>
         <code>api("google-admin")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="google-admin" aria-expanded="false">▸ 18 operations</button> · Productivity</p>
         <span class="badge ok">verified</span>
@@ -1739,10 +1743,10 @@
         <div class="ops" id="ops-google-analytics" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="google-bigquery bigquery  data">
-      <img src="https://cdn.simpleicons.org/google-bigquery" alt="" loading="lazy" data-dom="googleapis.com" data-ph="B" onerror="iconFail(this)">
+    <article class="card" data-search="google-bigquery google bigquery  data">
+      <img src="https://cdn.simpleicons.org/google-bigquery" alt="" loading="lazy" data-dom="googleapis.com" data-ph="G" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Bigquery</h3>
+        <h3>Google BigQuery</h3>
         <code>api("google-bigquery")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="google-bigquery" aria-expanded="false">▸ 15 operations</button> · Data</p>
         <span class="badge ok">verified</span>
@@ -1779,10 +1783,10 @@
         <div class="ops" id="ops-google-calendar" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="google-chat google  communication">
+    <article class="card" data-search="google-chat google chat  communication">
       <img src="https://cdn.simpleicons.org/google-chat" alt="" loading="lazy" data-dom="googleapis.com" data-ph="G" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Google</h3>
+        <h3>Google Chat</h3>
         <code>api("google-chat")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="google-chat" aria-expanded="false">▸ 19 operations</button> · Communication</p>
         <span class="badge ok">verified</span>
@@ -1799,10 +1803,10 @@
         <div class="ops" id="ops-google-cloud-storage" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="google-contacts google  productivity">
+    <article class="card" data-search="google-contacts google contacts  productivity">
       <img src="https://cdn.simpleicons.org/google-contacts" alt="" loading="lazy" data-dom="googleapis.com" data-ph="G" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Google</h3>
+        <h3>Google Contacts</h3>
         <code>api("google-contacts")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="google-contacts" aria-expanded="false">▸ 14 operations</button> · Productivity</p>
         <span class="badge ok">verified</span>
@@ -1829,10 +1833,10 @@
         <div class="ops" id="ops-google-drive" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="google-firebase firebase management  developer">
-      <img src="https://cdn.simpleicons.org/google-firebase" alt="" loading="lazy" data-dom="googleapis.com" data-ph="F" onerror="iconFail(this)">
+    <article class="card" data-search="google-firebase google firebase management  developer">
+      <img src="https://cdn.simpleicons.org/google-firebase" alt="" loading="lazy" data-dom="googleapis.com" data-ph="G" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Firebase Management</h3>
+        <h3>Google Firebase Management</h3>
         <code>api("google-firebase")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="google-firebase" aria-expanded="false">▸ 15 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -1849,10 +1853,10 @@
         <div class="ops" id="ops-google-gmail" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="google-natural-language cloud natural language  data">
-      <img src="https://cdn.simpleicons.org/google-natural-language" alt="" loading="lazy" data-dom="googleapis.com" data-ph="C" onerror="iconFail(this)">
+    <article class="card" data-search="google-natural-language google cloud natural language  data">
+      <img src="https://cdn.simpleicons.org/google-natural-language" alt="" loading="lazy" data-dom="googleapis.com" data-ph="G" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Cloud Natural Language</h3>
+        <h3>Google Cloud Natural Language</h3>
         <code>api("google-natural-language")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="google-natural-language" aria-expanded="false">▸ 4 operations</button> · Data</p>
         <span class="badge ok">verified</span>
@@ -2019,10 +2023,10 @@
         <div class="ops" id="ops-height" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="helius photon indexer  crypto">
-      <img src="https://cdn.simpleicons.org/helius" alt="" loading="lazy" data-dom="helius-rpc.com" data-ph="P" onerror="iconFail(this)">
+    <article class="card" data-search="helius helius.photon indexer  crypto">
+      <img src="https://cdn.simpleicons.org/helius" alt="" loading="lazy" data-dom="helius-rpc.com" data-ph="H" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Photon Indexer</h3>
+        <h3>Helius.Photon Indexer</h3>
         <code>api("helius")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="helius" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -2129,10 +2133,10 @@
         <div class="ops" id="ops-insightly" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="instantly explorer  crm">
-      <img src="https://cdn.simpleicons.org/instantly" alt="" loading="lazy" data-dom="instantly.ai" data-ph="E" onerror="iconFail(this)">
+    <article class="card" data-search="instantly instantly.explorer  crm">
+      <img src="https://cdn.simpleicons.org/instantly" alt="" loading="lazy" data-dom="instantly.ai" data-ph="I" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Explorer</h3>
+        <h3>Instantly.Explorer</h3>
         <code>api("instantly")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="instantly" aria-expanded="false">▸ 7 operations</button> · CRM</p>
         <span class="badge ok">verified</span>
@@ -2219,10 +2223,10 @@
         <div class="ops" id="ops-jotform" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="jupiter swap  crypto">
-      <img src="https://cdn.simpleicons.org/jupiter" alt="" loading="lazy" data-dom="jup.ag" data-ph="S" onerror="iconFail(this)">
+    <article class="card" data-search="jupiter jupiter.swap  crypto">
+      <img src="https://cdn.simpleicons.org/jupiter" alt="" loading="lazy" data-dom="jup.ag" data-ph="J" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Swap</h3>
+        <h3>Jupiter.Swap</h3>
         <code>api("jupiter")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="jupiter" aria-expanded="false">▸ 4 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -2289,30 +2293,30 @@
         <div class="ops" id="ops-kraken" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="krakenfutures kraken  crypto">
+    <article class="card" data-search="krakenfutures kraken futures  crypto">
       <img src="https://cdn.simpleicons.org/krakenfutures" alt="" loading="lazy" data-dom="kraken.com" data-ph="K" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Kraken</h3>
+        <h3>Kraken Futures</h3>
         <code>api("krakenfutures")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="krakenfutures" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
         <div class="ops" id="ops-krakenfutures" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="kucoin spot  crypto">
-      <img src="https://cdn.simpleicons.org/kucoin" alt="" loading="lazy" data-dom="example.invalid" data-ph="S" onerror="iconFail(this)">
+    <article class="card" data-search="kucoin kucoin.spot  crypto">
+      <img src="https://cdn.simpleicons.org/kucoin" alt="" loading="lazy" data-dom="example.invalid" data-ph="K" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Spot</h3>
+        <h3>KuCoin.Spot</h3>
         <code>api("kucoin")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="kucoin" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
         <div class="ops" id="ops-kucoin" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="kustomer resources  support">
-      <img src="https://cdn.simpleicons.org/kustomer" alt="" loading="lazy" data-dom="kustomerapp.com" data-ph="R" onerror="iconFail(this)">
+    <article class="card" data-search="kustomer kustomer.resources  support">
+      <img src="https://cdn.simpleicons.org/kustomer" alt="" loading="lazy" data-dom="kustomerapp.com" data-ph="K" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Resources</h3>
+        <h3>Kustomer.Resources</h3>
         <code>api("kustomer")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="kustomer" aria-expanded="false">▸ 8 operations</button> · Support</p>
         <span class="badge ok">verified</span>
@@ -2409,10 +2413,10 @@
         <div class="ops" id="ops-liveagent" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="loops loops openapi  communication">
+    <article class="card" data-search="loops loops  communication">
       <img src="https://cdn.simpleicons.org/loops" alt="" loading="lazy" data-dom="loops.so" data-ph="L" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Loops Openapi</h3>
+        <h3>Loops</h3>
         <code>api("loops")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="loops" aria-expanded="false">▸ 8 operations</button> · Communication</p>
         <span class="badge ok">verified</span>
@@ -2599,10 +2603,10 @@
         <div class="ops" id="ops-messagebird" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="messari messari metrics  crypto">
+    <article class="card" data-search="messari messari.metrics  crypto">
       <img src="https://cdn.simpleicons.org/messari" alt="" loading="lazy" data-dom="messari.io" data-ph="M" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Messari Metrics</h3>
+        <h3>Messari.Metrics</h3>
         <code>api("messari")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="messari" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -2622,7 +2626,7 @@
     <article class="card" data-search="microsoft-cosmosdb azure cosmos db  data">
       <img src="https://cdn.simpleicons.org/microsoft-cosmosdb" alt="" loading="lazy" data-dom="" data-ph="A" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Azure Cosmos Db</h3>
+        <h3>Azure Cosmos DB</h3>
         <code>api("microsoft-cosmosdb")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="microsoft-cosmosdb" aria-expanded="false">▸ 17 operations</button> · Data</p>
         <span class="badge ok">verified</span>
@@ -2669,20 +2673,20 @@
         <div class="ops" id="ops-microsoft-graph-security" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="microsoft-onedrive onedrive  productivity">
-      <img src="https://cdn.simpleicons.org/microsoft-onedrive" alt="" loading="lazy" data-dom="microsoft.com" data-ph="O" onerror="iconFail(this)">
+    <article class="card" data-search="microsoft-onedrive microsoft onedrive  productivity">
+      <img src="https://cdn.simpleicons.org/microsoft-onedrive" alt="" loading="lazy" data-dom="microsoft.com" data-ph="M" onerror="iconFail(this)">
       <div class="meta">
-        <h3>OneDrive</h3>
+        <h3>Microsoft OneDrive</h3>
         <code>api("microsoft-onedrive")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="microsoft-onedrive" aria-expanded="false">▸ 2 operations</button> · Productivity</p>
         <span class="badge ok">verified</span>
         <div class="ops" id="ops-microsoft-onedrive" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="microsoft-outlook outlook  communication">
-      <img src="https://cdn.simpleicons.org/microsoft-outlook" alt="" loading="lazy" data-dom="microsoft.com" data-ph="O" onerror="iconFail(this)">
+    <article class="card" data-search="microsoft-outlook microsoft outlook  communication">
+      <img src="https://cdn.simpleicons.org/microsoft-outlook" alt="" loading="lazy" data-dom="microsoft.com" data-ph="M" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Outlook <span class="star" title="Featured">★</span></h3>
+        <h3>Microsoft Outlook <span class="star" title="Featured">★</span></h3>
         <code>api("microsoft-outlook")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="microsoft-outlook" aria-expanded="false">▸ 3 operations</button> · Communication</p>
         <span class="badge ok">verified</span>
@@ -2692,7 +2696,7 @@
     <article class="card" data-search="microsoft-sharepoint microsoft sharepoint  productivity">
       <img src="https://cdn.simpleicons.org/microsoft-sharepoint" alt="" loading="lazy" data-dom="microsoft.com" data-ph="M" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Microsoft Sharepoint</h3>
+        <h3>Microsoft SharePoint</h3>
         <code>api("microsoft-sharepoint")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="microsoft-sharepoint" aria-expanded="false">▸ 20 operations</button> · Productivity</p>
         <span class="badge ok">verified</span>
@@ -2709,10 +2713,10 @@
         <div class="ops" id="ops-microsoft-storage" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="microsoft-teams teams  communication">
-      <img src="https://cdn.simpleicons.org/microsoft-teams" alt="" loading="lazy" data-dom="microsoft.com" data-ph="T" onerror="iconFail(this)">
+    <article class="card" data-search="microsoft-teams microsoft teams  communication">
+      <img src="https://cdn.simpleicons.org/microsoft-teams" alt="" loading="lazy" data-dom="microsoft.com" data-ph="M" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Teams</h3>
+        <h3>Microsoft Teams</h3>
         <code>api("microsoft-teams")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="microsoft-teams" aria-expanded="false">▸ 23 operations</button> · Communication</p>
         <span class="badge ok">verified</span>
@@ -2809,10 +2813,10 @@
         <div class="ops" id="ops-monicacrm" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="moralis evm  crypto">
-      <img src="https://cdn.simpleicons.org/moralis" alt="" loading="lazy" data-dom="moralis.io" data-ph="E" onerror="iconFail(this)">
+    <article class="card" data-search="moralis moralis.evm  crypto">
+      <img src="https://cdn.simpleicons.org/moralis" alt="" loading="lazy" data-dom="moralis.io" data-ph="M" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Evm</h3>
+        <h3>Moralis.Evm</h3>
         <code>api("moralis")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="moralis" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -2849,10 +2853,10 @@
         <div class="ops" id="ops-neon" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="netlify netlify s  developer">
+    <article class="card" data-search="netlify netlify  developer">
       <img src="https://cdn.simpleicons.org/netlify" alt="" loading="lazy" data-dom="netlify.com" data-ph="N" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Netlify S</h3>
+        <h3>Netlify</h3>
         <code>api("netlify")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="netlify" aria-expanded="false">▸ 8 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -2889,10 +2893,10 @@
         <div class="ops" id="ops-nextcloud" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="ngrok ngrok openapi  developer">
+    <article class="card" data-search="ngrok ngrok  developer">
       <img src="https://cdn.simpleicons.org/ngrok" alt="" loading="lazy" data-dom="ngrok.com" data-ph="N" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Ngrok Openapi</h3>
+        <h3>Ngrok</h3>
         <code>api("ngrok")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="ngrok" aria-expanded="false">▸ 8 operations</button> · Developer</p>
         <span class="badge ok">verified</span>
@@ -3169,20 +3173,20 @@
         <div class="ops" id="ops-planetscale" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="plausible plausible plugins  marketing">
+    <article class="card" data-search="plausible plausible  marketing">
       <img src="https://cdn.simpleicons.org/plausible" alt="" loading="lazy" data-dom="plausible.io" data-ph="P" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Plausible Plugins</h3>
+        <h3>Plausible</h3>
         <code>api("plausible")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="plausible" aria-expanded="false">▸ 8 operations</button> · Marketing</p>
         <span class="badge ok">verified</span>
         <div class="ops" id="ops-plausible" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="plivo plivo sms  communication">
+    <article class="card" data-search="plivo plivo.sms  communication">
       <img src="https://cdn.simpleicons.org/plivo" alt="" loading="lazy" data-dom="plivo.com" data-ph="P" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Plivo Sms</h3>
+        <h3>Plivo.SMS</h3>
         <code>api("plivo")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="plivo" aria-expanded="false">▸ 3 operations</button> · Communication</p>
         <span class="badge ok">verified</span>
@@ -3329,10 +3333,10 @@
         <div class="ops" id="ops-qdrant" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="quickbase quick base api  other">
+    <article class="card" data-search="quickbase quickbase  other">
       <img src="https://cdn.simpleicons.org/quickbase" alt="" loading="lazy" data-dom="quickbase.com" data-ph="Q" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Quick Base API</h3>
+        <h3>Quickbase</h3>
         <code>api("quickbase")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="quickbase" aria-expanded="false">▸ 66 operations</button> · Other</p>
         <span class="badge ok">verified</span>
@@ -3359,10 +3363,10 @@
         <div class="ops" id="ops-quickchart" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="quicknode streams  crypto">
-      <img src="https://cdn.simpleicons.org/quicknode" alt="" loading="lazy" data-dom="example.invalid" data-ph="S" onerror="iconFail(this)">
+    <article class="card" data-search="quicknode quicknode.streams  crypto">
+      <img src="https://cdn.simpleicons.org/quicknode" alt="" loading="lazy" data-dom="example.invalid" data-ph="Q" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Streams</h3>
+        <h3>QuickNode.Streams</h3>
         <code>api("quicknode")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="quicknode" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -3469,10 +3473,10 @@
         <div class="ops" id="ops-resend" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="rocketchat rocket  communication">
+    <article class="card" data-search="rocketchat rocket.chat  communication">
       <img src="https://cdn.simpleicons.org/rocketchat" alt="" loading="lazy" data-dom="" data-ph="R" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Rocket</h3>
+        <h3>Rocket.Chat</h3>
         <code>api("rocketchat")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="rocketchat" aria-expanded="false">▸ 16 operations</button> · Communication</p>
         <span class="badge ok">verified</span>
@@ -3529,10 +3533,10 @@
         <div class="ops" id="ops-salesmate" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="santiment sanr  crypto">
+    <article class="card" data-search="santiment santiment.sanr  crypto">
       <img src="https://cdn.simpleicons.org/santiment" alt="" loading="lazy" data-dom="" data-ph="S" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Sanr</h3>
+        <h3>Santiment.Sanr</h3>
         <code>api("santiment")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="santiment" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -3649,10 +3653,10 @@
         <div class="ops" id="ops-sentry" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="serper serper dev openapi  data">
+    <article class="card" data-search="serper serper  data">
       <img src="https://cdn.simpleicons.org/serper" alt="" loading="lazy" data-dom="serper.dev" data-ph="S" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Serper Dev Openapi</h3>
+        <h3>Serper</h3>
         <code>api("serper")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="serper" aria-expanded="false">▸ 7 operations</button> · Data</p>
         <span class="badge ok">verified</span>
@@ -3699,10 +3703,10 @@
         <div class="ops" id="ops-signl4" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="sinch sms  communication">
+    <article class="card" data-search="sinch sinch.sms  communication">
       <img src="https://cdn.simpleicons.org/sinch" alt="" loading="lazy" data-dom="sinch.com" data-ph="S" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Sms</h3>
+        <h3>Sinch.SMS</h3>
         <code>api("sinch")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="sinch" aria-expanded="false">▸ 8 operations</button> · Communication</p>
         <span class="badge ok">verified</span>
@@ -3719,10 +3723,10 @@
         <div class="ops" id="ops-slack" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="smartsheet smartsheet openapi  productivity">
+    <article class="card" data-search="smartsheet smartsheet  productivity">
       <img src="https://cdn.simpleicons.org/smartsheet" alt="" loading="lazy" data-dom="smartsheet.com" data-ph="S" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Smartsheet Openapi</h3>
+        <h3>Smartsheet</h3>
         <code>api("smartsheet")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="smartsheet" aria-expanded="false">▸ 8 operations</button> · Productivity</p>
         <span class="badge ok">verified</span>
@@ -4082,7 +4086,7 @@
     <article class="card" data-search="uniswap uniswapx  crypto">
       <img src="https://cdn.simpleicons.org/uniswap" alt="" loading="lazy" data-dom="uniswap.org" data-ph="U" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Uniswapx</h3>
+        <h3>UniswapX</h3>
         <code>api("uniswap")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="uniswap" aria-expanded="false">▸ 3 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -4109,10 +4113,10 @@
         <div class="ops" id="ops-unsplash" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="upbit exchange  crypto">
-      <img src="https://cdn.simpleicons.org/upbit" alt="" loading="lazy" data-dom="" data-ph="E" onerror="iconFail(this)">
+    <article class="card" data-search="upbit upbit.exchange  crypto">
+      <img src="https://cdn.simpleicons.org/upbit" alt="" loading="lazy" data-dom="" data-ph="U" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Exchange <span class="star" title="Featured">★</span></h3>
+        <h3>Upbit.Exchange <span class="star" title="Featured">★</span></h3>
         <code>api("upbit")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="upbit" aria-expanded="false">▸ 8 operations</button> · Crypto</p>
         <span class="badge ok">verified</span>
@@ -4189,10 +4193,10 @@
         <div class="ops" id="ops-vimeo" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="vonage numbers  communication">
-      <img src="https://cdn.simpleicons.org/vonage" alt="" loading="lazy" data-dom="nexmo.com" data-ph="N" onerror="iconFail(this)">
+    <article class="card" data-search="vonage vonage.numbers  communication">
+      <img src="https://cdn.simpleicons.org/vonage" alt="" loading="lazy" data-dom="nexmo.com" data-ph="V" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Numbers</h3>
+        <h3>Vonage.Numbers</h3>
         <code>api("vonage")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="vonage" aria-expanded="false">▸ 5 operations</button> · Communication</p>
         <span class="badge ok">verified</span>
@@ -4349,10 +4353,10 @@
         <div class="ops" id="ops-wufoo" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="xero xero accounting  finance">
+    <article class="card" data-search="xero xero.accounting  finance">
       <img src="https://cdn.simpleicons.org/xero" alt="" loading="lazy" data-dom="xero.com" data-ph="X" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Xero Accounting</h3>
+        <h3>Xero.Accounting</h3>
         <code>api("xero")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="xero" aria-expanded="false">▸ 9 operations</button> · Finance</p>
         <span class="badge ok">verified</span>
@@ -4399,10 +4403,10 @@
         <div class="ops" id="ops-zendesk" hidden></div>
       </div>
     </article>
-    <article class="card" data-search="zohocrm records  crm">
-      <img src="https://cdn.simpleicons.org/zohocrm" alt="" loading="lazy" data-dom="zohoapis.com" data-ph="R" onerror="iconFail(this)">
+    <article class="card" data-search="zohocrm zoho crm.records  crm">
+      <img src="https://cdn.simpleicons.org/zohocrm" alt="" loading="lazy" data-dom="zohoapis.com" data-ph="Z" onerror="iconFail(this)">
       <div class="meta">
-        <h3>Records</h3>
+        <h3>Zoho CRM.Records</h3>
         <code>api("zohocrm")</code>
         <p class="meta-line"><button class="ops-toggle" data-id="zohocrm" aria-expanded="false">▸ 8 operations</button> · CRM</p>
         <span class="badge ok">verified</span>
@@ -4446,16 +4450,36 @@
     btn.addEventListener('click', () => {
       const id = btn.dataset.id;
       const panel = document.getElementById('ops-' + id);
+      const card = btn.closest('.card');
       const open = !panel.hasAttribute('hidden');
-      if (open) { panel.setAttribute('hidden', ''); btn.setAttribute('aria-expanded', 'false'); btn.textContent = btn.textContent.replace('▾', '▸'); }
-      else {
+      if (open) {
+        panel.setAttribute('hidden', '');
+        card?.classList.remove('expanded');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.textContent = btn.textContent.replace('▾', '▸');
+      } else {
         if (!panel.dataset.loaded) {
-          panel.innerHTML = (OPS[id] || []).map((o) => '<div class="op"><span class="m m-' + o[0].toLowerCase() + '">' + o[0] + '</span><code>' + escHtml(o[1]) + '</code><span class="p">' + escHtml(o[2]) + '</span>' + (o[3] ? '<span class="s">' + escHtml(o[3]) + '</span>' : '') + '</div>').join('') || '<div class="op">no operations</div>';
+          panel.innerHTML = (OPS[id] || []).map((o) => {
+            const call = 'api("' + id + '").' + o[1];
+            return '<div class="op"><div class="op-head"><span class="m m-' + o[0].toLowerCase() + '">' + o[0] + '</span><code>' + escHtml(o[1]) + '</code><button type="button" class="copy-op" data-copy="' + escHtml(call) + '" title="Copy ' + escHtml(call) + '">Copy</button></div><span class="p">' + escHtml(o[2]) + '</span>' + (o[3] ? '<span class="s">' + escHtml(o[3]) + '</span>' : '') + '</div>';
+          }).join('') || '<div class="op">no operations</div>';
           panel.dataset.loaded = '1';
         }
-        panel.removeAttribute('hidden'); btn.setAttribute('aria-expanded', 'true'); btn.textContent = btn.textContent.replace('▸', '▾');
+        panel.removeAttribute('hidden');
+        card?.classList.add('expanded');
+        btn.setAttribute('aria-expanded', 'true');
+        btn.textContent = btn.textContent.replace('▸', '▾');
       }
     });
+  });
+  // Copy an operation's api("service").operationId call; works from the expanded card.
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest?.('.copy-op');
+    if (!btn) return;
+    const text = btn.dataset.copy || '';
+    const done = () => { const old = btn.textContent; btn.textContent = 'Copied'; setTimeout(() => { btn.textContent = old; }, 1200); };
+    if (navigator.clipboard?.writeText) navigator.clipboard.writeText(text).then(done).catch(() => {});
+    else { const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch {} ta.remove(); }
   });
   // Icon cascade (mirrors provider-icon.ts): x-logo/simple-icons -> domain favicon -> letter
   function iconFail(img) {

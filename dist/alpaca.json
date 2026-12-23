@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Trader",
+    "title": "Alpaca.Trader",
     "version": "1.0.0"
   },
   "servers": [
@@ -243,7 +243,7 @@
   },
   "x-catalog": {
     "id": "alpaca",
-    "label": "Trader",
+    "label": "Alpaca.Trader",
     "category": "Finance",
     "icon": "alpaca",
     "aliases": [],

@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Ton",
+    "title": "Blockchair.Ton",
     "version": "1.0.0"
   },
   "servers": [
@@ -328,7 +328,7 @@
   },
   "x-catalog": {
     "id": "blockchair",
-    "label": "Ton",
+    "label": "Blockchair.Ton",
     "category": "Crypto",
     "icon": "blockchair",
     "aliases": [],

@@ -917,7 +917,7 @@
   },
   "x-catalog": {
     "id": "google-chat",
-    "label": "Google",
+    "label": "Google Chat",
     "category": "Communication",
     "icon": "google-chat",
     "aliases": [],

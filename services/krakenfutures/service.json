@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Kraken",
+    "title": "Kraken Futures",
     "version": "1.0.0"
   },
   "servers": [
@@ -217,7 +217,7 @@
   },
   "x-catalog": {
     "id": "krakenfutures",
-    "label": "Kraken",
+    "label": "Kraken Futures",
     "category": "Crypto",
     "icon": "krakenfutures",
     "aliases": [],

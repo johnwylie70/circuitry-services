@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Explorer",
+    "title": "Instantly.Explorer",
     "version": "1.0.0"
   },
   "servers": [
@@ -511,7 +511,7 @@
   },
   "x-catalog": {
     "id": "instantly",
-    "label": "Explorer",
+    "label": "Instantly.Explorer",
     "category": "CRM",
     "icon": "instantly",
     "aliases": [],

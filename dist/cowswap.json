@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Order Book",
+    "title": "CoW Swap.Order Book",
     "version": "1.0.0"
   },
   "servers": [
@@ -202,7 +202,7 @@
   },
   "x-catalog": {
     "id": "cowswap",
-    "label": "Order Book",
+    "label": "CoW Swap.Order Book",
     "category": "Crypto",
     "icon": "cowswap",
     "aliases": [],

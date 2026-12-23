@@ -102,7 +102,7 @@
   },
   "x-catalog": {
     "id": "microsoft-onedrive",
-    "label": "OneDrive",
+    "label": "Microsoft OneDrive",
     "category": "Productivity",
     "icon": "microsoft-onedrive",
     "aliases": [],

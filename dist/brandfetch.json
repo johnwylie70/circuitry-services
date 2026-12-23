@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.1",
   "info": {
-    "title": "Brandfetch API",
+    "title": "Brandfetch",
     "description": "Our APIs help you personalize your customer journey through unique branded experiences.",
     "license": {
       "name": "MIT"
@@ -4719,7 +4719,7 @@
   },
   "x-catalog": {
     "id": "brandfetch",
-    "label": "Brandfetch API",
+    "label": "Brandfetch",
     "category": "Other",
     "icon": "brandfetch",
     "aliases": [],

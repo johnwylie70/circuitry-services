@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Resources",
+    "title": "Kustomer.Resources",
     "version": "1.0.0"
   },
   "servers": [
@@ -323,7 +323,7 @@
   },
   "x-catalog": {
     "id": "kustomer",
-    "label": "Resources",
+    "label": "Kustomer.Resources",
     "category": "Support",
     "icon": "kustomer",
     "aliases": [],

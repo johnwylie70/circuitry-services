@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Aws Rekognition",
+    "title": "AWS Rekognition",
     "version": "1.0.0"
   },
   "servers": [
@@ -358,7 +358,7 @@
   },
   "x-catalog": {
     "id": "aws-rekognition",
-    "label": "Aws Rekognition",
+    "label": "AWS Rekognition",
     "category": "Developer",
     "icon": "aws-rekognition",
     "aliases": [],

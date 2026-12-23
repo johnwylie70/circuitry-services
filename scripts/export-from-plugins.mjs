@@ -24,6 +24,12 @@ const opt = (n, d) => { const i = argv.indexOf(`--${n}`); return i >= 0 && argv[
 const circuitry = resolve(process.cwd(), opt('circuitry', join(process.env.HOME ?? '', 'Dev/Victorum/Circuitry/circuitry')));
 const dryRun = hasFlag('dry-run');
 
+// Provider display-label corrections (Product/API names from the plugins table
+// that omit the provider brand, or truncated/ugly imports). Kept in one file so
+// a re-export applies the same fixes: e.g. alchemy "Prices" -> "Alchemy.Prices".
+let LABEL_FIXES = {};
+try { LABEL_FIXES = JSON.parse(readFileSync(new URL('./label-fixes.json', import.meta.url), 'utf8')); } catch {}
+
 // --- credentials from the Circuitry repo env ----------------------------------
 const env = {};
 for (const f of ['.env.local', '.env']) {
@@ -167,14 +173,14 @@ for (const [pid, provRows] of [...byProvider].sort()) {
   const srv = toPublicServer(baseUrl);
   const doc = {
     openapi: '3.0.0',
-    info: { title: vocabLabel.get(pid) || label || pid, version: '1.0.0' },
+    info: { title: LABEL_FIXES[pid] || vocabLabel.get(pid) || label || pid, version: '1.0.0' },
     servers: [{ url: srv.url }],
     components: { securitySchemes: schemes },
     security: Object.keys(schemes).length ? [{ [Object.keys(schemes)[0]]: [] }] : [],
     paths,
     'x-catalog': {
       id: pid,
-      label: vocabLabel.get(pid) || label || pid,
+      label: LABEL_FIXES[pid] || vocabLabel.get(pid) || label || pid,
       category: vocabCat.get(pid) || category || 'Integrations',
       icon: pid,
       aliases: [],

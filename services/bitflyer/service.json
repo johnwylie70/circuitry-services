@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Bitflyer Lightning",
+    "title": "bitFlyer.Lightning",
     "version": "1.0.0"
   },
   "servers": [
@@ -242,7 +242,7 @@
   },
   "x-catalog": {
     "id": "bitflyer",
-    "label": "Bitflyer Lightning",
+    "label": "bitFlyer.Lightning",
     "category": "Crypto",
     "icon": "bitflyer",
     "aliases": [],

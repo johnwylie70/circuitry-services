@@ -1294,7 +1294,7 @@
   },
   "x-catalog": {
     "id": "microsoft-cosmosdb",
-    "label": "Azure Cosmos Db",
+    "label": "Azure Cosmos DB",
     "category": "Data",
     "icon": "microsoft-cosmosdb",
     "aliases": [],

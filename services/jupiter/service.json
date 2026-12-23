@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Swap",
+    "title": "Jupiter.Swap",
     "version": "1.0.0"
   },
   "servers": [
@@ -198,7 +198,7 @@
   },
   "x-catalog": {
     "id": "jupiter",
-    "label": "Swap",
+    "label": "Jupiter.Swap",
     "category": "Crypto",
     "icon": "jupiter",
     "aliases": [],

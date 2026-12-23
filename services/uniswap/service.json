@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Uniswapx",
+    "title": "UniswapX",
     "version": "1.0.0"
   },
   "servers": [
@@ -248,7 +248,7 @@
   },
   "x-catalog": {
     "id": "uniswap",
-    "label": "Uniswapx",
+    "label": "UniswapX",
     "category": "Crypto",
     "icon": "uniswap",
     "aliases": [],

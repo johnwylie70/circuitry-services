@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Streams",
+    "title": "QuickNode.Streams",
     "version": "1.0.0"
   },
   "servers": [
@@ -239,7 +239,7 @@
   },
   "x-catalog": {
     "id": "quicknode",
-    "label": "Streams",
+    "label": "QuickNode.Streams",
     "category": "Crypto",
     "icon": "quicknode",
     "aliases": [],

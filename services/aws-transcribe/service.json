@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Aws Transcribe",
+    "title": "AWS Transcribe",
     "version": "1.0.0"
   },
   "servers": [
@@ -296,7 +296,7 @@
   },
   "x-catalog": {
     "id": "aws-transcribe",
-    "label": "Aws Transcribe",
+    "label": "AWS Transcribe",
     "category": "Developer",
     "icon": "aws-transcribe",
     "aliases": [],

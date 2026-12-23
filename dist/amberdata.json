@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Market",
+    "title": "Amberdata.Market",
     "version": "1.0.0"
   },
   "servers": [
@@ -715,7 +715,7 @@
   },
   "x-catalog": {
     "id": "amberdata",
-    "label": "Market",
+    "label": "Amberdata.Market",
     "category": "Crypto",
     "icon": "amberdata",
     "aliases": [],

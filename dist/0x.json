@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Evm",
+    "title": "0x.Evm",
     "version": "1.0.0"
   },
   "servers": [
@@ -1089,7 +1089,7 @@
   },
   "x-catalog": {
     "id": "0x",
-    "label": "Evm",
+    "label": "0x.Evm",
     "category": "Crypto",
     "icon": "0x",
     "aliases": [],

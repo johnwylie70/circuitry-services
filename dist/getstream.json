@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Stream",
+    "title": "GetStream",
     "version": "1.0.0"
   },
   "servers": [
@@ -289,7 +289,7 @@
   },
   "x-catalog": {
     "id": "getstream",
-    "label": "Stream",
+    "label": "GetStream",
     "category": "Communication",
     "icon": "getstream",
     "aliases": [],

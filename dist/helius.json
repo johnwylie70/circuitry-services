@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Photon Indexer",
+    "title": "Helius.Photon Indexer",
     "version": "1.0.0"
   },
   "servers": [
@@ -193,7 +193,7 @@
   },
   "x-catalog": {
     "id": "helius",
-    "label": "Photon Indexer",
+    "label": "Helius.Photon Indexer",
     "category": "Crypto",
     "icon": "helius",
     "aliases": [],

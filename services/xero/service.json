@@ -1,7 +1,7 @@
 {
   "openapi": "3.0.0",
   "info": {
-    "title": "Xero Accounting",
+    "title": "Xero.Accounting",
     "version": "1.0.0"
   },
   "servers": [
@@ -433,7 +433,7 @@
   },
   "x-catalog": {
     "id": "xero",
-    "label": "Xero Accounting",
+    "label": "Xero.Accounting",
     "category": "Finance",
     "icon": "xero",
     "aliases": [],
